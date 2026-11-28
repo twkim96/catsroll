@@ -577,8 +577,8 @@ module BattleCatsRolls
       'checked="checked"' if route.text_bg
     end
 
-    def selected_current_event event_name
-      'selected="selected"' if route.event == event_name
+    def selected_current_event event_id
+      'selected="selected"' if route.event == event_id
     end
 
     def selected_gacha_pool gacha_id

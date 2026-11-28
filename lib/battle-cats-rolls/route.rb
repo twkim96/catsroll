@@ -895,7 +895,7 @@ module BattleCatsRolls
 
           GachaPool.new(ball, event_data: event_data)
         else
-          GachaPool.new(ball, event_name: event)
+          GachaPool.new(ball, event_id: event)
         end
     end
 

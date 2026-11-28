@@ -21,8 +21,8 @@ module BattleCatsRolls
       @legend ||= Base - rare - supa - uber
     end
 
-    def initialize ball, event_data: nil, event_name: nil
-      event_data ||= ball.events[event_name]
+    def initialize ball, event_data: nil, event_id: nil
+      event_data ||= ball.events[event_id]
 
       if event_data
         super(ball.cats, ball.gacha.dig(event_data['id'], 'cats'), event_data)
