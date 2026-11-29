@@ -28,7 +28,7 @@ module BattleCatsRolls
         TEXT
         '/cats' => 'Show me all cats.',
         '/help' => <<~TEXT,
-          Learn more about what it is, how to use it, how this works,
+          Learn more about what it is, how to use it, how it works,
           and everything else.
         TEXT
         '/logs' => "What's changed?",
