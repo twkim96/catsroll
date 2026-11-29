@@ -486,7 +486,7 @@ module BattleCatsRolls
     end
 
     def extract_asset_path
-      @extract_asset_path ||= "#{Root}/extract/asset/#{lang_under_en || lang}"
+      @extract_asset_path ||= "#{Root}/extract/asset/#{lang_output}"
     end
 
     def version_id
