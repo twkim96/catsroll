@@ -52,6 +52,34 @@ const snapshot = page => page.evaluate(() => ({
     await clientReady(page);
     assert.equal(await page.locator('#last_select').inputValue(), '0');
 
+    // Changing region in device mode keeps the document and must refresh its history links.
+    await page.goto(base + '/tracks?seed=99&event=2019-01-23_348&count=30&compute=client');
+    await clientReady(page);
+    assert.equal(await page.locator('#lang_select').inputValue(), 'en');
+    await page.locator('#lang_select').selectOption('kr');
+    await page.waitForURL(url => url.searchParams.get('lang') === 'kr');
+    await clientReady(page);
+    const activeEvent = new URL(page.url()).searchParams.get('event');
+    const krHistoryLink = new URL(await recent(page,42,0).getAttribute('href'));
+    assert.equal(krHistoryLink.searchParams.get('lang'), 'kr');
+    assert.equal(krHistoryLink.searchParams.get('event'), activeEvent);
+    await page.goBack();
+    await clientReady(page);
+    const enHistoryLink = new URL(await recent(page,42,0).getAttribute('href'));
+    assert.equal(enHistoryLink.searchParams.get('lang') || 'en', 'en');
+    await page.goForward();
+    await clientReady(page);
+    const newTab = await context.newPage();
+    await newTab.goto(await recent(page,42,0).getAttribute('href'));
+    await clientReady(newTab);
+    assert.equal(await newTab.locator('#lang_select').inputValue(), 'kr');
+    await newTab.close();
+    await recent(page,42,0).click();
+    await page.waitForURL(url => url.searchParams.get('seed') === '42');
+    await clientReady(page);
+    assert.equal(await page.locator('#lang_select').inputValue(), 'kr');
+    assert.equal(await page.locator('#event_select').inputValue(), activeEvent);
+
     // Actual delivered production assets/pools: known zero and a real first-cat
     // duplicate (seed 42, Last 47) must restore exactly after result navigation.
     for (const last of [0,47]) {

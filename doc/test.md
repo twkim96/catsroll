@@ -56,8 +56,10 @@ the current ordinary/Multi screen. Legacy seed-only links show “Last 미확인
 in a tooltip and on the opened screen, with no inherited Last; calculation and sharing stay pending until the user
 confirms Last explicitly (0 only when there is no previous result) using the
 ordinary Last roll control or Multi Apply.
-Full links preserve known Last for ordinary pages and new tabs. Temporary shared
-Multi and GPT sessions preserve personal history/settings.
+Full links preserve known Last for ordinary pages and new tabs. In ordinary
+device mode, history links follow the active Region and banner after a region
+change or browser back/forward. Temporary shared Multi and GPT sessions
+preserve personal history/settings.
 
 Run against the existing opt-in server from [GPT browser checks](gpt-plugin.md),
 without restarting it, using its Playwright environment:
