@@ -48,8 +48,7 @@ module BattleCatsRolls
 
     def self.guess_gacha_events gacha, events
       # Can we have transform_values and also know key at the same time?
-      gacha.map do |key_value|
-        gacha_id, gacha_data = key_value
+      gacha.to_h do |gacha_id, gacha_data|
         event_id, similarity =
           find_or_most_similar(events, gacha_id, gacha_data, gacha)
         if event_id && similarity != 0
@@ -60,9 +59,9 @@ module BattleCatsRolls
 
           [gacha_id, gacha_data.merge(gacha_event_data)]
         else # Nothing we know about the gacha, ignore
-          key_value
+          [gacha_id, gacha_data]
         end
-      end.to_h
+      end
     end
 
     def self.find_or_most_similar events, gacha_id, gacha_data, gacha
