@@ -129,7 +129,8 @@ module BattleCatsRolls
           next if series_id.nil?
 
           item = catalogs[series_id] ||= {labels: [], names: []}
-          item[:labels] << gacha['name'] if gacha['name']
+          name = ball.gacha_event_name(gacha)
+          item[:labels] << name if name
           Array(gacha['cats']).each do |cat_id|
             item[:names].concat(Array(ball.cats.dig(cat_id, 'name')))
           end

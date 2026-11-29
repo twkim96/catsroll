@@ -483,11 +483,11 @@ module BattleCatsRolls
       }
     end
 
-    def self.pool_data_for ball, event_name
-      event = ball.events[event_name]
+    def self.pool_data_for ball, event_id
+      event = ball.events[event_id]
       return {exist: false} unless event
 
-      pool = GachaPool.new(ball, event_name: event_name)
+      pool = GachaPool.new(ball, event_data: event)
       return {exist: false} unless pool.exist?
 
       slots = pool.slots
@@ -579,7 +579,7 @@ module BattleCatsRolls
       entries.map do |event_name, info|
         series_id = ball.gacha.dig(info['id'], 'series_id')
         series_name = EventSeriesNames.korean(series_id)
-        series_name ||= event_filter_name(ball.gacha.dig(info['id'], 'name'))
+        series_name ||= event_filter_name(ball.gacha_event_name(ball.gacha[info['id']]))
         series_name = event_filter_name(info['name']) if series_name.empty?
 
         {

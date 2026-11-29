@@ -12,7 +12,7 @@ module BattleCatsRolls
 
       new(deep_freeze({
         'cats' => cats_builder.cats,
-        'gacha' => guess_gacha_events(gacha_data, events.gacha.values),
+        'gacha' => guess_gacha_events(gacha_data, events.gacha),
         'banners' => set_banners_with_last_event(gacha_data, events.gacha),
         'events' => events.gacha
       }))
@@ -50,12 +50,12 @@ module BattleCatsRolls
       # Can we have transform_values and also know key at the same time?
       gacha.map do |key_value|
         gacha_id, gacha_data = key_value
-        event = find_or_most_similar(events, gacha_id, gacha_data, gacha)
-        if event['similarity'] != 0 # nil goes here, too, meaning exact match
+        event_id, similarity =
+          find_or_most_similar(events, gacha_id, gacha_data, gacha)
+        if event_id && similarity != 0
+          # similarity == nil goes here, too, meaning exact match
           gacha_event_data = {
-            'name' => event['name'],
-            'rate' => find_gacha_rate(event),
-            'similarity' => event['similarity']
+            'event' => event_id, 'similarity' => similarity
           }.compact
 
           [gacha_id, gacha_data.merge(gacha_event_data)]
@@ -66,26 +66,26 @@ module BattleCatsRolls
     end
 
     def self.find_or_most_similar events, gacha_id, gacha_data, gacha
-      events.find do |event|
-        event['id'] == gacha_id
-      end || begin
-        events_series = events.select do |event|
-          gacha_data['series_id'] == gacha.dig(event['id'], 'series_id')
-        end
-
-        # Look for the same series first
-        find_most_similar(events_series, gacha_data, gacha) ||
-          find_most_similar(events, gacha_data, gacha)
+      events.find do |event_id, event|
+        event['id'] == gacha_id and return event_id
       end
+
+      events_series = events.select do |event_id, event|
+        gacha_data['series_id'] == gacha.dig(event['id'], 'series_id')
+      end
+
+      # Look for the same series first
+      find_most_similar(events_series, gacha_data, gacha) ||
+        find_most_similar(events, gacha_data, gacha)
     end
 
     def self.find_most_similar events, gacha_data, gacha
-      events.map.with_index do |event, index|
+      events.map.with_index do |(event_id, event), index|
         gacha_cats = gacha_data['cats']
         event_cats = gacha.dig(event['id'], 'cats')
 
         if event_cats.nil? # New event no app data yet
-          next {'similarity' => 0, 'index' => index}
+          next {'event_id' => event_id, 'index' => index, 'similarity' => 0}
         end
 
         intersection = gacha_cats & event_cats
@@ -103,9 +103,11 @@ module BattleCatsRolls
         similarity_in_percentage = (similarity * 100).round
 
         # Consider this the first perfect match
-        return event if similarity_in_percentage == 100
+        return event_id if similarity_in_percentage == 100
 
-        event.merge('similarity' => similarity_in_percentage, 'index' => index)
+        event.merge(
+          'event_id' => event_id, 'index' => index,
+          'similarity' => similarity_in_percentage)
       end.min do |a, b|
         # Stable reverse sort
         case result = b['similarity'] <=> a['similarity']
@@ -115,7 +117,7 @@ module BattleCatsRolls
         else
           result
         end
-      end
+      end&.values_at('event_id', 'similarity')
     end
 
     def self.set_banners_with_last_event gacha, events
@@ -124,12 +126,6 @@ module BattleCatsRolls
       end.transform_values do |grouped_events|
         {'event' => grouped_events.last.first}
       end.sort.to_h
-    end
-
-    def self.find_gacha_rate event
-      predefined_rates.find do |_, name_rate|
-        name_rate[:rate] == event.values_at('rare', 'supa', 'uber')
-      end&.first
     end
 
     def self.predefined_rates
@@ -210,11 +206,12 @@ module BattleCatsRolls
       legends = cats_by_rarity[Cat::Legend].keys
 
       gacha_filtered.reverse_each do |gacha_id, gacha_data|
+        event = events[gacha_data['event']]
         title =
           if similarity = gacha_data['similarity']
-            "(#{similarity}%) #{gacha_data['name']}"
+            "(#{similarity}%) #{event['name']}"
           else
-            gacha_data['name'] ||
+            event&.dig('name') ||
               hint_gacha_name(name_index, gacha_data['cats'], ubers, legends)
           end
 

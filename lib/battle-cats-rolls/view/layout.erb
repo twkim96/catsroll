@@ -78,7 +78,7 @@
       };
       function pick(position, event) {
         if(event.target.closest('a')) return;
-        window.location = '<%= route.uri %>' + '&pick=' + position
+        window.location = '<%= route.tracks_uri %>' + '&pick=' + position
           + '#N' + position.replace(/[RGX]/g, '');
       };
       function tickAll() { setChecked(true); }

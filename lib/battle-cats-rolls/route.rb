@@ -895,7 +895,7 @@ module BattleCatsRolls
 
           GachaPool.new(ball, event_data: event_data)
         else
-          GachaPool.new(ball, event_name: event)
+          GachaPool.new(ball, event_id: event)
         end
     end
 
@@ -938,27 +938,21 @@ module BattleCatsRolls
     end
 
     def get_rate name, index
+      # Load the specifically customized rate
       int = request.params_coercion_with_nil(name, :to_i)&.abs ||
+        # Load the selected predefined rate
         CrystalBall.predefined_rates.dig(rate, :rate, index) ||
-        predict_rate(index).to_i
+        # Load the rates from the most similar event predicted
+        ball.events.dig(
+          ball.gacha.dig(custom, 'event'), name.delete_prefix('c_')) ||
+        # Fallback to regular. For example:
+        # https://bc.godfat.org/?event=custom&custom=13&rate=bad&details=true
+        # We can possibly argue that we should redirect rate=bad to
+        # rate=predicted or rate=regular, and that can be discussed more.
+        # Note that rate=bad can only be accessed by editing the URL, too.
+        CrystalBall.predefined_rates.dig('regular', :rate, index)
 
       [int, 10000].min
-    end
-
-    def predict_rate index
-      # We only want to predict if it's specified, especially because
-      # for custom rates we don't want to predict to interfere it.
-      # Keep in mind that for custom rates the rate == ''
-      if rate == 'predicted'
-        CrystalBall.predefined_rates.dig(
-          # We also want to give something if no prediction can be made,
-          # otherwise we won't be able to switch to custom rates when
-          # we can't make prediction. In that case, just guess it with
-          # the most common rates, regular. To verify this, check:
-          # https://bc.godfat.org/?seed=1&event=custom&custom=2&rate=predicted
-          # And switch to "Customize..." under "Predicted".
-          ball.gacha.dig(custom, 'rate') || 'regular', :rate, index)
-      end
     end
 
     def query_string query

@@ -384,6 +384,8 @@ SDK 대조도 정상 앱의 브리지·계산·공유를 대체하지 않는다.
 
 ## 배포 환경과 운영
 
+- Cloudflare 규칙을 적용하는 배포는 upstream의 `config/cloudflare-rules.json`에 포크의
+  [크롤러 차단 규칙](../config/local/cloudflare-crawler-rules.json)을 별도로 합친다.
 - upstream의 `RACK_DEFLATER=false`와 `RACK_CONTENT_LENGTH=false`는 각각 Rack 압축과
   Content-Length 미들웨어를 끈다. nginx에서 압축하는 systemd 예제에 적용하며, 포크의
   `EXPAND_COMPARE=0`도 함께 유지한다. HF는 루트 Dockerfile의 Yahns 실행 경로를 사용하고

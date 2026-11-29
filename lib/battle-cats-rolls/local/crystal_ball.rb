@@ -18,6 +18,12 @@ module BattleCatsRolls
   end
 
   module LocalCrystalBall
+    def gacha_event_name gacha_data
+      return unless gacha_data
+
+      events.dig(gacha_data['event'], 'name') || gacha_data['name']
+    end
+
     def each_custom_gacha name_index, series_ids: [], &block
       return super(name_index, &block) if series_ids.empty?
 

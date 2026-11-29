@@ -342,7 +342,7 @@ module BattleCatsRolls
         next unless exact_series_ids.empty? || exact_series_ids.include?(item[:series_id])
         names = [item[:event], item[:label], item[:series_name], item[:start_on], item[:end_on], *EventSeriesNames.shortcuts(item[:series_id])]
         next unless names.join(' ').downcase.gsub(/\s+/, '').include?(term)
-        pool = GachaPool.new(ball, event_name: item[:event])
+        pool = GachaPool.new(ball, event_data: ball.events[item[:event]])
         next if cat_id && !pool.slots.values.any? { |ids| ids.include?(cat_id) }
         rolls = pool.guaranteed_rolls
         next unless guaranteed.nil? || (rolls > 0) == guaranteed
