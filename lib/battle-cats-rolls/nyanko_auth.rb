@@ -1,7 +1,7 @@
 # frozen_string_literal: true
 
 require 'uri'
-require 'net/http'
+require 'net/http/persistent'
 require 'openssl'
 require 'json'
 
@@ -22,17 +22,21 @@ module BattleCatsRolls
       end
     end
 
+    def self.http
+      @http ||= Net::HTTP::Persistent.new
+    end
+
+    def self.shutdown
+      http&.shutdown
+    end
+
     def self.get url
       uri = URI.parse(url)
       request_with(uri, Net::HTTP::Get.new(uri))
     end
 
     def self.request_with uri, request
-      http = Net::HTTP.new(uri.hostname, uri.port)
-      http.use_ssl = true if uri.scheme == 'https'
-      http.response_body_encoding = 'UTF-8'
-      # http.set_debug_output($stdout)
-      http.request(request).body
+      http.request(uri, request).body.force_encoding('UTF-8')
     end
 
     def generate_inquiry_code

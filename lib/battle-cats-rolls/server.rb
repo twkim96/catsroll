@@ -61,6 +61,7 @@ module BattleCatsRolls
     auto_update_event_data if env_to_bool('AUTO_UPDATE_EVENT_DATA', false)
 
     Kernel.at_exit(&Task.method(:shutdown))
+    Kernel.at_exit(&NyankoAuth.method(:shutdown))
     Kernel.at_exit(&SeekSeed::Pool.method(:shutdown))
   end
 

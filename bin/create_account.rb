@@ -10,3 +10,5 @@ puts "Password: #{auth.password}"
 
 jwt = auth.generate_jwt('999999')
 puts "JWT: #{jwt}"
+
+BattleCatsRolls::NyankoAuth.shutdown
