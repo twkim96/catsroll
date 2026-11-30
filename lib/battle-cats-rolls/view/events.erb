@@ -50,7 +50,7 @@
     <div class="custom">
       <label for="custom_select">Gacha pool:</label>
       <select id="custom_select" name="custom" onchange="roll(this)">
-        <% route.ball.each_gacha_pool(route.name, route.gacha_filtered) do |id, name| %>
+        <% route.ball.each_gacha_pool(route.name, pool: route.gacha_filtered, banner: route.banner) do |id, name| %>
           <option
             value="<%= id %>"
             <%= selected_gacha_pool(id) %>><%= name %></option>

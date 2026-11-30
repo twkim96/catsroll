@@ -233,17 +233,23 @@ module BattleCatsRolls
       end
     end
 
-    def each_gacha_pool name_index, gacha_filtered=gacha
+    def each_gacha_pool name_index, pool: gacha, banner: nil
       ubers = cats_by_rarity[Cat::Uber].keys
       legends = cats_by_rarity[Cat::Legend].keys
 
-      gacha_filtered.reverse_each do |gacha_id, gacha_data|
-        event = events[gacha_data['event']]
+      pool.reverse_each do |gacha_id, gacha_data|
+        event_name = events.dig(gacha_data['event'], 'name')
+        name = if banner.nil?
+          "#{gacha_data['name']} - #{event_name}".strip('- ')
+        else
+          event_name
+        end
+
         title =
           if similarity = gacha_data['similarity']
-            "(#{similarity}%) #{event['name']}"
+            "(#{similarity}%) #{name}"
           else
-            event&.dig('name') ||
+            name ||
               hint_gacha_name(name_index, gacha_data['cats'], ubers, legends)
           end
 

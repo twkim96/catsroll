@@ -92,7 +92,7 @@ describe BattleCatsRolls::Web do
     would 'show no cats with a non-existing banner' do
       expect_request('/cats', 'banner_filter=9999') do |body|
         expect(body).include? text_select_banner_filter_unknown
-        expect(body).not.include? 'Rare Cat'
+        expect(body).not.include? 'Rare Cat ('
       end
     end
 
@@ -100,7 +100,7 @@ describe BattleCatsRolls::Web do
       expect_request('/cats', 'banner_filter=14') do |body|
         expect(body).include? text_select_banner_filter_mola
         expect(body).include? 'Mola King'
-        expect(body).not.include? 'Legend Rare Cat'
+        expect(body).not.include? 'Legend Rare Cat ('
       end
     end
   end
