@@ -5,17 +5,22 @@ require_relative 'cat'
 module BattleCatsRolls
   class CrystalBall < Struct.new(:data, :lang)
     EventsPerPage = 100
+    WaitingGacha = 1082
 
-    def self.from_cats_builder_and_events cats_builder, events
-      gacha_data = attach_gacha_series_id(
+    def self.from_cats_builder_and_events cats_builder, events, lang
+      gacha_with_series_id = attach_gacha_series_id(
         cats_builder.gacha, cats_builder.provider.gacha_option)
+      gacha_with_name = fetch_gacha_names(
+        cats_builder.preserved_gacha, gacha_with_series_id, lang)
+      gacha_with_event = guess_gacha_events(gacha_with_name, events.gacha)
 
       new(deep_freeze({
         'cats' => cats_builder.cats,
-        'gacha' => guess_gacha_events(gacha_data, events.gacha),
-        'banners' => set_banners_with_last_event(gacha_data, events.gacha),
+        'gacha' => gacha_with_event,
+        'banners' => set_banners_with_last_event(
+          gacha_with_series_id, events.gacha),
         'events' => events.gacha
-      }))
+      }), lang)
     end
 
     def self.load dir, lang
@@ -44,6 +49,34 @@ module BattleCatsRolls
       require_relative 'tsv_reader'
       option = TsvReader.new(gacha_option).gacha_option.slice(*gacha.keys)
       gacha.merge(option){ |_, a, b| a.merge(b) }
+    end
+
+    def self.fetch_gacha_names preserved_gacha, gacha, lang
+      require_relative 'nyanko_auth'
+      require 'cgi'
+
+      gacha.to_h do |gacha_id, gacha_data|
+        gacha_name =
+          if name = preserved_gacha.dig(gacha_id, 'name')
+            name
+          else
+            prefix = "/#{lang}" if lang != 'jp'
+            url = sprintf(
+              'https://ponosgames.com/information/appli/battlecats/gacha' \
+                "/rare#{prefix}/R%03d.html", gacha_id)
+            puts "Fetching #{url}"
+            page = NyankoAuth.get(url)
+            name = page[%r{(?<=<h2>).+(?=</h2>)}]&.gsub(/<[^>]+>/, '')
+
+            CGI.unescape_html(name) if name
+          end
+
+        if gacha_name && !gacha_name.empty?
+          [gacha_id, gacha_data.merge({'name' => gacha_name})]
+        else
+          [gacha_id, gacha_data]
+        end
+      end
     end
 
     def self.guess_gacha_events gacha, events
@@ -237,6 +270,22 @@ module BattleCatsRolls
       "(?) #{hint}"
     end
 
+    def preserve_gacha_names preserved_gacha, preserved_gacha_path
+      require 'fileutils'
+      require 'yaml'
+
+      gacha.each do |gacha_id, gacha_data|
+        # name=nil to indicate it's waiting to be available
+        # name='' to indicate we agree it's never going to be available
+        name = gacha_data['name']
+        name ||= '' if gacha_id < WaitingGacha
+        (preserved_gacha[gacha_id] ||= {})['name'] ||= name
+      end
+
+      FileUtils.mkdir_p(File.dirname(preserved_gacha_path))
+      File.write(preserved_gacha_path, dump_yaml(preserved_gacha))
+    end
+
     def dump dir
       require 'fileutils'
       require 'yaml'
@@ -245,9 +294,9 @@ module BattleCatsRolls
       File.write("#{dir}/bc-#{lang}.yaml", dump_yaml)
     end
 
-    def dump_yaml
+    def dump_yaml contents=data
       visitor = Psych::Visitors::YAMLTree.create
-      visitor << data
+      visitor << contents
       visitor.tree.grep(Psych::Nodes::Sequence).each do |seq|
         seq.style = Psych::Nodes::Sequence::FLOW
       end

@@ -207,11 +207,12 @@ module BattleCatsRolls
 
       if provider
         events = EventsReader.read(event_path, lang_under_en)
-        ball = CrystalBall.from_cats_builder_and_events(cats_builder, events)
-        ball.lang = lang_output
+        ball = CrystalBall.from_cats_builder_and_events(
+          cats_builder, events, lang_output)
 
         puts 'Writing data...'
 
+        ball.preserve_gacha_names(preserved_gacha, preserved_gacha_path)
         ball.dump("#{Root}/build")
         ball
       end
@@ -457,8 +458,8 @@ module BattleCatsRolls
       lang_under_en || lang
     end
 
-    def data_path dir
-      "#{Root}/data/#{lang}/#{dir}"
+    def data_path path, lang_dir=lang
+      "#{Root}/data/#{lang_dir}/#{path}"
     end
 
     def event_path
@@ -474,7 +475,7 @@ module BattleCatsRolls
     end
 
     def preserved_gacha_path
-      @preserved_gacha_path ||= data_path('gacha.yaml')
+      @preserved_gacha_path ||= data_path('gacha.yaml', lang_output)
     end
 
     def preserved_server_file_version_path
