@@ -820,7 +820,8 @@ module BattleCatsRolls
 
       name = if route.banner.nil?
         gacha_name = route.ball.gacha.dig(info['id'], 'name')
-        "#{gacha_name} - #{info['name']}".strip('- ')
+        "#{gacha_name} - #{info['name']}".
+          gsub(/^ -|- $/, '') # Same as strip('- ') in Ruby 4
       else
         info['name']
       end
