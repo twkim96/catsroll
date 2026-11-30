@@ -14,13 +14,13 @@ module BattleCatsRolls
         cats_builder.preserved_gacha, gacha_with_series_id, lang)
       gacha_with_event = guess_gacha_events(gacha_with_name, events.gacha)
 
-      new(deep_freeze({
+      new({
         'cats' => cats_builder.cats,
         'gacha' => gacha_with_event,
         'banners' => set_banners_with_last_event(
           gacha_with_series_id, events.gacha),
         'events' => events.gacha
-      }), lang)
+      }, lang)
     end
 
     def self.load dir, lang

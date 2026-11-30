@@ -204,6 +204,7 @@ module BattleCatsRolls
     def write_data
       require_relative 'events_reader'
       require_relative 'crystal_ball'
+      require_relative 'trim_name'
 
       if provider
         events = EventsReader.read(event_path, lang_under_en)
@@ -213,6 +214,9 @@ module BattleCatsRolls
         puts 'Writing data...'
 
         ball.preserve_gacha_names(preserved_gacha, preserved_gacha_path)
+
+        TrimName.new(ball).trim!
+
         ball.dump("#{Root}/build")
         ball
       end
