@@ -169,6 +169,9 @@ Style/PercentLiteralDelimiters:
 Style/RaiseArgs:
   EnforcedStyle: compact
 
+Style/RegexpLiteral:
+  EnforcedStyle: mixed
+
 Style/SpecialGlobalVars:
   EnforcedStyle: use_builtin_english_names
 

@@ -281,12 +281,12 @@ module BattleCatsRolls
       # We download only once for all languages
       Dir["#{app_data_path}/download#{lang_under_en}_*.tsv"].each do |tsv|
         packs = File.read(tsv).
-          scan(/
+          scan(%r{
             \b\w*
             (?:ImageDataServer|UnitServer)
             (?:_\d+_\d+_#{lang_under_en || lang})?
             (?=\.pack\b)
-          /x).uniq.reject{ File.exist?("#{app_data_path}/#{_1}.pack") }
+          }x).uniq.reject{ File.exist?("#{app_data_path}/#{_1}.pack") }
 
         next if packs.empty?
 
