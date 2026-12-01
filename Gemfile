@@ -7,6 +7,7 @@ gem 'jellyfish', '>=1.5.0'
 gem 'tilt'
 gem 'rack', ENV['RACK_VERSION']
 gem 'promise_pool'
+gem 'net-http-persistent'
 
 group :server do
   # Pick one for server

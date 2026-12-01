@@ -14,3 +14,5 @@ if ARGV.empty?
   puts 'Regenerating sitemap.xml...'
   BattleCatsRolls::Runner.build_sitemap(balls)
 end
+
+BattleCatsRolls::NyankoAuth.shutdown

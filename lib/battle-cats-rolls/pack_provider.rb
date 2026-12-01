@@ -94,7 +94,7 @@ module BattleCatsRolls
 
     def data
       @data ||= data_reader.list_lines.
-        grep(/\A
+        grep(%r{\A
           (?:GatyaData_Option_SetR\.tsv|
           (?:GatyaDataSetR1|
             unitbuy|
@@ -102,7 +102,7 @@ module BattleCatsRolls
             unitlevel|
             SkillAcquisition|
             nyankoPictureBookData)\.csv)
-          ,\d+,\d+$/x).
+          ,\d+,\d+$}x).
         inject({}) do |result, line|
           filename, data = data_reader.read_eagerly(line)
 
