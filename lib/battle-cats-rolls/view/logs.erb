@@ -12,6 +12,26 @@
 
 <%= header(1, "What's changed?") %><p></p>
 
+<%= header(2, "2026-12-02") %>
+<ul>
+  <li>
+    For event dropdown, now prefix gacha name to the event name.
+    If banner filter is used, then show event name only because
+    otherwise it'll be redundant.
+  </li>
+  <li>
+    Given that now the whole text in the event dropdown is very long,
+    an additional filter is applied to trim fruitless text from the
+    event name. This is not perfect espeically in languages that
+    I cannot read, so please provide feedback and I will be happy to
+    update that.
+  </li>
+  <li>
+    For banner filter, use the last gacha name rather than the last
+    event name to provide a more consistent experience.
+  </li>
+</ul>
+
 <%= header(2, "2026-11-26") %>
 <ul>
   <li>
