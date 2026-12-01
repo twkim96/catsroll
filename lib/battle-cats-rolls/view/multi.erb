@@ -69,8 +69,9 @@
           <option value="cost40">최소코스트(40)</option>
           <option value="cost50">최소코스트(50)</option>
           <option value="distance">최단거리</option>
-          <option value="balance">탐욕</option>
-          <option value="pareto">파레토</option>
+          <option value="extra">추가 뽑기</option>
+          <option value="pareto" hidden>파레토 (이전 설정)</option>
+          <option value="balance" hidden>탐욕 (이전 설정)</option>
         </select>
       </label>
       <label>
@@ -103,6 +104,12 @@
       <button id="multi_find_help" class="multi-find-help" type="button"
         aria-haspopup="dialog" aria-controls="multi_find_help_dialog"
         aria-label="검색 기준 설명">?</button>
+    </div>
+    <div id="multi_find_extra_controls" class="multi-find-extra-controls" hidden>
+      <label for="multi_find_max_extra_draws">추가 뽑기 상한</label>
+      <input id="multi_find_max_extra_draws" type="number" min="0" max="30"
+        value="5" aria-describedby="multi_find_extra_unit">
+      <span id="multi_find_extra_unit">회 · 최소코스트 루트 기준</span>
     </div>
   </section>
   <details id="multi_find_result" class="multi-find-result" hidden>
@@ -223,26 +230,30 @@
         <dl>
           <dt>최소코스트</dt>
           <dd>레어티켓 1회를 0.02점으로 계산해 목표를 모두 얻는 경로 중
-            유료 재화 점수가 가장 낮은 경로를 선택합니다. 동점이면 더 짧은 경로를 선택합니다.</dd>
+            코스트가 가장 낮은 경로를 선택합니다. 같은 코스트에서는 울슈레 획득 수가
+            가장 많은 경로를, 획득 수도 같으면 도착 위치가 더 앞선 경로를 선택합니다.</dd>
           <dt>최소코스트(40)</dt>
           <dd>최소코스트와 동일하지만 레어티켓 1회를 0.027점으로 계산합니다.</dd>
           <dt>최소코스트(50)</dt>
           <dd>최소코스트와 동일하지만 레어티켓 1회를 0.033점으로 계산합니다.</dd>
           <dt>최단거리</dt>
           <dd>목표를 모두 얻은 뒤의 도착 위치가 가장 앞선 경로입니다.
-            동점이면 코스트가 낮은 경로를 선택합니다.</dd>
-          <dt>탐욕</dt>
+            같은 위치에서는 울슈레 획득 수가 가장 많은 경로를, 획득 수도 같으면
+            코스트가 더 낮은 경로를 선택합니다.</dd>
+          <dt>추가 뽑기</dt>
+          <dd>최소코스트 경로의 총 뽑기 수에 설정한 추가 횟수를 더한 범위에서,
+            모든 목표를 얻으면서 울슈레를 가장 많이 획득하는 경로를 찾습니다.
+            확뽑·플래티넘·레전드티켓은 각각 기준 경로보다 더 쓰지 않습니다.
+            확뽑 묶음의 뽑기를 모두 세며, 같은 울슈레를 두 번 얻으면 2회로 셉니다.</dd>
+          <dt>탐욕 (이전 설정)</dt>
           <dd>최소코스트를 기준으로, 경로에서 얻는 울슈레와 레전드레어마다
             각각 0.14점을 빼서 좋은 고등급 획득을 가볍게 우대합니다.
             탐욕 코스트는 0점 아래로 내려가지 않으므로, 0점에 도달한 뒤의
             추가 고등급 획득은 점수를 더 낮추지 않습니다.</dd>
-          <dt>파레토</dt>
-          <dd>먼저 최소코스트를 계산한 뒤 허용 초과를 max(0.2, 최소코스트 × 15%)로 확정합니다.
-            두 번째 탐색은 예산 안에서 남은 목표를 완성할 수 없는 경로와 현재 최선 수확량을
-            따라잡을 수 없는 경로를 미리 제외하고, 목표 캐릭터를 제외한 울슈레·레전드레어
-            획득 수를 최대화합니다. 획득 수가 같으면 실제 코스트가 낮은 경로, 다시 같으면
-            더 짧은 경로를 선택합니다. 상태 한도에 도달하더라도 완성 경로를 찾았다면
-            현재까지의 최선 경로를 최적성 미확인 부분 결과로 표시합니다.</dd>
+          <dt data-multi-find-pareto-help hidden>파레토 (이전 설정)</dt>
+          <dd data-multi-find-pareto-help hidden>이전 저장 설정과 공유 링크에서 열립니다.
+            최소코스트에 max(0.2, 최소코스트 × 15%)를 더한 예산에서 목표 외 울슈레·레전드레어를
+            비교합니다. 계산이 오래 걸릴 수 있으며 수확이 더 많은 경로를 놓치는 경우가 있습니다.</dd>
           <dt>배너 일정 순서 고려</dt>
           <dd>달력 아이콘을 켜면 선택한 배너의 시작일·종료일을 시간축으로 적용합니다.
             미래 배너를 사용한 뒤에는 이미 종료된 이전 배너로 돌아갈 수 없습니다.
@@ -252,6 +263,8 @@
         <p>기본 점수: 레어티켓 1회 0.02 · 확뽑 1회 1 ·
           플래티넘 티켓 1회 1 · 레전드 티켓 1회 2</p>
         <p>최소코스트(40)/(50)은 레어티켓 단가만 각각 0.027/0.033으로 바꿉니다.</p>
+        <p>최소코스트와 최단거리의 울슈레 획득 수에는 목표 울슈레와 중복 획득을 모두 포함합니다.
+          최단거리는 같은 위치에서 울슈레를 더 얻기 위해 설정한 한도 안에서 특수 티켓을 쓸 수 있습니다.</p>
         <p>각 최대 횟수는 검색 중 넘을 수 없는 사용 한도입니다.</p>
         <p>달력 옵션은 기본적으로 꺼져 있습니다. 미래 일정의 배열만 자유롭게 비교하려면 끈 상태를 사용하세요.</p>
       </div>

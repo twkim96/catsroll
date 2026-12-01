@@ -43,6 +43,7 @@ module BattleCatsRolls
       paretoBaseCost paretoAllowance paretoBudget uberDraws legendDraws
       paretoPrunedTargetCost paretoPrunedTargetCapacity paretoPrunedHarvestBound
       regularUses ticketUses platinumUses legendTicketUses guaranteedUses
+      baselineDraws baselineUberDraws maxExtraDraws
       targetAcquired targetTotal explored elapsedMs stateLimit totalDraws
       regularActions ticketActions guaranteedActions
     ].freeze
@@ -60,7 +61,7 @@ module BattleCatsRolls
     ROW_KEYS = %w[lang event ubers forceGuaranteed customName customNameAuto
       seriesIds previewFor].freeze
     SETTINGS_KEYS = %w[optimization maxGuaranteed scheduleAware maxPlatinum
-      maxLegendTicket targets].freeze
+      maxLegendTicket maxExtraDraws targets].freeze
     BANNER_KEYS = %w[banner lang rowsTotal rowsIncluded rowsOmitted
       conditionalTotal conditionalIncluded conditionalOmitted names rows
       conditional rarities guarantee].freeze
@@ -396,6 +397,7 @@ module BattleCatsRolls
       %w[maxGuaranteed maxPlatinum maxLegendTicket].each do |key|
         integer_value!(settings[key], 0, 100_000, key) if settings.key?(key)
       end
+      integer_value!(settings['maxExtraDraws'], 0, 30, 'maxExtraDraws') if settings.key?('maxExtraDraws')
       boolean!(settings['scheduleAware'], 'scheduleAware') if settings.key?('scheduleAware')
       if settings.key?('targets')
         array!(settings['targets'], 'find targets', max: 100)

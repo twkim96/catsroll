@@ -127,6 +127,14 @@ describe 'Frozen 870cc54d MCP contracts' do
       event_tool['description'] = changes.fetch('description')
       event_tool.fetch('inputSchema').fetch('properties')['period'] = changes.fetch('period')
     end
+    # Additive extra optimization and its bounded budget for both entry points.
+    baseline.each_value do |cases|
+      %w[catsroll_prepare catsroll_site_link].each do |name|
+        properties = cases.fetch('tools').fetch('tools').find { |tool| tool['name'] == name }.fetch('inputSchema').fetch('properties')
+        properties.fetch('optimization').fetch('enum') << 'extra'
+        properties['maxExtraDraws'] = {'type' => 'integer', 'minimum' => 0, 'maximum' => 30}
+      end
+    end
     expect(GptMcpContractSupport.capture).eq baseline
   end
 end

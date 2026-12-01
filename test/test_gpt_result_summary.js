@@ -376,3 +376,15 @@ const legacyCapture = JSON.parse(JSON.stringify(reasoningCapture));
 delete legacyCapture.banners[0].rarities;
 assert.doesNotThrow(() => summary.buildCaptured(legacyCapture));
 console.log('follow-up reasoning: base/R/G/RG/conditional rarities and legacy capture supported');
+
+const extraInput = {...routeInput, findSettings: {...routeInput.findSettings, optimization: "extra", maxExtraDraws: 5},
+  find: {...routeFind, optimization: "extra", baselineDraws: 30, baselineUberDraws: 1, maxExtraDraws: 5,
+    uberDraws: 3, extraMilestones: [{totalDraws: 30, uberDraws: 1}]}};
+const extraCapture = summary.capture(extraInput);
+assert.equal(extraCapture.input.findSettings.maxExtraDraws, 5);
+assert.equal(extraCapture.find.baselineDraws, 30);
+assert.equal(extraCapture.find.baselineUberDraws, 1);
+assert.equal(extraCapture.find.maxExtraDraws, 5);
+assert.equal(extraCapture.find.totalDraws, 35);
+assert.equal(extraCapture.find.extraMilestones, undefined);
+assert.match(summary.buildCaptured(extraCapture), /"baselineDraws":30/);

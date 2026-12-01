@@ -481,12 +481,14 @@ module BattleCatsRolls
         maxLegendTicket: integer(args.fetch('maxLegendTicket', 0), 'maxLegendTicket', 0, 20),
         scheduleAware: boolean(args.fetch('scheduleAware', false), 'scheduleAware')
       }
+      request[:maxExtraDraws] = integer(args.fetch('maxExtraDraws', 5), 'maxExtraDraws', 0, 30) if request[:optimization] == 'extra'
+      integer(args['maxExtraDraws'], 'maxExtraDraws', 0, 30) if args.key?('maxExtraDraws') && request[:optimization] != 'extra'
       request[:findEnabled] = boolean(args.fetch('findEnabled', mode == 'find' || args.key?('targetSelection') ||
         (args['targets'].is_a?(Array) && !args['targets'].empty?)), 'findEnabled')
       request[:planMode] = boolean(args.fetch('planMode', false), 'planMode')
       request[:planName] = args.fetch('planName', '')
       raise InvalidInput, 'planName must be at most 80 characters' unless request[:planName].is_a?(String) && request[:planName].size <= 80
-      raise InvalidInput, 'Unknown optimization' unless %w[cost cost40 cost50 distance balance pareto].include?(request[:optimization])
+      raise InvalidInput, 'Unknown optimization' unless %w[cost cost40 cost50 distance balance pareto extra].include?(request[:optimization])
       raise InvalidInput, 'Seed search cannot apply last; ordinary observations only' if mode == 'seek' && request[:last] != 0
 
       request[:seed] = integer(args['seed'], 'seed', 1, 4_294_967_295) if mode != 'seek' || args.key?('seed')

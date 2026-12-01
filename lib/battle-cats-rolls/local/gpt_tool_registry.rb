@@ -45,8 +45,8 @@ module BattleCatsRolls
             description: 'Explicitly permits matching platinum or legend ticket pools for every included target. Defaults to false; ticket budgets alone do not grant permission.'}}, %w[type lang event rarity]),
         findEnabled: {type: 'boolean', description: 'Find option inside Multi; targets enable it by default. Legacy mode=find opens the same Multi UI.'},
         planMode: {type: 'boolean'}, planName: {type: 'string', maxLength: 80},
-        optimization: {type: 'string', enum: %w[cost cost40 cost50 distance balance pareto]},
-        maxGuaranteed: int.call(0, 20), maxPlatinum: int.call(0, 20),
+        optimization: {type: 'string', enum: %w[cost cost40 cost50 distance balance pareto extra]},
+        maxExtraDraws: int.call(0, 30), maxGuaranteed: int.call(0, 20), maxPlatinum: int.call(0, 20),
         maxLegendTicket: int.call(0, 20), scheduleAware: {type: 'boolean'},
         rolls: {type: 'array', maxItems: 10, items: int.call(1, 1_000_000)}}, ['mode'])
       [

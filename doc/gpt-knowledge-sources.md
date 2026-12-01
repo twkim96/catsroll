@@ -185,7 +185,8 @@ Multi 조작 상세와 화면 판독은 `website`, 일정·가중치·결과 조
 | G/RG·2/7/11/15 | 원본 Gacha와 `TrackEngine.fillGuaranteed`, `MultiFindEngine.guaranteedRollCount`; `gpt-runtime.js` 직렬화 |
 | 색상·한정 강조 | `scoreRarityLabel`의 7개 구간, `EXCLUSIVES`, `tacit.css`의 공통 색상 매핑과 GPT 테마 변수 |
 | 미래 울슈레 | 공통 `multi-track.js`의 `poolWithFuture` 및 `gpt-runtime.js`의 `modifiedPool`: 선택한 풀만 복사해 음수 ID를 앞에 추가 |
-| Find 한계·일정·비용 | `multi-find-engine.js`의 `scheduleDayFor`, `betterGoal`, `search` 상태와 비용 상수 |
+| Find 한계·일정·비용·울슈레 동률 비교 | `multi-find-engine.js`의 `scheduleDayFor`, `betterGoal`, `search` 상태와 비용 상수. `test_multi_find_engine.js`에서 중복 획득·확뽑·티켓 선택과 합성 경로 전수 비교를 확인한다. |
+| Find 추가 뽑기 | `multi-find-engine.js`의 `searchExtra`와 실제 뽑기 수 제한. `test_multi_find_engine.js`에서 상한·울슈레 증가 지점·자원 사용량과 합성 경로 전수 비교를 확인한다. |
 | 실제 MCP 지원 범위 | `local/gpt_mcp.rb`의 `tools`, `prepare`, `seeker_data`; 시드 찾기 WASM 어댑터 |
 | 목표와 배너 연결 | `catsroll_events(cat_id=...)`의 실제 GachaPool 슬롯 역검색과 `prepare`의 선택 풀/허용 티켓 검증. 변신소녀 단(ID 870)을 다크 히어로즈에 잘못 설정한 사례를 회귀로 유지 |
 | 기존 배열 후속 비교·올컬 | `gpt-snapshot.js`의 구조화 캡처·희귀도, `gpt-result-summary.js`의 직접 문맥, `gpt_target_selection.rb`의 실제 슬롯 전체 목표/보유 제외. AI 후보 비교는 기기 Find 최적성 확인과 구분. `harvestCount`는 목표 외 울슈레/레레 지표이며 cost 모드 요약 합계가 아님 |
@@ -259,7 +260,7 @@ Multi 두 배너·Find 목표/예산·기존 localStorage 보존을 확인했다
 
 Multi 세부 조작은 `view/multi.erb`의 컨트롤/도움말과 `multi-track.js`, `multi-find.js`,
 `multi-find-engine.js`, `multi-plan.js`, `multi-share.js`, `table-share.js`에 대조했다.
-`website`는 버튼·필터·플랜·공유와 화면 판독을, `find`는 달력과 여섯 검색 기준의 점수/한도를 유지한다.
+`website`는 버튼·필터·플랜·공유와 화면 판독을, `find`는 달력과 검색 기준의 점수/한도를 유지한다.
 달력 엔진은 시작일 포함·종료일 제외의 날짜 비교이며 실제 시각/시간대를 조회하지 않는다.
 R/G/RG의 화살표 뒤 좌표는 다음 위치이고 별도 선행 조건과 다르다. 최근 seed 링크와 Last 입력도 구분한다.
 실제 Claude 시험에서 기존 문서의 달력/가중치 누락과 R 화살표 오독을 확인해 안내·검색어를 보강했다.

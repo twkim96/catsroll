@@ -23,6 +23,23 @@ describe 'Temporary client-computed result snapshots' do
     true
   end
 
+  would 'preserve extra Find metadata in summary and route while rejecting milestones' do
+    data = snapshot(rows: 2)
+    data['input']['findSettings'] = {'optimization' => 'extra', 'maxExtraDraws' => 5}
+    data['find'].merge!('optimization' => 'extra', 'baselineDraws' => 2, 'baselineUberDraws' => 1,
+      'maxExtraDraws' => 5, 'totalDraws' => 3, 'uberDraws' => 2)
+    store = BattleCatsRolls::GptResults.new
+    id = store.publish(data)['result_id']
+    summary = store.lookup({'result_id' => id})['find']
+    route = store.lookup({'result_id' => id, 'view' => 'route'})
+    %w[baselineDraws baselineUberDraws maxExtraDraws totalDraws uberDraws].each do |key|
+      expect(summary[key]).eq data['find'][key]
+      expect(route[key]).eq data['find'][key]
+    end
+    data['find']['extraMilestones'] = []
+    expect(invalid? { store.publish(data) }).eq true
+  end
+
   would 'expire without extending access and isolate host namespaces and restart state' do
     now = 0
     store = BattleCatsRolls::GptResults.new(clock: -> { now }, ttl: 10)

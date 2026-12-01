@@ -34,6 +34,7 @@ module BattleCatsRolls
           f: [request[:optimization], request[:maxGuaranteed], request[:maxPlatinum],
             request[:maxLegendTicket], targets.map { |target| [target[:cat_id], target[:allow_ticket] ? 1 : 0] },
             request[:scheduleAware] ? 1 : 0]}
+        payload[:f] << request[:maxExtraDraws] if request[:optimization] == 'extra'
         token = Base64.urlsafe_encode64(JSON.generate(payload).encode(Encoding::UTF_8), padding: false)
         links[:multi] = {url: "#{origin}/multi#share=#{token}",
           scope: 'arrays_and_enabled_find_settings', execution: 'client', autoCompute: true,

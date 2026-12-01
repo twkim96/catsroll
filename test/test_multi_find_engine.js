@@ -660,6 +660,174 @@ assert.strictEqual(balanceGuaranteedUberFirst.actions[0].event, "g-uber",
 assert.strictEqual(balanceGuaranteedSupaFirst.uberDraws, 11);
 assert.strictEqual(balanceGuaranteedUberFirst.rawCost, -0.54);
 
+const tieBreakTarget = {
+  lang: "kr", event: "target", pool: balanceDelayedTargetPool
+};
+const tieBreakInput = {
+  seed: 8,
+  count: 3,
+  targets: [{cat_id: 501, allow_ticket: false}],
+  events: [
+    {lang: "kr", event: "legend", pool: {...legendTicket, platinum: false}},
+    {lang: "kr", event: "uber", pool: balanceUberPool},
+    tieBreakTarget
+  ],
+  ticket: null,
+  maxPlatinum: 0
+};
+for (const [optimization, expectedCost] of [
+  ["cost", 60], ["cost40", 81], ["cost50", 99], ["distance", 60]
+]) {
+  const route = search({...tieBreakInput, optimization});
+  assert.strictEqual(route.status, "success");
+  assert.strictEqual(route.nextOffset, 6);
+  assert.strictEqual(route.costUnits, expectedCost);
+  assert.strictEqual(route.uberDraws, 2, `${optimization} counts both copies`);
+  assert.deepStrictEqual(route.actions.map(action => action.catId), [800, 800, 501]);
+}
+
+const ticketTieBreak = {
+  ...tieBreakInput,
+  events: [tieBreakTarget],
+  maxPlatinum: 1,
+  ticket: {event: "pt", pool: platinum}
+};
+const shortestWithTicket = search({...ticketTieBreak, optimization: "distance"});
+const cheapestWithoutTicket = search({...ticketTieBreak, optimization: "cost"});
+assert.strictEqual(shortestWithTicket.nextOffset, 6);
+assert.strictEqual(shortestWithTicket.platinumUses, 1,
+  "an allowed ticket can improve the Uber count at the same distance");
+assert.strictEqual(shortestWithTicket.uberDraws, 1);
+assert.strictEqual(cheapestWithoutTicket.nextOffset, 6);
+assert.strictEqual(cheapestWithoutTicket.costUnits, 60);
+assert.strictEqual(cheapestWithoutTicket.platinumUses, 0,
+  "a higher Uber count cannot increase the minimum cost");
+
+const guaranteedTieBreak = {
+  seed: 75,
+  count: 7,
+  maxGuaranteed: 1,
+  maxPlatinum: 0,
+  ticket: null,
+  targets: [{cat_id: 909, allow_ticket: false}],
+  events: [
+    {event: "short", pool: {...balanceGuaranteedSupaPool, guaranteed_rolls: 2}},
+    {event: "long-supa", pool: {...balanceGuaranteedSupaPool, guaranteed_rolls: 7}},
+    {event: "long-uber", pool: {...balanceGuaranteedUberPool, guaranteed_rolls: 7}}
+  ]
+};
+for (const optimization of ["cost", "cost40", "cost50", "distance"]) {
+  const route = search({...guaranteedTieBreak, optimization});
+  assert.strictEqual(route.status, "success");
+  assert.strictEqual(route.costUnits, 1000);
+  if (optimization === "distance") {
+    assert.strictEqual(route.nextOffset, 3, "more Ubers cannot extend the shortest route");
+    assert.strictEqual(route.uberDraws, 1);
+  } else {
+    assert.strictEqual(route.nextOffset, 13, "equal-cost routes can end farther away");
+    assert.strictEqual(route.uberDraws, 7);
+    assert.strictEqual(route.actions[0].event, "long-uber");
+  }
+}
+
+const extraInput = {
+  ...tieBreakInput,
+  optimization: "extra",
+  count: 14
+};
+const extra = search(extraInput);
+assert.strictEqual(extra.status, "success");
+assert.strictEqual(extra.baselineDraws, 3);
+assert.strictEqual(extra.baselineUberDraws, 2);
+assert.strictEqual(extra.maxExtraDraws, 5);
+assert.strictEqual(extra.totalDraws, 8);
+assert.strictEqual(extra.uberDraws, 7);
+assert.deepStrictEqual(extra.extraMilestones, [
+  {totalDraws: 6, uberDraws: 5},
+  {totalDraws: 8, uberDraws: 7}
+]);
+assert.strictEqual(extra.actions.at(-1).catId, 501,
+  "the route ends at the action that finishes the targets");
+
+const lowerExtra = search({...extraInput, maxExtraDraws: 4});
+assert.strictEqual(lowerExtra.totalDraws, 6);
+assert.strictEqual(lowerExtra.uberDraws, 5);
+assert.deepStrictEqual(lowerExtra.extraMilestones, [{totalDraws: 6, uberDraws: 5}]);
+const noExtra = search({...extraInput, maxExtraDraws: 0});
+assert.strictEqual(noExtra.totalDraws, 3);
+assert.strictEqual(noExtra.uberDraws, 2);
+assert.deepStrictEqual(noExtra.extraMilestones, []);
+
+const boundedPremium = search({
+  ...extraInput,
+  events: [
+    tieBreakTarget,
+    {event: "g", pool: {...balanceGuaranteedSupaPool, guaranteed_rolls: 2}}
+  ],
+  tickets: [
+    {event: "pt", pool: platinum},
+    {event: "lt", pool: {...platinum, platinum: "legend"}}
+  ],
+  maxGuaranteed: 1,
+  maxPlatinum: 1,
+  maxLegendTicket: 1
+});
+assert.strictEqual(boundedPremium.status, "success");
+assert.strictEqual(boundedPremium.totalDraws, 3);
+assert.strictEqual(boundedPremium.uberDraws, 0);
+assert.strictEqual(boundedPremium.guaranteedUses, 0);
+assert.strictEqual(boundedPremium.platinumUses, 0);
+assert.strictEqual(boundedPremium.legendTicketUses, 0);
+
+const guaranteedExtra = search({...guaranteedTieBreak, optimization: "extra"});
+assert.strictEqual(guaranteedExtra.baselineDraws, 7);
+assert.strictEqual(guaranteedExtra.totalDraws, 7,
+  "guaranteed bundles count each pull through the guaranteed result");
+assert.strictEqual(guaranteedExtra.guaranteedUses, 1);
+
+const sameDestinationGuarantees = [
+  {event: "fifteen", pool: pool({
+    rates: {supa: 10000},
+    guaranteedRolls: 15,
+    slots: {3: [10], 4: [99]}
+  })},
+  {event: "eleven", pool: pool({
+    rates: {rare: 10000},
+    guaranteedRolls: 11,
+    slots: {2: [1, 2], 4: [99]}
+  })}
+];
+for (const events of [sameDestinationGuarantees, sameDestinationGuarantees.slice().reverse()]) {
+  const route = search({
+    seed: 136, count: 15, optimization: "extra", maxExtraDraws: 0,
+    maxGuaranteed: 1, maxPlatinum: 0, targets: [{cat_id: 99}], events
+  });
+  assert.strictEqual(route.status, "success");
+  assert.strictEqual(route.nextOffset, 29);
+  assert.strictEqual(route.totalDraws, 11,
+    "11 pulls with rerolls beat 15 pulls to the same destination in either order");
+  assert.strictEqual(route.costUnits, 1000);
+  assert.strictEqual(route.actions[0].event, "eleven");
+}
+
+const routeLinesStart = multiFindSource.indexOf("  function routeLines(");
+const routeLinesEnd = multiFindSource.indexOf("  function formatCost(", routeLinesStart);
+const routeLines = vm.runInNewContext(
+  "(" + multiFindSource.slice(routeLinesStart, routeLinesEnd).trim() + ")",
+  {positionHtml: String, h: String}
+);
+const groupedRolls = routeLines([
+  {type: "roll", lang: "kr", event: "A", eventLabel: "배너 A",
+    start: "1A", resultLabel: "1A", next: "2A"},
+  {type: "roll", lang: "kr", event: "B", eventLabel: "배너 B",
+    start: "2A", resultLabel: "2A", next: "3A"},
+  {type: "roll", lang: "kr", event: "B", eventLabel: "배너 B",
+    start: "3A", resultLabel: "3A", next: "4A"}
+], "extra");
+assert.strictEqual(groupedRolls.length, 2);
+assert.match(groupedRolls[0], /배너 A · 레어티켓 1회/);
+assert.match(groupedRolls[1], /배너 B · 레어티켓 2회/);
+
 const paretoTargetPool = pool({
   rates: {rare: 0, supa: 0, uber: 10000, legend: 0},
   guaranteedRolls: 0,
@@ -881,10 +1049,8 @@ assert.deepStrictEqual(result.actions.map((action) => action.event),
 assert.deepStrictEqual(result.actions.map((action) => action.lang), ["jp", "kr"],
   "route actions retain each banner's region for plan drawing");
 
-// Compare the optimized search with a small exhaustive search that permits a
-// platinum ticket at every position. This guards the ticket-defense pruning
-// and state dominance rules, including proactive defense of the first rare in
-// a duplicate pair.
+// Compare the optimized search with every legal regular/ticket path to check
+// primary optimality and the Uber tie-break across rerolls and ticket limits.
 const exhaustiveEventA = pool({
   guaranteedRolls: 0,
   slots: {2: [1, 2, 1, 3], 3: [10, 11], 4: [100, 101], 5: []}
@@ -900,19 +1066,29 @@ const exhaustiveTicket = pool({
   slots: {2: [], 3: [], 4: [100, 101], 5: []}
 });
 
-function exhaustive(seed, count, last, optimization) {
-  const maxPlatinum = 2;
-  const stack = [{offset: 0, last, mask: 0, costUnits: 0, ticketUsed: 0}];
+function exhaustive(seed, count, last, optimization, budget = {}) {
+  const {maxPlatinum = 2, drawLimit = Infinity} = budget;
+  const stack = [{
+    offset: 0, last, mask: 0, costUnits: 0, ticketUsed: 0, uberDraws: 0, totalDraws: 0
+  }];
   let best = null;
+  let bestRank = null;
   const maxStart = count * 2 - 1;
   function consider(state) {
     if ((state.mask & 3) !== 3) return false;
-    const candidate = {offset: state.offset, costUnits: state.costUnits};
-    const betterDistance = !best || candidate.offset < best.offset ||
-      (candidate.offset === best.offset && candidate.costUnits < best.costUnits);
-    const betterCost = !best || candidate.costUnits < best.costUnits ||
-      (candidate.costUnits === best.costUnits && candidate.offset < best.offset);
-    if (optimization === "cost" ? betterCost : betterDistance) best = candidate;
+    const {costUnits, uberDraws, offset, totalDraws} = state;
+    const rank = {
+      cost: [costUnits, -uberDraws, offset],
+      distance: [offset, -uberDraws, costUnits],
+      extra: [-uberDraws, totalDraws, costUnits, offset]
+    }[optimization];
+    const firstDifference = rank.findIndex((value, index) =>
+      !bestRank || value !== bestRank[index]);
+    if (!bestRank || (firstDifference >= 0 &&
+        rank[firstDifference] < bestRank[firstDifference])) {
+      bestRank = rank;
+      best = state;
+    }
     return true;
   }
   function eventMask(mask, id) {
@@ -922,7 +1098,7 @@ function exhaustive(seed, count, last, optimization) {
   }
   while (stack.length) {
     const state = stack.pop();
-    if (consider(state) || state.offset > maxStart) continue;
+    if (consider(state) || state.offset > maxStart || state.totalDraws === drawLimit) continue;
     [exhaustiveEventA, exhaustiveEventB].forEach((eventPool) => {
       const rolled = FindEngine.simulateRegular(
         eventPool, seed, state.offset, state.last, 0);
@@ -931,7 +1107,9 @@ function exhaustive(seed, count, last, optimization) {
         last: rolled.lastRareId,
         mask: eventMask(state.mask, rolled.id),
         costUnits: state.costUnits + 20,
-        ticketUsed: state.ticketUsed
+        ticketUsed: state.ticketUsed,
+        uberDraws: state.uberDraws + Number(rolled.rarity === FindEngine.UBER),
+        totalDraws: state.totalDraws + 1
       });
     });
     if (state.ticketUsed < maxPlatinum) {
@@ -942,7 +1120,9 @@ function exhaustive(seed, count, last, optimization) {
         last: 0,
         mask: ticketRoll.id === 100 ? state.mask | 1 : state.mask,
         costUnits: state.costUnits + 1000,
-        ticketUsed: state.ticketUsed + 1
+        ticketUsed: state.ticketUsed + 1,
+        uberDraws: state.uberDraws + 1,
+        totalDraws: state.totalDraws + 1
       });
     }
   }
@@ -953,7 +1133,7 @@ function exhaustive(seed, count, last, optimization) {
   for (let seed = 1; seed <= 120; seed += 1) {
     const last = seed % 2 ? 0 : 1;
     const expected = exhaustive(seed, 8, last, optimization);
-    const optimized = FindEngine.search({
+    const inputs = {
       seed,
       count: 8,
       last,
@@ -969,7 +1149,8 @@ function exhaustive(seed, count, last, optimization) {
         {cat_id: 100, allow_ticket: true},
         {cat_id: 10, allow_ticket: false}
       ]
-    });
+    };
+    const optimized = FindEngine.search(inputs);
     if (!expected) {
       assert.strictEqual(optimized.status, "impossible",
         `no-path parity mode=${optimization} seed=${seed}`);
@@ -981,6 +1162,24 @@ function exhaustive(seed, count, last, optimization) {
       `destination parity mode=${optimization} seed=${seed}`);
     assert.strictEqual(optimized.costUnits, expected.costUnits,
       `cost parity mode=${optimization} seed=${seed}`);
+    assert.strictEqual(optimized.uberDraws, expected.uberDraws,
+      `Uber count parity mode=${optimization} seed=${seed}`);
+    if (optimization === "cost") {
+      const maxExtraDraws = 3;
+      const fuller = FindEngine.search({...inputs, optimization: "extra", maxExtraDraws});
+      const expectedExtra = exhaustive(seed, 8, last, "extra", {
+        maxPlatinum: expected.ticketUsed,
+        drawLimit: expected.totalDraws + maxExtraDraws
+      });
+      assert.strictEqual(fuller.status, "success", `extra status seed=${seed}`);
+      assert.strictEqual(fuller.baselineDraws, expected.totalDraws);
+      assert.strictEqual(fuller.platinumUses <= expected.ticketUsed, true);
+      assert.deepStrictEqual(
+        [fuller.uberDraws, fuller.totalDraws, fuller.costUnits, fuller.nextOffset],
+        [expectedExtra.uberDraws, expectedExtra.totalDraws,
+          expectedExtra.costUnits, expectedExtra.offset],
+        `extra route parity seed=${seed}`);
+    }
   }
 });
 

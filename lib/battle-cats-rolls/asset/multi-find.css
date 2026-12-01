@@ -32,6 +32,22 @@
   font-weight: 700;
 }
 
+.multi-find-extra-controls:not([hidden]) {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: .45rem;
+  margin-top: .6rem;
+  color: var(--multi-muted);
+  font-size: .78rem;
+}
+
+.multi-find-extra-controls > label {
+  margin: 0;
+  font-weight: 700;
+}
+
+.multi-find-extra-controls > input[type="number"],
 .multi-find-controls input[type="number"],
 .multi-find-controls input[type="text"],
 .multi-find-controls select {
@@ -53,6 +69,10 @@
 
 .multi-find-controls select {
   padding-right: 1rem;
+}
+
+.multi-find-extra-controls > input[type="number"] {
+  width: 3rem;
 }
 
 .multi-find-summary-field input {
@@ -504,6 +524,24 @@
   margin: .25rem 0;
   font-size: .78rem;
   line-height: 1.4;
+}
+
+.multi-find-extra-gains {
+  width: auto;
+  max-width: 100%;
+  margin: .45rem 0;
+  font-size: .78rem;
+}
+
+.multi-find-extra-gains caption {
+  text-align: left;
+  font-weight: 700;
+}
+
+.multi-find-extra-gains th,
+.multi-find-extra-gains td {
+  padding: .22rem .55rem;
+  text-align: right;
 }
 
 .multi-find-route-position {

@@ -127,8 +127,10 @@ describe 'local web features' do
     expect(response.body.include?('value="cost40">최소코스트(40)')).eq true
     expect(response.body.include?('value="cost50">최소코스트(50)')).eq true
     expect(response.body.include?('value="distance">최단거리')).eq true
-    expect(response.body.include?('value="balance">탐욕')).eq true
-    expect(response.body.include?('value="pareto">파레토')).eq true
+    expect(response.body.include?('value="extra">추가 뽑기')).eq true
+    expect(response.body.include?('value="balance" hidden>탐욕')).eq true
+    expect(response.body.include?('id="multi_find_extra_controls" class="multi-find-extra-controls" hidden')).eq true
+    expect(response.body.include?('value="pareto" hidden>파레토 (이전 설정)')).eq true
     expect(response.body.include?('울슈레와 레전드레어마다')).eq true
     expect(response.body.include?('각각 0.14점을 빼서')).eq true
     expect(response.body.include?('탐욕 코스트는 0점 아래로 내려가지 않으므로')).eq true

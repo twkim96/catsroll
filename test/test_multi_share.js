@@ -122,6 +122,14 @@ assert.strictEqual(codec.findSettings(
   `${optimization} survives share round trips`);
 });
 
+for (const limit of [0, 5, 30]) {
+  const extra = codec.makePayload(track, {...find, optimization: "extra", maxExtraDraws: limit}, 93, track.formIndex);
+  assert.strictEqual(codec.findSettings(codec.decode(codec.encode(extra))).maxExtraDraws, limit);
+}
+const oldExtra = {...payload, f: ["extra", 0, 0, 0, [], 0]};
+assert.strictEqual(codec.findSettings(oldExtra).maxExtraDraws, 5);
+assert.strictEqual(codec.normalize({...payload, f: ["balance", 0, 0, 0, [], 0, 12]}).f.length, 6);
+
 const legacyFindPayload = JSON.parse(JSON.stringify(payload));
 const allCollect = Array.from({length: 200}, (_, i) =>
   ({cat_id: i + 1, allow_ticket: i % 2 === 0}));

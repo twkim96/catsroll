@@ -5,8 +5,8 @@ const share = require('../lib/battle-cats-rolls/asset/multi-share.js');
 const transfer = require('../lib/battle-cats-rolls/asset/gpt-input-transfer.js');
 const ruby = `require 'battle-cats-rolls/server'; require 'json';
 BattleCatsRolls::Web.new.call('PATH_INFO'=>'/warmup');
-results=JSON.parse(ARGV[0]).map do |host,args|
- BattleCatsRolls::GptMcp.new(ui_host: host.to_sym).dispatch('tools/call', {'name'=>'catsroll_site_link','arguments'=>args})
+results=JSON.parse(ARGV[0]).map do |host,args,tool|
+ BattleCatsRolls::GptMcp.new(ui_host: host.to_sym).dispatch('tools/call', {'name'=>tool || 'catsroll_site_link','arguments'=>args})
 end
 puts "SITE_LINKS_TEST="+JSON.generate(results)`;
 const event='2019-01-23_348';
@@ -79,3 +79,20 @@ if(process.env.CATSROLL_GPT_TEST_URL) (async()=>{
   console.log('gpt-site-links browser: ordinary client array and isolated Multi/Find inputs restored');
  } finally {await browser.close();}
 })().catch(error=>{console.error(error);process.exitCode=1;});
+
+const extraRequests = [0, 30, undefined, 31, -1].map(maxExtraDraws => ['chatgpt', {...request, optimization:'extra', ...(maxExtraDraws === undefined ? {} : {maxExtraDraws})}]);
+const extraOutput = execFileSync('bundle',['exec','ruby','-EUTF-8','-Ilib','-e',ruby,JSON.stringify(extraRequests)],{encoding:'utf8',maxBuffer:16*1024*1024});
+const extras = JSON.parse(extraOutput.split('\n').find(line=>line.startsWith('SITE_LINKS_TEST=')).slice('SITE_LINKS_TEST='.length));
+for (const [index, limit] of [0, 30, 5].entries()) {
+ const data = extras[index].structuredContent;
+ assert.equal(data.request.maxExtraDraws,limit);
+ assert.equal(transfer.decode(new URL(data.websiteLinks.app.url).hash).arguments.maxExtraDraws,limit);
+ assert.equal(share.findSettings(share.fromHash(new URL(data.websiteLinks.multi.url).hash)).maxExtraDraws,limit);
+}
+assert.equal(extras[3].isError,true); assert.equal(extras[4].isError,true);
+
+const prepareRequests = [0, 30, undefined, 31, -1].map(maxExtraDraws => ['chatgpt', {...request, optimization:'extra', ...(maxExtraDraws === undefined ? {} : {maxExtraDraws})}, 'catsroll_prepare']);
+const prepareOutput = execFileSync('bundle',['exec','ruby','-EUTF-8','-Ilib','-e',ruby,JSON.stringify(prepareRequests)],{encoding:'utf8',maxBuffer:16*1024*1024});
+const prepared = JSON.parse(prepareOutput.split('\n').find(line=>line.startsWith('SITE_LINKS_TEST=')).slice('SITE_LINKS_TEST='.length));
+for (const [index, limit] of [0, 30, 5].entries()) assert.equal(prepared[index].structuredContent.request.maxExtraDraws,limit);
+assert.equal(prepared[3].isError,true); assert.equal(prepared[4].isError,true);
