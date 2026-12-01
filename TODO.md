@@ -30,6 +30,7 @@
 
 ## Features and utilities
 
+* Add pagination to custom event. Too many gacha there, over 1000
 * Localize default customized rate. superfest -> 超極ネコ祭
 * Add a dark theme. How this interacts with the mkweb theme is unclear
 * Don't use the hard coded version. Check on the disk and see if there's
@@ -43,6 +44,7 @@
 ## Help pages
 
 * Reword `lib/battle-cats-rolls/view/table_notes.erb` accordingly
+* Add legends for the event tag [G] and so on
 * Refactor `lib/battle-cats-rolls/help.rb`. It's a mess! Need DSL.
 * A workflow guide for advanced usages with the golden cat CPU icon
   * Utilizing multiple tabs with anchored positions
