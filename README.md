@@ -291,10 +291,10 @@ Build BCKR data:
 * [Godfat Multitool](https://github.com/ThereBeDersings/godfat-multitude)
 * [The Battle Cats Modding Library](https://codeberg.org/fieryhenry/tbcml)
   * [Download server data](https://codeberg.org/fieryhenry/tbcml/src/branch/master/src/tbcml/server_handler.py)
-* [貓咪大戰爭中文資訊網](https://github.com/battlecatsinfo/battlecatsinfo.github.io)
 
 The followings are mostly vibe-coded:
 
+* [貓咪大戰爭中文資訊網](https://github.com/battlecatsinfo/battlecatsinfo.github.io)
 * [NekoOptimizer](https://github.com/IliyanGavrilov/NekoOptimizer)
 * [Battle Cats Planner](https://github.com/thasmin/bcplanner)
 
