@@ -39,7 +39,7 @@
 * Show multiple banners of tracks horizontally so we can look at
   different events at the same time.
   Reference: https://ampuri.github.io/bc-normal-seed-tracking/
-  and https://ampuri.github.io/godfat-multi/
+  and https://therebedersings.github.io/godfat-multitude/
 
 ## Help pages
 
