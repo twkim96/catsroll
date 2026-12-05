@@ -49,34 +49,34 @@ module BattleCatsRolls
     ].freeze # rubocop:disable Layout/MultilineArrayBraceLayout
 
     CuratedBanners = Set.new([
-      0, # Tales of the Nekoluga
+      0, # The Nekoluga Family
       1, # The Dynamites
       2, # Sengoku Wargods Vajiras
       3, # Galaxy Gals
-      4, # Dragon Emperors
-      5, # Red Busters
-      6, # Ultra Souls
+      4, # DRAGON EMPERORS
+      5, # RED BUSTERS
+      6, # Ancient Heroes: Ultra Souls
       7, # Dark Heroes
-      8, # Halloween
+      8, # Halloween Carnival
       9, # Xmas Gals
-      18, # Almighties
-      19, # Uberfest
-      22, # Air Busters
-      24, # Iron Legion
+      18, # The Almighties: The Majestic Zeus
+      19, # UBERFEST
+      22, # AIR BUSTERS
+      24, # IRON LEGION
       26, # Easter Carnival
-      27, # Epicfest
+      27, # EPICFEST
       28, # Girls & Monsters
-      32, # Metal Busters
-      33, # Elemental Pixies
-      45, # Wave Busters
-      47, # DynastyFest
-      48, # Valentine's Gals
+      32, # METAL BUSTERS
+      33, # ELEMENTAL PIXIES
+      45, # WAVE BUSTERS
+      47, # Dynasty Fest
+      48, # Valentine Gals
       50, # Royalfest
       52, # White Day
       53, # June Bride
       56, # Colossus Busters
-      64, # Gals of Summer Sunshine
-      65, # Gals of Summer Blue Ocean
+      64, # Gals of Summer: Sunshine
+      65, # Gals of Summer: Blue Ocean
     ]).freeze
 
     def self.load_ball lang

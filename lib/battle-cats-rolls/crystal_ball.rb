@@ -14,13 +14,13 @@ module BattleCatsRolls
         cats_builder.preserved_gacha, gacha_with_series_id, lang)
       gacha_with_event = guess_gacha_events(gacha_with_name, events.gacha)
 
-      new(deep_freeze({
+      new({
         'cats' => cats_builder.cats,
         'gacha' => gacha_with_event,
         'banners' => set_banners_with_last_event(
           gacha_with_series_id, events.gacha),
         'events' => events.gacha
-      }), lang)
+      }, lang)
     end
 
     def self.load dir, lang
@@ -233,17 +233,24 @@ module BattleCatsRolls
       end
     end
 
-    def each_gacha_pool name_index, gacha_filtered=gacha
+    def each_gacha_pool name_index, pool: gacha, banner: nil
       ubers = cats_by_rarity[Cat::Uber].keys
       legends = cats_by_rarity[Cat::Legend].keys
 
-      gacha_filtered.reverse_each do |gacha_id, gacha_data|
-        event = events[gacha_data['event']]
+      pool.reverse_each do |gacha_id, gacha_data|
+        event_name = events.dig(gacha_data['event'], 'name')
+        name = if banner.nil?
+          "#{gacha_data['name']} - #{event_name}".
+            gsub(/^ -|- $/, '') # Same as strip('- ') in Ruby 4
+        else
+          event_name
+        end
+
         title =
           if similarity = gacha_data['similarity']
-            "(#{similarity}%) #{event['name']}"
+            "(#{similarity}%) #{name}"
           else
-            event&.dig('name') ||
+            name ||
               hint_gacha_name(name_index, gacha_data['cats'], ubers, legends)
           end
 

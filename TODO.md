@@ -117,19 +117,29 @@
 
 ## Features and utilities
 
+* Add pagination to custom event. Too many gacha there, over 1000
 * Localize default customized rate. superfest -> 超極ネコ祭
 * Add a dark theme. How this interacts with the mkweb theme is unclear
 * Don't use the hard coded version. Check on the disk and see if there's
   a newer version apk and use that instead.
 * Normal gacha banners and tracks. Possibly with a new menu item
-* Show multiple banners of tracks horizontally so we can look at
-  different events at the same time.
   Reference: https://ampuri.github.io/bc-normal-seed-tracking/
-  and https://ampuri.github.io/godfat-multi/
+  Source: https://github.com/ampuri/bc-normal-seed-tracking
+* Show multiple banners of tracks horizontally so we can look at
+  different events at the same time. Reference:
+  https://therebedersings.github.io/godfat-multitude/
+  Source: https://github.com/ThereBeDersings/godfat-multitude
+  * Even more:
+    * https://neko-optimizer.vercel.app/ Source:
+      https://github.com/IliyanGavrilov/NekoOptimizer
+    * https://catcpu.com/ Source: https://github.com/thasmin/bcplanner
+    * https://battlecatsstats.com/seed-tracker No source
+    * https://catseed.vercel.app No Source
 
 ## Help pages
 
 * Reword `lib/battle-cats-rolls/view/table_notes.erb` accordingly
+* Add legends for the event tag [G] and so on
 * Refactor `lib/battle-cats-rolls/help.rb`. It's a mess! Need DSL.
 * A workflow guide for advanced usages with the golden cat CPU icon
   * Utilizing multiple tabs with anchored positions
