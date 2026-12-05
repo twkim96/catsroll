@@ -240,18 +240,18 @@ module BattleCatsRolls
       pool.reverse_each do |gacha_id, gacha_data|
         event_name = events.dig(gacha_data['event'], 'name')
         name = if banner.nil?
-          "#{gacha_data['name']} - #{event_name}".
-            gsub(/^ -|- $/, '') # Same as strip('- ') in Ruby 4
+          [gacha_data['name'], event_name].compact.reject(&:empty?).join(' - ')
         else
           event_name
         end
 
         title =
-          if similarity = gacha_data['similarity']
+          if name.to_s.empty?
+            hint_gacha_name(name_index, gacha_data['cats'], ubers, legends)
+          elsif similarity = gacha_data['similarity']
             "(#{similarity}%) #{name}"
           else
-            name ||
-              hint_gacha_name(name_index, gacha_data['cats'], ubers, legends)
+            name
           end
 
         yield(gacha_id, "#{gacha_id}: #{title}")
