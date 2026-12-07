@@ -1,9 +1,0 @@
-{
-  "description": "Missing headers",
-  "action": "managed_challenge",
-  "enabled": true,
-  "position": {
-    "index": 3
-  },
-  "expression": "(\n  http.user_agent contains \"Chrome/\"\n  and (http.user_agent contains \"Macintosh\" or http.user_agent contains \"X11; Linux\")\n  and (\n    not any(http.request.headers.names[*] eq \"sec-fetch-mode\")\n    or not any(http.request.headers.names[*] eq \"accept-language\")\n  )\n)\nand not cf.client.bot"
-}
