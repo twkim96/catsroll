@@ -1,0 +1,9 @@
+{
+  "description": "Missing sec-ch-ua",
+  "action": "managed_challenge",
+  "enabled": true,
+  "position": {
+    "index": 1
+  },
+  "expression": "(\n  http.user_agent contains \"Chrome/\"\n  and not http.user_agent contains \"Android\"\n  and not any(http.request.headers.names[*] eq \"sec-ch-ua\")\n)\nand not cf.client.bot"
+}
