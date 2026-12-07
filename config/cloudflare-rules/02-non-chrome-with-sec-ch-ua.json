@@ -5,5 +5,5 @@
   "position": {
     "index": 2
   },
-  "expression": "(\n  http.user_agent contains \"Mozilla/\"\n  and not any(http.request.headers.names[*] eq \"accept-language\")\n) or (\n  (\n    http.user_agent contains \"Firefox/\"\n    or (http.user_agent contains \"Safari/\" and not http.user_agent contains \"Chrome/\")\n  )\n  and any(http.request.headers.names[*] eq \"sec-ch-ua\")\n)"
+  "expression": "(\n  http.user_agent contains \"Mozilla/\"\n  and not any(http.request.headers.names[*] eq \"accept-language\")\n) or (\n  (\n    http.user_agent contains \"Firefox/\"\n    or (http.user_agent contains \"Safari/\" and not http.user_agent contains \"Chrome/\")\n  )\n  and any(http.request.headers.names[*] eq \"sec-ch-ua\")\n) and not cf.client.bot"
 }

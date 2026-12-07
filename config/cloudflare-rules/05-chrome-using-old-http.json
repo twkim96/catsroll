@@ -5,5 +5,5 @@
   "position": {
     "index": 5
   },
-  "expression": "(http.user_agent contains \"Chrome/\" and http.request.version in {\"HTTP/1.0\" \"HTTP/1.1\"})"
+  "expression": "(http.user_agent contains \"Chrome/\" and http.request.version in {\"HTTP/1.0\" \"HTTP/1.1\"} and not cf.client.bot)"
 }
