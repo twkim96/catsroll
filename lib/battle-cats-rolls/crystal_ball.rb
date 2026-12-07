@@ -239,8 +239,9 @@ module BattleCatsRolls
 
       pool.reverse_each do |gacha_id, gacha_data|
         event_name = events.dig(gacha_data['event'], 'name')
-        name = if banner.nil?
-          "#{gacha_data['name']} - #{event_name}".
+        gacha_name = gacha_data['name']
+        name = if banner.nil? && (event_name || gacha_name)
+          "#{gacha_name} - #{event_name}".
             gsub(/^ -|- $/, '') # Same as strip('- ') in Ruby 4
         else
           event_name
