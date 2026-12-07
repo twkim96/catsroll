@@ -3,7 +3,7 @@
   "action": "managed_challenge",
   "enabled": true,
   "position": {
-    "index": 1
+    "index": 3
   },
   "expression": "(\n  http.user_agent contains \"Chrome/\"\n  and not http.user_agent contains \"Android\"\n  and (\n    not any(http.request.headers.names[*] eq \"sec-ch-ua\")\n    or not any(http.request.headers.names[*] eq \"sec-fetch-mode\")\n    or not any(http.request.headers.names[*] eq \"accept-language\")\n  )\n)\nand not cf.client.bot"
 }
