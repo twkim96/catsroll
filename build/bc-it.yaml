@@ -16,7 +16,7 @@ cats:
     growth: [20, 20, 20, 20, 20, 20, 10, 10, 10, 10, 10]
   3:
     name: [Gatto ascia, Gatto prode, Gatto oscuro]
-    desc: ["Un gatto grintoso, ha il combattimento nel sangue.\nEfficace vs i nemici rossi.", "Audace aspirante eroe, ha il combattimento nel sangue.\nEfficace vs i nemici rossi.", "Aspirante antieroe dal carattere spigoloso,\nha il combattimento nel sangue.\nEfficace vs i nemici rossi."]
+    desc: ["Un gatto grintoso. Ha il combattimento nel sangue.\nEfficace vs i nemici rossi.", "Audace aspirante eroe. Ha il combattimento nel sangue.\nEfficace vs i nemici rossi.", "Aspirante antieroe dal carattere spigoloso,\nha il combattimento nel sangue.\nEfficace vs i nemici rossi."]
     stat: [{health: 200, knockbacks: 3, speed: 12, cost: 200, production_cooldown: 105, attack_cooldown: 10, range: 150, width: 320, damage_0: 25, attack_time_0: 8, against_red: 1, strong: 1, attack_duration: 15}, {health: 200, knockbacks: 3, speed: 12, cost: 200, production_cooldown: 105, attack_cooldown: 10, range: 150, width: 320, damage_0: 25, attack_time_0: 8, against_red: 1, strong: 1, attack_duration: 15}, {health: 400, knockbacks: 3, speed: 12, cost: 200, production_cooldown: 150, attack_cooldown: 10, range: 150, width: 320, damage_0: 50, attack_time_0: 8, against_red: 1, strong: 1, attack_duration: 16}]
     rarity: 0
     max_level: 110
@@ -222,7 +222,7 @@ cats:
     growth: [20, 20, 20, 20, 20]
   19:
     name: [Gatto ninja, Gatto ninja rana, Gatto ninja volante]
-    desc: ["Ha studiato le arti shinobi in un villaggio nascosto.\nRivale del Gatto ascia. 10 vittorie, 1 sconfitta.\nEfficace vs i nemici rossi.", "Affiancato da un veicolo anfibio top, per maggiore mobilità.\nSostiene sempre di essere superiore al Gatto ascia.\nEfficace vs i nemici rossi.", "Danza nel cielo usando tecniche ninja avanzate!\nAbbastanza conveniente per la produzione di massa di shinobi.\nEfficace vs i nemici rossi."]
+    desc: ["Ha studiato le arti shinobi in un villaggio nascosto.\nRivale del Gatto ascia. 10 vittorie, 1 sconfitta.\nEfficace vs i nemici rossi.", "Affiancato da un asso degli anfibi per maggiore mobilità.\nSostiene sempre di essere superiore al Gatto ascia.\nEfficace vs i nemici rossi.", "Danza nel cielo usando tecniche ninja avanzate!\nAbbastanza conveniente per la produzione di massa di shinobi.\nEfficace vs i nemici rossi."]
     stat: [{health: 240, knockbacks: 3, speed: 13, cost: 200, production_cooldown: 105, attack_cooldown: 4, range: 150, width: 320, damage_0: 14, attack_time_0: 6, trigger_effects_0: 1, damage_1: 14, attack_time_1: 14, trigger_effects_1: 1, against_red: 1, strong: 1, attack_duration: 17}, {health: 240, knockbacks: 3, speed: 13, cost: 200, production_cooldown: 105, attack_cooldown: 4, range: 150, width: 320, damage_0: 14, attack_time_0: 6, trigger_effects_0: 1, damage_1: 14, attack_time_1: 14, trigger_effects_1: 1, against_red: 1, strong: 1, attack_duration: 17}, {health: 240, knockbacks: 3, speed: 10, cost: 150, production_cooldown: 105, attack_cooldown: 8, range: 150, width: 320, damage_0: 28, attack_time_0: 6, trigger_effects_0: 1, against_red: 1, strong: 1, attack_duration: 17}]
     rarity: 1
     max_level: 50
@@ -649,7 +649,7 @@ cats:
         minmax: [[2, 20]]
   41:
     name: [Gatto vasca, Gatto vasca sexy, Gatto vasca di lusso]
-    desc: ["Un eroe che attacca a distanza, sempre fresco e\npulito anche tra la sporcizia del campo di battaglia.\nDanni enormi contro i nemici rossi.", "Questo eroe a distanza è sempre in ordine e immacolato\nperché elimina ogni pelo indesiderato con la ceretta.\nDanni enormi contro i nemici rossi.", "Attaccante a distanza che fa il bagno in una vasca dorata\nsu misura, acquistata con denaro riciclato.\nDanni enormi contro i nemici rossi."]
+    desc: ["Un eroe che attacca a distanza, sempre fresco e\npulito anche tra la sporcizia del campo di battaglia.\nDanni enormi contro i nemici rossi.", "Questo eroe a distanza è sempre in ordine e immacolato\nperché elimina ogni pelo indesiderato con la ceretta.\nDanni enormi contro i nemici rossi.", "Attacca a distanza e fa il bagno in una vasca dorata\nsu misura, acquistata con denaro riciclato.\nDanni enormi contro i nemici rossi."]
     stat: [{health: 400, knockbacks: 3, speed: 9, cost: 500, production_cooldown: 600, attack_cooldown: 80, range: 400, width: 320, damage_0: 400, attack_time_0: 35, against_red: 1, massive_damage: 1, attack_duration: 91}, {health: 700, knockbacks: 3, speed: 9, cost: 500, production_cooldown: 600, attack_cooldown: 80, range: 400, width: 320, damage_0: 600, attack_time_0: 35, against_red: 1, massive_damage: 1, attack_duration: 69}, {health: 1200, knockbacks: 3, speed: 9, cost: 500, production_cooldown: 600, attack_cooldown: 55, range: 400, width: 320, damage_0: 600, attack_time_0: 35, against_red: 1, massive_damage: 1, attack_duration: 69}]
     rarity: 3
     max_level: 120
@@ -693,7 +693,7 @@ cats:
         minmax: [[2, 20]]
   43:
     name: [Geligatta, Geligatta regina, Geligatta di cristallo]
-    desc: ["Un Gatto incantato da una ragazza magica che\ndiscende dai regni ghiacciati.\nAttacchi ad area possono immobilizzare i nemici rossi.", "In cambio della vita eterna, questo Gatto\nsi è fatto congelare per sempre in un blocco di ghiaccio.\nAttacchi ad area possono immobilizzare i nemici rossi.", "Questa fanciulla gelata ora è una regina di ghiaccio e ha\nun Gatto servo, un cristallo splendente che veglia su di lei.\nGli attacchi ad area immobilizzano i nemici rossi."]
+    desc: ["Un Gatto incantato da una ragazza magica che\ndiscende dai regni ghiacciati.\nAttacchi ad area possono immobilizzare i nemici rossi.", "In cambio della vita eterna, questo Gatto\nsi è fatto congelare per sempre in un blocco di ghiaccio.\nAttacchi ad area possono immobilizzare i nemici rossi.", "Questa gelida fanciulla ora è una regina di ghiaccio e il\nsuo Gatto servo è un cristallo splendente che veglia su di lei.\nGli attacchi ad area immobilizzano i nemici rossi."]
     stat: [{health: 1400, knockbacks: 3, speed: 8, cost: 2200, production_cooldown: 1000, attack_cooldown: 65, range: 325, width: 320, area_effect: 1, damage_0: 900, attack_time_0: 54, against_red: 1, freeze_chance: 50, freeze_duration: 120, attack_duration: 70}, {health: 2000, knockbacks: 3, speed: 8, cost: 2200, production_cooldown: 1000, attack_cooldown: 65, range: 325, width: 320, area_effect: 1, damage_0: 1300, attack_time_0: 54, against_red: 1, freeze_chance: 50, freeze_duration: 120, attack_duration: 70}, {health: 2000, knockbacks: 3, speed: 8, cost: 2200, production_cooldown: 1000, attack_cooldown: 65, range: 425, width: 320, area_effect: 1, damage_0: 1800, attack_time_0: 54, against_red: 1, freeze_chance: 100, freeze_duration: 120, attack_duration: 70}]
     rarity: 4
     max_level: 130
@@ -755,7 +755,7 @@ cats:
         ultra: 1
   45:
     name: [Gatto demone minore, Gatto demone maggiore, Gatto Balrog maggiore]
-    desc: ["Felino infernale spinto a vendere la propria anima\nai poteri demoniaci per la sua sete di potere.\nSferra un colpo devastante su un singolo bersaglio.", "Felino infernale per cui nemmeno la possessione da parte\ndelle forze del male riesce a placare la sua sete di potere.\nSferra un colpo devastante su un singolo bersaglio.", "Eoni trascorsi a vagare nell'abisso lo hanno\nreso folle con ambizioni infernali.\nSferra colpi singoli spietatamente brutali."]
+    desc: ["Felino infernale spinto a vendere la propria anima\nai poteri demoniaci per la sua sete di potere.\nSferra un colpo devastante su un singolo bersaglio.", "Felino infernale la cui sete di potere non viene placata\nneanche dalla possessione da parte delle forze del male.\nSferra un colpo devastante su un singolo bersaglio.", "Eoni trascorsi a vagare nell'abisso lo hanno\nreso un folle dalle ambizioni infernali.\nSferra colpi singoli spietatamente brutali."]
     stat: [{health: 2200, knockbacks: 3, speed: 12, cost: 2000, production_cooldown: 555, attack_cooldown: 20, range: 180, width: 320, damage_0: 1650, attack_time_0: 28, immune_weaken: 1, attack_duration: 67}, {health: 2900, knockbacks: 3, speed: 12, cost: 2000, production_cooldown: 555, attack_cooldown: 20, range: 180, width: 320, damage_0: 2250, attack_time_0: 28, immune_weaken: 1, attack_duration: 67}, {health: 3900, knockbacks: 3, speed: 12, cost: 2000, production_cooldown: 555, attack_cooldown: 20, range: 180, width: 320, damage_0: 3750, attack_time_0: 28, immune_weaken: 1, attack_duration: 67}]
     rarity: 4
     max_level: 130
@@ -808,7 +808,7 @@ cats:
         minmax: [[10, 100]]
   48:
     name: [Vichingatto, Gatthor, Maximum il combattente]
-    desc: ["Feroce guerriero che sogna di vivere in un GDR.\nEfficace contro i nemici rossi.", "Ha ordinato un'armatura personalizzata per\nrealizzare il suo sogno di vivere in un regno fantasy.\nEfficace contro i nemici rossi.", "Sostiene che il suo leggendario equipaggiamento sia un dono\nreale, ma ha ancora l'etichetta di spedizione attaccata.\nEfficace contro i nemici rossi. (Attacco ad area)"]
+    desc: ["Feroce guerriero che sogna di vivere in un GDR.\nEfficace contro i nemici rossi.", "Ha ordinato un'armatura completa personalizzata per\nrealizzare il suo sogno di vivere in un regno fantasy.\nEfficace contro i nemici rossi.", "Sostiene che il suo leggendario equipaggiamento sia un dono\nreale, ma ha ancora l'etichetta di spedizione attaccata.\nEfficace contro i nemici rossi. (Attacco ad area)"]
     stat: [{health: 665, knockbacks: 3, speed: 11, cost: 350, production_cooldown: 190, attack_cooldown: 5, range: 140, width: 320, damage_0: 80, attack_time_0: 16, against_red: 1, strong: 1, attack_duration: 24}, {health: 765, knockbacks: 3, speed: 11, cost: 350, production_cooldown: 190, attack_cooldown: 5, range: 140, width: 320, damage_0: 90, attack_time_0: 16, against_red: 1, strong: 1, attack_duration: 24}, {health: 1530, knockbacks: 3, speed: 11, cost: 350, production_cooldown: 190, attack_cooldown: 5, range: 140, width: 320, area_effect: 1, damage_0: 90, attack_time_0: 16, against_red: 1, strong: 1, attack_duration: 24}]
     rarity: 2
     max_level: 130
@@ -827,7 +827,7 @@ cats:
         minmax: [[2, 20]]
   49:
     name: [Gatto pirata, Gatto capitano, Pirata Barbagatto]
-    desc: ["Hai letto ONE manga sui pirati e all'improvviso\nti ritrovi in una missione per dominare i mari...\nPotrebbe respingere i nemici rossi.", "Questa vita da pirata non è \"solo una fase\", mamma!\nNon sa nuotare, ma non per colpa di quei frutti strani.\nPotrebbe respingere i nemici rossi.", "Basta ONE film di successo e ben presto ti ritrovi\ncon una squadra eterogenea e un'estetica tutta nuova...\nPotrebbe respingere i nemici rossi."]
+    desc: ["Hai letto ONE manga sui pirati e all'improvviso\nti ritrovi in una missione per dominare i mari...\nPotrebbe respingere i nemici rossi.", "Questa vita da pirata non è \"solo una fase\", mamma!\nNon sa nuotare, ma non per colpa di quei frutti strani.\nPotrebbe respingere i nemici rossi.", "Basta un film di successo e ben presto ti ritrovi\ncon una squadra variegata e un'estetica tutta nuova...\nPotrebbe respingere i nemici rossi."]
     stat: [{health: 305, knockbacks: 3, speed: 8, cost: 340, production_cooldown: 220, attack_cooldown: 18, range: 270, width: 320, damage_0: 33, attack_time_0: 10, against_red: 1, knockback_chance: 30, attack_duration: 37}, {health: 350, knockbacks: 3, speed: 8, cost: 340, production_cooldown: 220, attack_cooldown: 18, range: 270, width: 320, damage_0: 43, attack_time_0: 10, against_red: 1, knockback_chance: 30, attack_duration: 37}, {health: 900, knockbacks: 3, speed: 8, cost: 340, production_cooldown: 220, attack_cooldown: 18, range: 300, width: 320, damage_0: 43, attack_time_0: 10, against_red: 1, knockback_chance: 40, attack_duration: 37}]
     rarity: 2
     max_level: 130
@@ -911,7 +911,7 @@ cats:
         minmax: [[2, 20]]
   53:
     name: [Sciamiao, Gatto negromante, Gatto necrodanzante]
-    desc: ["Comunica con una dimensione sovrannaturale!\n(Da quello che c'è scritto su wiki...)\nPotrebbe immobilizzare i fluttuanti.", "Nella sua arroganza, ha tentato di comandare gli spiriti,\nma ha finito invece per essere posseduto.\nPotrebbe immobilizzare i fluttuanti.", "La sua danza ammaliante è alimentata da poteri oscuri.\nHa coniato la frase \"tutti coloro che ballano sono amici\".\nPotrebbe immobilizzare i fluttuanti più a lungo."]
+    desc: ["Comunica con il sovrannaturale!\n(È quello che c'è scritto sulla Wiki...)\nPotrebbe immobilizzare i nemici fluttuanti.", "Nella sua arroganza, ha tentato di comandare gli spiriti,\nma ha finito invece per essere posseduto.\nPotrebbe immobilizzare i fluttuanti.", "La sua danza ammaliante è alimentata da poteri oscuri.\nHa coniato la frase \"tutti coloro che ballano sono amici\".\nPotrebbe immobilizzare i fluttuanti più a lungo."]
     stat: [{health: 316, knockbacks: 3, speed: 10, cost: 340, production_cooldown: 220, attack_cooldown: 16, range: 250, width: 320, damage_0: 45, attack_time_0: 23, against_float: 1, freeze_chance: 20, freeze_duration: 60, attack_duration: 44}, {health: 370, knockbacks: 3, speed: 10, cost: 340, production_cooldown: 220, attack_cooldown: 16, range: 250, width: 320, damage_0: 55, attack_time_0: 23, against_float: 1, freeze_chance: 20, freeze_duration: 60, attack_duration: 44}, {health: 370, knockbacks: 3, speed: 10, cost: 340, production_cooldown: 220, attack_cooldown: 16, range: 300, width: 320, damage_0: 75, attack_time_0: 23, against_float: 1, freeze_chance: 20, freeze_duration: 90, attack_duration: 44}]
     rarity: 2
     max_level: 130
@@ -1009,7 +1009,7 @@ cats:
         ultra: 1
   59:
     name: [Gatto spadaccino, Miaoestro di spada, Gatto Duellante elementale]
-    desc: ["Un guerriero veterano che infonde magie elementali in\nogni fendente della sua lama letale. La spada fiammeggiante\ninfligge danni enormi ai nemici rossi.", "Impugna due armi arcane, abbinando la magia con\nabilità marziali d'élite. Ogni spada fiammeggiante\ninfligge danni enormi ai nemici rossi.", "Le sue lame sono un'estensione della sua stessa anima:\ncon ogni fendente, comanda le forze della natura.\nLe fiamme infliggono danni enormi ai nemici rossi."]
+    desc: ["Un guerriero veterano che infonde magie elementali in\nogni fendente della sua lama letale. La spada fiammeggiante\ninfligge danni enormi ai nemici rossi.", "Impugna due armi arcane, abbinando la\nmagia con abilità marziali d'élite. Ogni spada ardente\ninfligge danni enormi ai nemici rossi.", "Le sue lame sono un'estensione della sua stessa anima:\ncon ogni fendente, comanda le forze della natura.\nLe fiamme infliggono danni enormi ai nemici rossi."]
     stat: [{health: 550, knockbacks: 3, speed: 11, cost: 420, production_cooldown: 200, attack_cooldown: 5, range: 155, width: 320, damage_0: 100, attack_time_0: 8, against_red: 1, massive_damage: 1, attack_duration: 32}, {health: 650, knockbacks: 3, speed: 11, cost: 420, production_cooldown: 200, attack_cooldown: 5, range: 155, width: 320, damage_0: 110, attack_time_0: 8, against_red: 1, massive_damage: 1, attack_duration: 32}, {health: 1000, knockbacks: 3, speed: 11, cost: 420, production_cooldown: 200, attack_cooldown: 5, range: 155, width: 320, damage_0: 200, attack_time_0: 8, against_red: 1, massive_damage: 1, attack_duration: 32}]
     rarity: 2
     max_level: 130
@@ -1294,7 +1294,7 @@ cats:
     growth: [20, 20, 20, 20, 20]
   80:
     name: [Gattadulto, Gatto malato, Gatto detenuto]
-    desc: ["Un Gatto che ha raggiunto l'età legale per bere.\nRicorda di bere sempre responsabilmente!\nEfficace contro i nemici rossi.", "Si è fatto prendere la mano e ha festeggiato troppo.\nTutto con moderazione!\nEfficace contro i nemici rossi.", "Dopo venti drink, l'hanno dovuto legare per il suo bene!\nIn qualche modo ha ottenuto attacchi a lungo raggio\ned è efficace contro i nemici rossi!"]
+    desc: ["Un Gatto che ha finalmente raggiunto l'età legale per bere.\nRicorda di bere sempre responsabilmente!\nEfficace contro i nemici rossi.", "Si è fatto prendere la mano e ha festeggiato troppo.\nCi vuole moderazione!\nEfficace contro i nemici rossi.", "Dopo venti drink, l'hanno dovuto legare\nper il suo stesso bene! In qualche modo ha ottenuto\nattacchi a lungo raggio ed è efficace contro i rossi!"]
     stat: [{health: 550, knockbacks: 2, speed: 5, cost: 690, production_cooldown: 220, attack_cooldown: 60, range: 120, width: 320, damage_0: 350, attack_time_0: 22, against_red: 1, strong: 1, attack_duration: 60}, {health: 550, knockbacks: 2, speed: 5, cost: 690, production_cooldown: 220, attack_cooldown: 60, range: 120, width: 320, damage_0: 350, attack_time_0: 22, against_red: 1, strong: 1, attack_duration: 60}, {health: 550, knockbacks: 2, speed: 5, cost: 690, production_cooldown: 550, attack_cooldown: 55, range: 475, width: 320, damage_0: 350, long_range_0: 450, long_range_offset_0: 200, attack_time_0: 32, against_red: 1, strong: 1, attack_duration: 70}]
     rarity: 2
     max_level: 50
@@ -1315,7 +1315,7 @@ cats:
     growth: [20, 20, 20, 20, 20]
   83:
     name: [Ninja blu, Ninja arancione]
-    desc: ["Ha studiato il ninjutsu sui manga.\nPiù efficace del Gatto ascia: SÌ!\nVolete combattere, nemici rossi?", "Ha approfondito gli studi con gli anime.\nPiù efficace del Gatto ascia: SÌ!\nVolete combattere, nemici rossi?"]
+    desc: ["Ha studiato il ninjutsu sui manga.\nPiù forte del Gatto ascia: SÌ!\nVolete combattere, nemici rossi?", "Ha approfondito gli studi con gli anime.\nPiù forte del Gatto ascia: SÌ!\nVolete combattere, nemici rossi?"]
     stat: [{health: 255, knockbacks: 3, speed: 13, cost: 200, production_cooldown: 105, attack_cooldown: 4, range: 154, width: 320, damage_0: 15, attack_time_0: 6, trigger_effects_0: 1, damage_1: 15, attack_time_1: 14, trigger_effects_1: 1, against_red: 1, strong: 1, attack_duration: 17}, {health: 255, knockbacks: 3, speed: 13, cost: 200, production_cooldown: 105, attack_cooldown: 4, range: 154, width: 320, damage_0: 15, attack_time_0: 6, trigger_effects_0: 1, damage_1: 15, attack_time_1: 14, trigger_effects_1: 1, against_red: 1, strong: 1, attack_duration: 17}]
     rarity: 1
     max_level: 60
@@ -1753,7 +1753,7 @@ cats:
     growth: [20, 20, 20, 20, 20]
   123:
     name: [Regina Vacanziera, Gatta segretaria, Gatta centralino]
-    desc: ["Una timida impiegata e un'attaccante media.\nLe piace cambiare personalità in vacanza!\nAttacca velocemente ed è efficace contro i nemici rossi.", "Come da titolo: una tipica impiegata.\nMa cosa succede dopo il lavoro...?\nAttacca velocemente ed è efficace contro i nemici rossi.", "Si fa insultare dai clienti e dai capi tutto il giorno.\nMa quando stacca, le cose cambiano...\nEfficace contro i nemici rossi, può respingere."]
+    desc: ["Una timida impiegata che attacca a media distanza.\nLe piace trasgredire in vacanza!\nAttacca velocemente ed è efficace contro i nemici rossi.", "Come da titolo: una tipica impiegata.\nMa cosa succede dopo il lavoro...?\nAttacca velocemente ed è efficace contro i nemici rossi.", "Si fa insultare dai clienti e dai capi tutto il giorno.\nMa quando stacca, le cose cambiano...\nEfficace contro i nemici rossi, può respingere."]
     stat: [{health: 699, knockbacks: 2, speed: 6, cost: 960, production_cooldown: 220, attack_cooldown: 60, range: 220, width: 320, damage_0: 580, attack_time_0: 78, trigger_effects_0: 1, against_red: 1, strong: 1, attack_duration: 110}, {health: 699, knockbacks: 2, speed: 6, cost: 960, production_cooldown: 220, attack_cooldown: 54, range: 220, width: 320, damage_0: 319, attack_time_0: 78, trigger_effects_0: 1, damage_1: 319, attack_time_1: 90, trigger_effects_1: 1, against_red: 1, strong: 1, attack_duration: 110}, {health: 699, knockbacks: 2, speed: 9, cost: 960, production_cooldown: 220, range: 250, width: 320, damage_0: 638, attack_time_0: 80, trigger_effects_0: 1, against_red: 1, strong: 1, knockback_chance: 40, attack_duration: 115}]
     rarity: 2
     max_level: 50
@@ -2278,9 +2278,9 @@ cats:
         max_level: 10
         minmax: [[2, 20]]
   160:
-    name: [Kalisa, Kalisa χ, Kalisa Divina χ]
-    desc: ["Ha quasi distrutto la scuola il primo\ngiorno di lezioni con la magia oscura della sua spada.\nDanni enormi contro angelici. (Danni ad area)", "Ha spedito il preside nell'aldilà durante\nla cerimonia del diploma. Alcune cose non cambiano mai.\nDanni enormi contro angelici. (Danni ad area)", "Tutti i bravi ragazzi che le confessano il proprio amore\npresto si trovano \"diplomati\" nell'altro mondo.\nDanni enormi contro angelici. (Danni ad area)"]
-    stat: [{health: 1520, knockbacks: 5, speed: 27, cost: 2750, production_cooldown: 1100, range: 325, width: 320, area_effect: 1, damage_0: 1100, attack_time_0: 40, against_angel: 1, massive_damage: 1, attack_duration: 150}, {health: 2540, knockbacks: 5, speed: 27, cost: 2750, production_cooldown: 1100, range: 325, width: 320, area_effect: 1, damage_0: 1800, attack_time_0: 40, against_angel: 1, massive_damage: 1, attack_duration: 150}, {health: 2540, knockbacks: 5, speed: 27, cost: 2750, production_cooldown: 1100, range: 355, width: 320, area_effect: 1, damage_0: 2500, attack_time_0: 40, against_angel: 1, massive_damage: 1, attack_duration: 150}]
+    name: [Kalisa, Kalisa χ, Kalisa Divina χ, Kalisa suprema χ]
+    desc: ["Ha quasi distrutto la scuola il primo\ngiorno di lezioni con la magia oscura della sua spada.\nDanni enormi contro angelici. (Danni ad area)", "Ha spedito il preside nell'aldilà durante\nla cerimonia del diploma. Alcune cose non cambiano mai.\nDanni enormi contro angelici. (Danni ad area)", "Tutti i bravi ragazzi che le confessano il proprio amore\npresto si trovano \"diplomati\" nell'altro mondo.\nDanni enormi contro angelici. (Danni ad area)", "Famigerato ex studente che continua ad aggirarsi per le aule.\nBiglietto di sola andata per l'inferno per i docenti ficcanaso.\nDanni ad area enormi vs angelici, poss. di esplosione."]
+    stat: [{health: 1520, knockbacks: 5, speed: 27, cost: 2750, production_cooldown: 1100, range: 325, width: 320, area_effect: 1, damage_0: 1100, attack_time_0: 40, trigger_effects_0: 1, against_angel: 1, massive_damage: 1, attack_duration: 150}, {health: 2540, knockbacks: 5, speed: 27, cost: 2750, production_cooldown: 1100, range: 325, width: 320, area_effect: 1, damage_0: 1800, attack_time_0: 40, trigger_effects_0: 1, against_angel: 1, massive_damage: 1, attack_duration: 150}, {health: 2540, knockbacks: 5, speed: 27, cost: 2750, production_cooldown: 1100, range: 355, width: 320, area_effect: 1, damage_0: 2500, attack_time_0: 40, trigger_effects_0: 1, against_angel: 1, massive_damage: 1, attack_duration: 150}, {health: 3300, knockbacks: 5, speed: 27, cost: 2750, production_cooldown: 1100, range: 405, width: 320, area_effect: 1, damage_0: 2500, attack_time_0: 40, trigger_effects_0: 1, against_angel: 1, massive_damage: 1, explosion_chance: 20, explosion_range: 1620, immune_weaken: 1, immune_wave: 1, attack_duration: 150}]
     rarity: 4
     max_level: 130
     growth: [20, 20, 20, 20, 20, 20, 10, 10, 5, 5, 5, 5, 5]
@@ -2905,7 +2905,7 @@ cats:
     desc: ["150 grammi di aggressività di primo taglio!\nPerfetto per un pranzo veloce o assalti da guerriglia.\n100% manzo! Non credevi...?", "Riempito di lattuga, formaggio e spirito combattivo!\nL'ideale per chi è davvero affamato di battaglia.\nMangia con moderazione e ricordati di allenarti!", "Festeggia i 3 anni di The Battle Cats!\nDai in pasto ai tuoi nemici 1000 calorie di dolore!\nScegli il contorno: patatine... patatine... o patatine."]
     stat: [{health: 110, knockbacks: 3, speed: 9, cost: 50, production_cooldown: 75, attack_cooldown: 15, range: 140, width: 320, damage_0: 8, attack_time_0: 10, trigger_effects_0: 1, attack_duration: 30}, {health: 450, knockbacks: 3, speed: 6, cost: 500, production_cooldown: 240, attack_cooldown: 21, range: 300, width: 320, area_effect: 1, damage_0: 65, attack_time_0: 18, trigger_effects_0: 1, attack_duration: 30}, {health: 450, knockbacks: 3, speed: 6, cost: 500, production_cooldown: 240, attack_cooldown: 21, range: 360, width: 320, area_effect: 1, damage_0: 65, attack_time_0: 18, trigger_effects_0: 1, attack_duration: 57}]
     rarity: 1
-    max_level: 85
+    max_level: 90
     growth: [20, 20, 20, 20, 20, 20, 10, 10, 10]
   215:
     name: [HYAKUTARO, HYAKUTARO CC]
@@ -3091,6 +3091,20 @@ cats:
     rarity: 4
     max_level: 130
     growth: [20, 20, 20, 20, 20, 20, 10, 10, 5, 5, 5, 5, 5]
+    talent:
+      freeze:
+        max_level: 10
+        minmax: [[100, 100], [24, 60]]
+      immune_warp: {}
+      break_barrier:
+        max_level: 10
+        minmax: [[19, 100]]
+      increase_health:
+        max_level: 10
+        minmax: [[2, 20]]
+      increase_damage:
+        max_level: 10
+        minmax: [[2, 20]]
   243:
     name: [Kuu Natale, Kuu Natale γ]
     desc: ["Una ragazza appassionata vestita per Natale!\nGrandi danni dal suo albero a distanza!\nEfficace contro alieni/angelici. (Danni ad area)", "Travestirsi per Natale fa uscire il suo lato\ntenero! Ma il vischio la fa innervosire.\nEfficace contro alieni/angelici. (Danni ad area)"]
@@ -4376,6 +4390,17 @@ cats:
       increase_damage:
         max_level: 10
         minmax: [[2, 20]]
+      combo:
+        minmax: [[392, 0]]
+        ultra: 1
+      surge:
+        max_level: 10
+        minmax: [[5, 50], [1, 1], [1380, 1380], [1400, 1400]]
+        ultra: 1
+      increase_health_plus:
+        max_level: 5
+        minmax: [[10, 50]]
+        ultra: 1
   360:
     name: [Bora, Bazibon, Bazibastra, Ardifenice]
     desc: ["Fuoco cosmico che prende vita!\nQuesto spirito di drago comanda fiamme\nche colpiscono gli alieni per danni extra!", "Con il potere di un sole rovente,\nil suo bagliore elimina le barriere.\nPotente difesa e attacco contro alieni.", "Nel suo corpicino nasconde una gigantesca rabbia\npronta a rilasciare una supernova sulle barriere nemiche.\nPotente difesa e attacco contro alieni.", "Supremo spirito di fuoco che viaggia per la galassia per\ndare nuova vita alle stelle morenti. Resistente agli alieni,\ndanni enormi, 100% indebolimento, sfondamento."]
@@ -6996,6 +7021,18 @@ cats:
     rarity: 4
     max_level: 130
     growth: [20, 20, 20, 20, 20, 20, 10, 10, 5, 5, 5, 5, 5]
+    talent:
+      immune_wave: {}
+      survive:
+        max_level: 10
+        minmax: [[10, 100]]
+      immune_weaken: {}
+      increase_health:
+        max_level: 10
+        minmax: [[2, 20]]
+      increase_damage:
+        max_level: 10
+        minmax: [[2, 20]]
   662:
     name: [Chronos la sposa, Chronos nuziale]
     desc: ["Dea che comanda il tempo indossando abiti da sposa.\nProtegge l'amore eterno con il suo Orologio benedetto.\nInfligge effetti negativi sui nemici con tratti, mini-ondata.", "Dea del tempo che ha incontrato l'amore, ora è una sposa.\nIl suo Orologio benedetto conta la durata del loro legame.\nInfligge effetti negativi sui nemici con tratti, mini-ondata."]
@@ -7758,7 +7795,7 @@ cats:
     max_level: 130
     growth: [20, 20, 20, 20, 20, 20, 10, 10, 5, 5, 5, 5, 5]
   771:
-    name: [771-1]
+    name: ['771_1']
     desc: ['Spirito: indebolisce e respinge']
     stat: [{health: 100, knockbacks: 1, range: 800, width: 320, area_effect: 1, damage_0: 2700, attack_time_0: 41, trigger_effects_0: 1, against_red: 1, against_float: 1, against_black: 1, against_angel: 1, against_alien: 1, against_zombie: 1, against_aku: 1, against_relic: 1, against_white: 1, against_metal: 1, knockback_chance: 100, weaken_chance: 100, weaken_duration: 150, weaken_multiplier: 50, kamikaze: 2, attack_duration: 85}]
     rarity: 4
@@ -7793,7 +7830,7 @@ cats:
     max_level: 130
     growth: [20, 20, 20, 20, 20, 20, 10, 10, 5, 5, 5, 5, 5]
   776:
-    name: [776-1]
+    name: ['776_1']
     desc: ['Spirito: ha l''abilità ammazza-metallici.']
     stat: [{health: 100, knockbacks: 1, range: 800, width: 320, area_effect: 1, damage_0: 2700, attack_time_0: 41, trigger_effects_0: 1, metal_killer: 40, kamikaze: 2, attack_duration: 85}]
     rarity: 4
@@ -7842,7 +7879,7 @@ cats:
     max_level: 130
     growth: [20, 20, 20, 20, 20, 20, 10, 10, 5, 5, 5, 5, 5]
   783:
-    name: [783-1]
+    name: ['783_1']
     desc: ['Spirito: indebolisce nemici.']
     stat: [{health: 100, knockbacks: 1, range: 1300, width: 320, area_effect: 1, damage_0: 2700, attack_time_0: 41, trigger_effects_0: 1, against_red: 1, against_float: 1, against_black: 1, against_angel: 1, against_alien: 1, against_zombie: 1, against_aku: 1, against_relic: 1, against_white: 1, against_metal: 1, weaken_chance: 100, weaken_duration: 200, weaken_multiplier: 50, kamikaze: 2, attack_duration: 85}]
     rarity: 4
@@ -7954,7 +7991,7 @@ cats:
     max_level: 130
     growth: [20, 20, 20, 20, 20, 20, 10, 10, 5, 5, 5, 5, 5]
   801:
-    name: [801-1]
+    name: ['801_1']
     desc: ['Spirito: ha le abilità Ammazza zombi e fitta al cuore.']
     stat: [{health: 100, knockbacks: 1, range: 800, width: 320, area_effect: 1, damage_0: 2700, attack_time_0: 41, trigger_effects_0: 1, zombie_killer: 1, soul_strike: 1, kamikaze: 2, attack_duration: 85}]
     rarity: 4
@@ -7968,7 +8005,7 @@ cats:
     max_level: 50
     growth: [20, 20, 20, 20, 20]
   803:
-    name: [802-1]
+    name: ['803_1']
     desc: ['Spirito: respinge i nemici.']
     stat: [{health: 100, knockbacks: 1, range: 800, width: 320, area_effect: 1, damage_0: 2700, attack_time_0: 41, trigger_effects_0: 1, against_red: 1, against_float: 1, against_black: 1, against_angel: 1, against_alien: 1, against_zombie: 1, against_aku: 1, against_relic: 1, against_white: 1, against_metal: 1, knockback_chance: 100, kamikaze: 2, attack_duration: 85}]
     rarity: 1
@@ -8038,7 +8075,7 @@ cats:
     max_level: 130
     growth: [20, 20, 20, 20, 20, 20, 10, 10, 5, 5, 5, 5, 5]
   813:
-    name: [812-1]
+    name: ['813_1']
     desc: ['Spirito: immobilizza i nemici.']
     stat: [{health: 100, knockbacks: 1, range: 800, width: 320, area_effect: 1, damage_0: 2700, attack_time_0: 41, trigger_effects_0: 1, against_red: 1, against_float: 1, against_black: 1, against_angel: 1, against_alien: 1, against_zombie: 1, against_aku: 1, against_relic: 1, against_white: 1, against_metal: 1, freeze_chance: 100, freeze_duration: 100, kamikaze: 2, attack_duration: 85}]
     rarity: 4
@@ -8066,7 +8103,7 @@ cats:
     max_level: 59
     growth: [20, 20, 20, 20, 20, 20]
   817:
-    name: [817-1]
+    name: ['817_1']
     desc: ['Spirit: Weakens and Slows enemies.']
     stat: [{health: 100, knockbacks: 1, range: 800, width: 320, area_effect: 1, damage_0: 2700, attack_time_0: 41, trigger_effects_0: 1, against_red: 1, against_float: 1, against_black: 1, against_angel: 1, against_alien: 1, against_zombie: 1, against_aku: 1, against_relic: 1, against_white: 1, against_metal: 1, slow_chance: 100, slow_duration: 130, weaken_chance: 100, weaken_duration: 150, weaken_multiplier: 50, kamikaze: 2, attack_duration: 85}]
     rarity: 5
@@ -8080,7 +8117,7 @@ cats:
     max_level: 130
     growth: [20, 20, 20, 20, 20, 20, 10, 10, 5, 5, 5, 5, 5]
   819:
-    name: [819-1]
+    name: ['819_1']
     desc: ['Spirito: indebolisce nemici.']
     stat: [{health: 100, knockbacks: 1, range: 800, width: 320, area_effect: 1, damage_0: 2700, attack_time_0: 41, trigger_effects_0: 1, against_red: 1, against_float: 1, against_black: 1, against_angel: 1, against_alien: 1, against_zombie: 1, against_aku: 1, against_relic: 1, against_white: 1, against_metal: 1, weaken_chance: 100, weaken_duration: 200, weaken_multiplier: 50, kamikaze: 2, attack_duration: 85}]
     rarity: 4
@@ -8122,7 +8159,7 @@ cats:
     max_level: 130
     growth: [20, 20, 20, 20, 20, 20, 10, 10, 5, 5, 5, 5, 5]
   826:
-    name: [826-1]
+    name: ['826_1']
     desc: ['Spirito: indebolisce nemici.']
     stat: [{health: 100, knockbacks: 1, range: 800, width: 320, area_effect: 1, damage_0: 2700, attack_time_0: 41, trigger_effects_0: 1, against_red: 1, against_float: 1, against_black: 1, against_angel: 1, against_alien: 1, against_zombie: 1, against_aku: 1, against_relic: 1, against_white: 1, against_metal: 1, weaken_chance: 100, weaken_duration: 200, weaken_multiplier: 50, kamikaze: 2, attack_duration: 85}]
     rarity: 4
@@ -8168,8 +8205,8 @@ cats:
     desc: ["Fervente leader dei Ranger Nyanko.\nArde così tanto di passione che risparmia sul riscaldamento.\nAttacchi ad area infliggono danni enormi agli Aku.", "Risvegliati, anima di gatto! Trasformati!\nLa sua potente lama Nyan taglia i nemici in due.\nAttacchi ad area infliggono danni enormi agli Aku."]
     stat: [{health: 850, knockbacks: 2, speed: 19, cost: 600, production_cooldown: 480, range: 295, width: 320, area_effect: 1, damage_0: 70, attack_time_0: 12, trigger_effects_0: 1, against_aku: 1, massive_damage: 1, attack_duration: 23}, {health: 950, knockbacks: 2, speed: 19, cost: 600, production_cooldown: 480, range: 295, width: 320, area_effect: 1, damage_0: 83, attack_time_0: 12, trigger_effects_0: 1, against_aku: 1, massive_damage: 1, attack_duration: 23}]
     rarity: 1
-    max_level: 70
-    growth: [20, 20, 20, 20, 20, 20, 10]
+    max_level: 75
+    growth: [20, 20, 20, 20, 20, 20, 10, 10]
   833:
     name: [Gatto fedora, Ranger Nyanko blu]
     desc: ["La mente dei Ranger Nyanko.\nStudia i piani di battaglia per la vittoria più epica.\nAttacchi ad area infliggono danni enormi ai rossi.", "Risvegliati, anima di tigre! Trasformati!\nI proiettili del blaster blu squarciano l'oscurità.\nAttacchi ad area infliggono danni enormi ai rossi."]
@@ -8213,14 +8250,14 @@ cats:
     max_level: 130
     growth: [20, 20, 20, 20, 20, 20, 10, 10, 5, 5, 5, 5, 5]
   839:
-    name: [839-1]
+    name: ['839_1']
     desc: ['Spirito: respinge e scatena mini valanghe.']
     stat: [{health: 100, knockbacks: 1, range: 600, width: 320, area_effect: 1, damage_0: 900, attack_time_0: 41, trigger_effects_0: 1, against_red: 1, against_float: 1, against_black: 1, against_angel: 1, against_alien: 1, against_zombie: 1, against_aku: 1, against_relic: 1, against_white: 1, against_metal: 1, knockback_chance: 100, surge_level: 3, surge_mini: 100, surge_range: 1200, surge_range_offset: 1200, kamikaze: 2, attack_duration: 85}]
     rarity: 4
     max_level: 60
     growth: [20, 20, 20, 20, 20, 20]
   840:
-    name: [840-1]
+    name: ['840_1']
     desc: ['Spirito: respinge e scatena mini valanghe.']
     stat: [{health: 100, knockbacks: 1, range: 800, width: 320, area_effect: 1, damage_0: 2700, attack_time_0: 41, trigger_effects_0: 1, against_red: 1, against_float: 1, against_black: 1, against_angel: 1, against_alien: 1, against_zombie: 1, against_aku: 1, against_relic: 1, against_white: 1, against_metal: 1, knockback_chance: 100, surge_level: 5, surge_mini: 100, surge_range: 1600, surge_range_offset: 1200, kamikaze: 2, attack_duration: 85}]
     rarity: 4
@@ -8338,6 +8375,20 @@ cats:
     rarity: 1
     max_level: 50
     growth: [20, 20, 20, 20, 20]
+  858:
+    name: [Gatto barista, Ranger Nyanko argento]
+    desc: ["Proprietario del bar preferito dei Rangers,\nnel tempo libero fa anche il tattico della squadra.\nForte vs. angelici, può scatenare colpi letali.", "Risvegliati, anima di tanuki! Trasformati!\nSi fa strada verso il dominio con la trivella d'argento!\nForte vs. angelici, può scatenare colpi letali."]
+    stat: [{health: 1120, knockbacks: 2, speed: 20, cost: 750, production_cooldown: 470, range: 290, width: 320, damage_0: 52, attack_time_0: 1, trigger_effects_0: 1, against_angel: 1, strong: 1, savage_blow_chance: 10, savage_blow_modifier: 200, attack_duration: 10}, {health: 1400, knockbacks: 2, speed: 20, cost: 750, production_cooldown: 470, range: 290, width: 320, damage_0: 65, attack_time_0: 1, trigger_effects_0: 1, against_angel: 1, strong: 1, savage_blow_chance: 10, savage_blow_modifier: 200, attack_duration: 10}]
+    rarity: 1
+    max_level: 50
+    growth: [20, 20, 20, 20, 20]
+  859:
+    name: [Gatto caposquadra, Ranger Nyanko oro]
+    desc: ["Elegante e brillante comandante dei Rangers\nche comanda a distanza. Gli attacchi ad area possono respingere,\n100% poss. di attacco a ondata vs Aku/angelici.", "Risvegliati, anima di volpe! Trasformati!\nScaccia il male con la magia sacra della bacchetta d'oro.\nGli att. ad area possono resp., 100% ondata vs Aku/ang."]
+    stat: [{health: 560, knockbacks: 3, speed: 10, cost: 500, production_cooldown: 510, attack_cooldown: 30, range: 310, width: 320, area_effect: 1, damage_0: 120, attack_time_0: 45, trigger_effects_0: 1, against_angel: 1, against_aku: 1, knockback_chance: 40, dodge_chance: 30, dodge_duration: 60, wave_chance: 100, wave_level: 2, attack_duration: 85}, {health: 700, knockbacks: 3, speed: 10, cost: 500, production_cooldown: 510, attack_cooldown: 30, range: 310, width: 320, area_effect: 1, damage_0: 150, attack_time_0: 45, trigger_effects_0: 1, against_angel: 1, against_aku: 1, knockback_chance: 40, dodge_chance: 30, dodge_duration: 60, wave_chance: 100, wave_level: 2, attack_duration: 85}]
+    rarity: 1
+    max_level: 50
+    growth: [20, 20, 20, 20, 20]
   860:
     name: [Luna solitaria Lunos, Lunos l'Eclissato]
     desc: ["Portando il peso della disperazione altrui, combatte senza\nsosta come in trance. Evocatore, forte/respingente contro:\nfluttuanti/alieni/zombi/senza tratti (bilaterale).", "Anche se il suo corpo è malconcio, il suo orgoglio\nnon vacilla mai. Evocatore, forte/respingente contro:\nfluttuanti/alieni/zombi/senza tratti (bilaterale)."]
@@ -8451,14 +8502,14 @@ cats:
     max_level: 130
     growth: [20, 20, 20, 20, 20, 20, 10, 10, 5, 5, 5, 5, 5]
   876:
-    name: ['735_1']
+    name: ['876_1']
     desc: ['Spirito: rallenta i nemici.']
     stat: [{health: 100, knockbacks: 1, range: 800, width: 320, area_effect: 1, damage_0: 2700, attack_time_0: 41, trigger_effects_0: 1, against_red: 1, against_float: 1, against_black: 1, against_angel: 1, against_alien: 1, against_zombie: 1, against_aku: 1, against_relic: 1, against_white: 1, against_metal: 1, slow_chance: 100, slow_duration: 250, kamikaze: 2, attack_duration: 85}]
     rarity: 4
     max_level: 60
     growth: [20, 20, 20, 20, 20, 20]
   877:
-    name: [756-1]
+    name: ['877_1']
     desc: ['Spirito: respinge e rallenta brevemente i nemici.']
     stat: [{health: 100, knockbacks: 1, range: 800, width: 320, area_effect: 1, damage_0: 2700, attack_time_0: 41, trigger_effects_0: 1, against_red: 1, against_float: 1, against_black: 1, against_angel: 1, against_alien: 1, against_zombie: 1, against_aku: 1, against_relic: 1, against_white: 1, against_metal: 1, knockback_chance: 100, slow_chance: 100, slow_duration: 60, kamikaze: 2, attack_duration: 85}]
     rarity: 4
@@ -8471,6 +8522,20 @@ cats:
     rarity: 4
     max_level: 130
     growth: [20, 20, 20, 20, 20, 20, 10, 10, 5, 5, 5, 5, 5]
+  887:
+    name: [Eternis la Viaggiatrice, Eternis la Veritiera]
+    desc: ["Il suo cuore elfico vagabondo freme di fronte agli orizzonti\ninfiniti che le sussurrano i segreti del cosmo.\nEvocatrice, resp./immobilità 100% vs fluttuanti/Aku.", "Ha sfidato le frontiere della realtà in cerca di verità.\nHa incisa nell'anima la saggezza delle ere passate.\nEvocatrice, resp./immobilità 100% vs fluttuanti/Aku."]
+    stat: [{health: 2500, knockbacks: 3, speed: 12, cost: 3000, production_cooldown: 1500, attack_cooldown: 100, range: 400, width: 320, area_effect: 1, damage_0: 1000, long_range_0: 1, long_range_offset_0: 400, attack_time_0: 50, damage_1: 3000, long_range_1: 100, long_range_offset_1: 900, attack_time_1: 312, trigger_effects_1: 1, against_float: 1, against_aku: 1, knockback_chance: 100, freeze_chance: 100, freeze_duration: 240, dodge_chance: 50, dodge_duration: 30, break_shield_chance: 100, sage_slayer: 1, conjure: 888, immune_knockback: 1, immune_curse: 1, immune_surge: 1, immune_toxic: 1, attack_duration: 380}, {health: 3000, knockbacks: 3, speed: 12, cost: 3000, production_cooldown: 1500, attack_cooldown: 100, range: 400, width: 320, area_effect: 1, damage_0: 1500, long_range_0: 1, long_range_offset_0: 400, attack_time_0: 50, damage_1: 4500, long_range_1: 100, long_range_offset_1: 900, attack_time_1: 312, trigger_effects_1: 1, against_float: 1, against_aku: 1, knockback_chance: 100, freeze_chance: 100, freeze_duration: 240, dodge_chance: 50, dodge_duration: 30, break_shield_chance: 100, sage_slayer: 1, conjure: 888, immune_knockback: 1, immune_curse: 1, immune_surge: 1, immune_toxic: 1, attack_duration: 380}]
+    rarity: 4
+    max_level: 130
+    growth: [20, 20, 20, 20, 20, 20, 10, 10, 5, 5, 5, 5, 5]
+  888:
+    name: ['888_1']
+    desc: ['Spirito: rallenta i nemici, perfora gli scudi.']
+    stat: [{health: 100, knockbacks: 1, range: 800, width: 320, area_effect: 1, damage_0: 2700, attack_time_0: 41, trigger_effects_0: 1, against_red: 1, against_float: 1, against_black: 1, against_angel: 1, against_alien: 1, against_zombie: 1, against_aku: 1, against_relic: 1, against_white: 1, against_metal: 1, slow_chance: 100, slow_duration: 130, break_shield_chance: 100, kamikaze: 2, attack_duration: 85}]
+    rarity: 4
+    max_level: 60
+    growth: [20, 20, 20, 20, 20, 20]
 gacha:
   0:
     cats: [154, 153, 152, 151, 150, 149, 148, 147, 146, 62, 59, 57, 56, 53, 52, 51, 50, 49, 48, 47, 42, 41, 40, 39, 38, 37, 36, 35, 34, 33, 32, 31]
@@ -14267,6 +14332,31 @@ gacha:
     series_id: 46
     name: Capsule leggendarie
     event: 2026-11-27_1088
+  1089:
+    cats: [755, 171, 77, 570, 520, 85, 770, 699, 643, 675, 825, 887, 436, 521, 524, 523, 496, 378, 377, 326, 308, 309, 200, 199, 198, 154, 153, 152, 151, 150, 149, 148, 147, 146, 62, 59, 57, 56, 53, 52, 51, 50, 49, 48, 47, 42, 41, 40, 39, 38, 37, 36, 34, 33, 32, 31]
+    series_id: 35
+    event: 2025-10-20_975
+    similarity: 75
+  1090:
+    cats: [619, 713, 160, 361, 764, 862, 139, 197, 258, 418, 359, 544, 485, 521, 524, 523, 496, 378, 377, 326, 308, 309, 200, 199, 198, 154, 153, 152, 151, 150, 149, 148, 147, 146, 62, 59, 57, 56, 53, 52, 51, 50, 49, 48, 47, 42, 41, 40, 39, 38, 37, 36, 34, 33, 32, 31]
+    series_id: 39
+    event: 2021-01-04_548
+    similarity: 68
+  1091:
+    cats: [545, 482, 452, 462, 831, 337, 618, 761, 630, 637, 663, 524, 523, 496, 378, 377, 326, 308, 309, 200, 199, 198, 154, 153, 152, 151, 150, 149, 148, 147, 146, 62, 59, 57, 56, 53, 52, 51, 50, 49, 48, 47, 42, 41, 40, 39, 38, 37, 36, 34, 33, 32, 31]
+    series_id: 66
+    event: 2026-02-10_1028
+    similarity: 80
+  1092:
+    cats: [464, 451, 450, 456, 138, 159, 812, 716, 655, 689, 695, 524, 523, 496, 378, 377, 326, 308, 309, 200, 199, 198, 154, 153, 152, 151, 150, 149, 148, 147, 146, 62, 59, 57, 56, 53, 52, 51, 50, 49, 48, 47, 42, 41, 40, 39, 38, 37, 36, 34, 33, 32, 31]
+    series_id: 67
+    event: 2026-07-06_1054
+    similarity: 80
+  1093:
+    cats: [479, 449, 494, 107, 432, 851, 497, 646, 668, 685, 524, 523, 496, 378, 377, 326, 308, 309, 200, 199, 198, 154, 153, 152, 151, 150, 149, 148, 147, 146, 62, 59, 57, 56, 53, 52, 51, 50, 49, 48, 47, 42, 41, 40, 39, 38, 37, 36, 34, 33, 32, 31]
+    series_id: 68
+    event: 2026-02-25_1030
+    similarity: 76
 banners:
   0:
     event: 2026-12-14_986

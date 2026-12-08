@@ -16,7 +16,7 @@ cats:
     growth: [20, 20, 20, 20, 20, 20, 10, 10, 10, 10, 10]
   3:
     name: [戰鬥貓, 勇者貓, 暗黑貓]
-    desc: ["戰鬥型的角色\n善於攻擊「紅色敵人」", "崇拜勇者的戰鬥型角色\n善於攻擊「紅色敵人」", "對黑暗英雄也很崇拜的\n戰鬥型的角色\n善於攻擊「紅色敵人」"]
+    desc: ["戰鬥型的角色\n善於攻擊紅色敵人", "崇拜勇者的戰鬥型角色\n善於攻擊紅色敵人", "對黑暗英雄也很崇拜的\n戰鬥型的角色\n善於攻擊紅色敵人"]
     stat: [{health: 200, knockbacks: 3, speed: 12, cost: 200, production_cooldown: 105, attack_cooldown: 10, range: 150, width: 320, damage_0: 25, attack_time_0: 8, against_red: 1, strong: 1, attack_duration: 15}, {health: 200, knockbacks: 3, speed: 12, cost: 200, production_cooldown: 105, attack_cooldown: 10, range: 150, width: 320, damage_0: 25, attack_time_0: 8, against_red: 1, strong: 1, attack_duration: 15}, {health: 400, knockbacks: 3, speed: 12, cost: 200, production_cooldown: 150, attack_cooldown: 10, range: 150, width: 320, damage_0: 50, attack_time_0: 8, against_red: 1, strong: 1, attack_duration: 16}]
     rarity: 0
     max_level: 110
@@ -44,7 +44,7 @@ cats:
     growth: [20, 20, 20, 20, 20, 20, 10, 10, 10, 10, 10]
   7:
     name: [魚貓, 鯨貓, 島貓]
-    desc: ["戰鬥型的高級角色\n善於攻擊「紅色敵人」", "進化成肉食鯨魚的高級戰鬥角色\n善於攻擊「紅色敵人」", "進化成最適合貓咪渡假形態的角色\n善於攻擊「紅色敵人」\n偶爾會發出會心一擊"]
+    desc: ["戰鬥型的高級角色\n善於攻擊紅色敵人", "進化成肉食鯨魚的高級戰鬥角色\n善於攻擊紅色敵人", "進化成最適合貓咪渡假形態的角色\n善於攻擊紅色敵人\n偶爾會發出會心一擊"]
     stat: [{health: 700, knockbacks: 3, speed: 10, cost: 800, production_cooldown: 195, attack_cooldown: 22, range: 150, width: 320, damage_0: 180, attack_time_0: 10, against_red: 1, strong: 1, attack_duration: 17}, {health: 700, knockbacks: 3, speed: 10, cost: 800, production_cooldown: 195, attack_cooldown: 22, range: 150, width: 320, damage_0: 180, attack_time_0: 10, against_red: 1, strong: 1, attack_duration: 17}, {health: 1400, knockbacks: 3, speed: 10, cost: 800, production_cooldown: 255, attack_cooldown: 22, range: 150, width: 320, damage_0: 360, attack_time_0: 10, against_red: 1, strong: 1, critical_chance: 2, attack_duration: 17}]
     rarity: 0
     max_level: 110
@@ -125,7 +125,7 @@ cats:
         minmax: [[8, 80]]
   13:
     name: [緊縛貓, 緊縛貓NEO, 極上緊縛貓]
-    desc: ["很樂意把自己當肉墊的肉盾型角色\n對自己的體力很有自信\n善於攻擊「紅色敵人」", "不斷追求刺激的肉盾型角色\n對自己的體力很有自信\n善於攻擊「紅色敵人」", "求得了究極刺激的肉盾型角色\n對自己的體力有著絕對的自信\n善於攻擊「紅色敵人」，死前有機會存活"]
+    desc: ["很樂意把自己當肉墊的肉盾型角色\n對自己的體力很有自信\n善於攻擊紅色敵人", "不斷追求刺激的肉盾型角色\n對自己的體力很有自信\n善於攻擊紅色敵人", "求得了究極刺激的肉盾型角色\n對自己的體力有著絕對的自信\n善於攻擊紅色敵人，死前有機會存活"]
     stat: [{health: 700, knockbacks: 1, speed: 5, cost: 690, production_cooldown: 220, attack_cooldown: 3, range: 120, width: 320, damage_0: 100, attack_time_0: 6, trigger_effects_0: 1, against_red: 1, strong: 1, attack_duration: 44}, {health: 700, knockbacks: 1, speed: 5, cost: 690, production_cooldown: 220, attack_cooldown: 3, range: 120, width: 320, damage_0: 100, attack_time_0: 6, trigger_effects_0: 1, against_red: 1, strong: 1, attack_duration: 44}, {health: 1400, knockbacks: 1, speed: 5, cost: 690, production_cooldown: 220, attack_cooldown: 3, range: 120, width: 320, damage_0: 100, attack_time_0: 6, trigger_effects_0: 1, against_red: 1, strong: 1, survive_chance: 50, immune_warp: 1, attack_duration: 44}]
     rarity: 1
     max_level: 50
@@ -146,7 +146,7 @@ cats:
         minmax: [[8, 80]]
   14:
     name: [女王貓, 處刑人, 暗黑姊]
-    desc: ["平常是個OL的中距離型角色\n下班之後經常會碰見緊縛貓\n攻擊速度快，善於攻擊「紅色敵人」", "裝成貓咪的可怕中距離型角色\n攻擊速度快，善於攻擊「紅色敵人」", "瘋狂亂甩螢光棒的極度危險角色\n下班後沉醉在電影世界裡\n攻擊速度快，善於攻擊紅色敵人與黑色敵人"]
+    desc: ["平常是個OL的中距離型角色\n下班之後經常會碰見緊縛貓\n攻擊速度快，善於攻擊紅色敵人", "裝成貓咪的可怕中距離型角色\n攻擊速度快，善於攻擊紅色敵人", "瘋狂亂甩螢光棒的極度危險角色\n下班後沉醉在電影世界裡\n攻擊速度快，善於攻擊紅色敵人與黑色敵人"]
     stat: [{health: 700, knockbacks: 1, speed: 5, cost: 960, production_cooldown: 220, attack_cooldown: 3, range: 210, width: 320, damage_0: 44, attack_time_0: 6, trigger_effects_0: 1, damage_1: 44, attack_time_1: 17, trigger_effects_1: 1, damage_2: 44, attack_time_2: 28, trigger_effects_2: 1, against_red: 1, strong: 1, attack_duration: 44}, {health: 700, knockbacks: 1, speed: 5, cost: 960, production_cooldown: 220, attack_cooldown: 3, range: 210, width: 320, damage_0: 44, attack_time_0: 6, trigger_effects_0: 1, damage_1: 44, attack_time_1: 17, trigger_effects_1: 1, damage_2: 44, attack_time_2: 28, trigger_effects_2: 1, against_red: 1, strong: 1, attack_duration: 44}, {health: 700, knockbacks: 1, speed: 5, cost: 960, production_cooldown: 220, attack_cooldown: 3, range: 210, width: 320, damage_0: 132, attack_time_0: 6, trigger_effects_0: 1, against_red: 1, against_black: 1, strong: 1, attack_duration: 11}]
     rarity: 1
     max_level: 50
@@ -167,7 +167,7 @@ cats:
         minmax: [[8, 80]]
   15:
     name: [箱貓, 惡少貓, 重機C・A・T]
-    desc: ["以移動速度最快而驕傲的速攻型角色\n用突如其來的一擊\n一口氣粉碎敵人（範圍攻擊）", "因人生痛苦走上不歸路的速攻型角色\n用突如其來的一擊\n一口氣粉碎敵人（範圍攻擊）", "金盆洗手後到了工地工作的速攻型角色\n用突如其來的一閃一口氣粉碎敵人\n有時能使「黑色敵人」攻擊力下降（範圍攻擊）"]
+    desc: ["以移動速度最快而驕傲的速攻型角色\n用突如其來的一擊\n一口氣粉碎敵人（範圍攻擊）", "因人生痛苦走上不歸路的速攻型角色\n用突如其來的一擊\n一口氣粉碎敵人（範圍攻擊）", "金盆洗手後到了工地工作的速攻型角色\n用突如其來的一閃一口氣粉碎敵人\n有時能使黑色敵人攻擊力下降（範圍攻擊）"]
     stat: [{health: 800, knockbacks: 3, speed: 35, cost: 750, production_cooldown: 230, range: 140, width: 320, area_effect: 1, damage_0: 300, attack_time_0: 8, attack_duration: 100}, {health: 800, knockbacks: 3, speed: 35, cost: 750, production_cooldown: 230, range: 140, width: 320, area_effect: 1, damage_0: 300, attack_time_0: 8, attack_duration: 100}, {health: 800, knockbacks: 3, speed: 30, cost: 750, production_cooldown: 230, range: 199, width: 320, area_effect: 1, damage_0: 300, attack_time_0: 8, against_black: 1, weaken_chance: 30, weaken_duration: 200, weaken_multiplier: 50, attack_duration: 100}]
     rarity: 1
     max_level: 50
@@ -222,7 +222,7 @@ cats:
     growth: [20, 20, 20, 20, 20]
   19:
     name: [忍者貓, 蛤蟆忍者貓, 飛天忍者貓]
-    desc: ["在秘境接受了忍者訓練的戰鬥型角色\n性能比戰鬥貓還要高\n善於攻擊「紅色敵人」", "透過修煉領悟了忍術的戰鬥型角色\n性能比戰鬥貓還要高\n善於攻擊「紅色敵人」", "用新忍術飛上天的戰鬥型角色\n生產成本低可以大量生產的貓咪\n善於攻擊「紅色敵人」"]
+    desc: ["在秘境接受了忍者訓練的戰鬥型角色\n性能比戰鬥貓還要高\n善於攻擊紅色敵人", "透過修煉領悟了忍術的戰鬥型角色\n性能比戰鬥貓還要高\n善於攻擊紅色敵人", "用新忍術飛上天的戰鬥型角色\n生產成本低可以大量生產的貓咪\n善於攻擊紅色敵人"]
     stat: [{health: 240, knockbacks: 3, speed: 13, cost: 200, production_cooldown: 105, attack_cooldown: 4, range: 150, width: 320, damage_0: 14, attack_time_0: 6, trigger_effects_0: 1, damage_1: 14, attack_time_1: 14, trigger_effects_1: 1, against_red: 1, strong: 1, attack_duration: 17}, {health: 240, knockbacks: 3, speed: 13, cost: 200, production_cooldown: 105, attack_cooldown: 4, range: 150, width: 320, damage_0: 14, attack_time_0: 6, trigger_effects_0: 1, damage_1: 14, attack_time_1: 14, trigger_effects_1: 1, against_red: 1, strong: 1, attack_duration: 17}, {health: 240, knockbacks: 3, speed: 10, cost: 150, production_cooldown: 105, attack_cooldown: 8, range: 150, width: 320, damage_0: 28, attack_time_0: 6, trigger_effects_0: 1, against_red: 1, strong: 1, attack_duration: 17}]
     rarity: 1
     max_level: 50
@@ -603,7 +603,7 @@ cats:
         minmax: [[1, 10]]
   39:
     name: [車輪貓, 太陽貓, 雪花貓]
-    desc: ["因妖怪熱潮而將自己\n變成妖怪模樣的角色，\n能給予異星戰士超大傷害（範圍攻擊）", "因日蝕熱潮而\n將自己變成太陽系模樣的角色，\n能給予異星戰士超大傷害（範圍攻擊）", "配合CoolBiz而進化爲\n一身清涼裝扮的角色\n能給予異星戰士超大傷害（範圍攻擊）"]
+    desc: ["因妖怪熱潮而將自己\n變成妖怪模樣的角色，\n能給予異星戰士超大傷害（範圍攻擊）", "因日蝕熱潮而\n將自己變成太陽系模樣的角色，\n能給予異星戰士超大傷害（範圍攻擊）", "配合CoolBiz而進化為\n一身清涼裝扮的角色\n能給予異星戰士超大傷害（範圍攻擊）"]
     stat: [{health: 600, knockbacks: 2, speed: 9, cost: 700, production_cooldown: 300, attack_cooldown: 20, range: 170, width: 320, area_effect: 1, damage_0: 220, attack_time_0: 29, against_alien: 1, massive_damage: 1, attack_duration: 40}, {health: 800, knockbacks: 2, speed: 9, cost: 700, production_cooldown: 300, attack_cooldown: 20, range: 170, width: 320, area_effect: 1, damage_0: 320, attack_time_0: 29, against_alien: 1, massive_damage: 1, attack_duration: 40}, {health: 800, knockbacks: 2, speed: 9, cost: 700, production_cooldown: 200, attack_cooldown: 20, range: 200, width: 320, area_effect: 1, damage_0: 420, attack_time_0: 29, against_alien: 1, massive_damage: 1, attack_duration: 40}]
     rarity: 2
     max_level: 130
@@ -649,7 +649,7 @@ cats:
         minmax: [[2, 20]]
   41:
     name: [浴缸貓, 性感浴缸貓, 黃金浴缸貓]
-    desc: ["具有潔癖的遠距離攻擊型角色\n可以給予紅色敵人超大傷害", "具有潔癖的遠距離攻擊型角色\n對於除毛絕不怠惰\n可以給予紅色敵人超大傷害", "具有潔癖的遠距離攻擊型角色\n把骯髒的黃金洗乾淨做成的浴缸\n可以給予紅色敵人造成超大傷害"]
+    desc: ["具有潔癖的遠距離攻擊型角色\n可以給予紅色敵人超大傷害", "具有潔癖的遠距離攻擊型角色\n對於除毛絕不怠惰\n可以給予紅色敵人超大傷害", "具有潔癖的遠距離攻擊型角色\n把骯髒的黃金洗乾淨做成的浴缸\n可以給予紅色敵人超大傷害"]
     stat: [{health: 400, knockbacks: 3, speed: 9, cost: 500, production_cooldown: 600, attack_cooldown: 80, range: 400, width: 320, damage_0: 400, attack_time_0: 35, against_red: 1, massive_damage: 1, attack_duration: 91}, {health: 700, knockbacks: 3, speed: 9, cost: 500, production_cooldown: 600, attack_cooldown: 80, range: 400, width: 320, damage_0: 600, attack_time_0: 35, against_red: 1, massive_damage: 1, attack_duration: 69}, {health: 1200, knockbacks: 3, speed: 9, cost: 500, production_cooldown: 600, attack_cooldown: 55, range: 400, width: 320, damage_0: 600, attack_time_0: 35, against_red: 1, massive_damage: 1, attack_duration: 69}]
     rarity: 3
     max_level: 120
@@ -693,7 +693,7 @@ cats:
         minmax: [[2, 20]]
   43:
     name: [冰雪貓, 冰雪女王貓, 冰雪水晶貓]
-    desc: ["從冰雪世界降臨的少女\n心被奪走了的貓咪（範圍攻擊）\n有時候讓紅色敵人暫時動作停止", "由於有冰塊的保護\n獲得了不死之身的貓咪（範圍攻擊）\n有時候讓紅色敵人暫時動作停止", "看著少女成長為冰之女王\n自己也成爲美麗冰晶的貓咪\n讓紅色敵人暫時動作停止（範圍攻擊）"]
+    desc: ["從冰雪世界降臨的少女\n心被奪走了的貓咪（範圍攻擊）\n有時候讓紅色敵人暫時動作停止", "由於有冰塊的保護\n獲得了不死之身的貓咪（範圍攻擊）\n有時候讓紅色敵人暫時動作停止", "看著少女成長為冰之女王\n自己也成為美麗冰晶的貓咪\n讓紅色敵人暫時動作停止（範圍攻擊）"]
     stat: [{health: 1400, knockbacks: 3, speed: 8, cost: 2200, production_cooldown: 1000, attack_cooldown: 65, range: 325, width: 320, area_effect: 1, damage_0: 900, attack_time_0: 54, against_red: 1, freeze_chance: 50, freeze_duration: 120, attack_duration: 70}, {health: 2000, knockbacks: 3, speed: 8, cost: 2200, production_cooldown: 1000, attack_cooldown: 65, range: 325, width: 320, area_effect: 1, damage_0: 1300, attack_time_0: 54, against_red: 1, freeze_chance: 50, freeze_duration: 120, attack_duration: 70}, {health: 2000, knockbacks: 3, speed: 8, cost: 2200, production_cooldown: 1000, attack_cooldown: 65, range: 425, width: 320, area_effect: 1, damage_0: 1800, attack_time_0: 54, against_red: 1, freeze_chance: 100, freeze_duration: 120, attack_duration: 70}]
     rarity: 4
     max_level: 130
@@ -755,7 +755,7 @@ cats:
         ultra: 1
   45:
     name: [惡鬼喵魔, 鬼神喵魔, 獄炎鬼喵魔]
-    desc: ["過度追求變強，結果被惡鬼所吸引的\n瘋狂角色\n雖是單體攻擊但猛烈的一擊很強烈", "被鬼所吸引之後仍然不懈追求變強的\n瘋狂角色。\n雖是單體攻擊但猛烈的一擊很強烈", "爲了追求究極的力量而彷徨於地獄\n且遭到業火焚身的瘋狂角色\n爐火純青的單體攻擊帶來更高的攻擊力"]
+    desc: ["過度追求變強，結果被惡鬼所吸引的\n瘋狂角色\n雖是單體攻擊但猛烈的一擊很強烈", "被鬼所吸引之後仍然不懈追求變強的\n瘋狂角色\n雖是單體攻擊但猛烈的一擊很強烈", "為了追求究極的力量而彷徨於地獄\n且遭到業火焚身的瘋狂角色\n爐火純青的單體攻擊帶來更高的攻擊力"]
     stat: [{health: 2200, knockbacks: 3, speed: 12, cost: 2000, production_cooldown: 555, attack_cooldown: 20, range: 180, width: 320, damage_0: 1650, attack_time_0: 28, immune_weaken: 1, attack_duration: 67}, {health: 2900, knockbacks: 3, speed: 12, cost: 2000, production_cooldown: 555, attack_cooldown: 20, range: 180, width: 320, damage_0: 2250, attack_time_0: 28, immune_weaken: 1, attack_duration: 67}, {health: 3900, knockbacks: 3, speed: 12, cost: 2000, production_cooldown: 555, attack_cooldown: 20, range: 180, width: 320, damage_0: 3750, attack_time_0: 28, immune_weaken: 1, attack_duration: 67}]
     rarity: 4
     max_level: 130
@@ -808,7 +808,7 @@ cats:
         minmax: [[10, 100]]
   48:
     name: [鬥士貓, 重量級鬥士貓, 極限鬥士貓]
-    desc: ["憧憬著奇幻世界的\n戰鬥型的角色\n善於攻擊「紅色敵人」", "憧憬著奇幻世界\n訂製了特製鎧甲的角色\n善於攻擊「紅色敵人」", "｢這套裝備是國王賞賜我擊退怪物的獎賞｣\n雖然嘴上這麽說，但實際上是網購來的裝備\n善於攻擊「紅色敵人」（範圍攻擊）"]
+    desc: ["憧憬著奇幻世界的\n戰鬥型的角色\n善於攻擊紅色敵人", "憧憬著奇幻世界\n訂製了特製鎧甲的角色\n善於攻擊紅色敵人", "｢這套裝備是國王賞賜我擊退怪物的獎賞｣\n雖然嘴上這麼說，但實際上是網購來的裝備\n善於攻擊紅色敵人（範圍攻擊）"]
     stat: [{health: 665, knockbacks: 3, speed: 11, cost: 350, production_cooldown: 190, attack_cooldown: 5, range: 140, width: 320, damage_0: 80, attack_time_0: 16, against_red: 1, strong: 1, attack_duration: 24}, {health: 765, knockbacks: 3, speed: 11, cost: 350, production_cooldown: 190, attack_cooldown: 5, range: 140, width: 320, damage_0: 90, attack_time_0: 16, against_red: 1, strong: 1, attack_duration: 24}, {health: 1530, knockbacks: 3, speed: 11, cost: 350, production_cooldown: 190, attack_cooldown: 5, range: 140, width: 320, area_effect: 1, damage_0: 90, attack_time_0: 16, against_red: 1, strong: 1, attack_duration: 24}]
     rarity: 2
     max_level: 130
@@ -827,7 +827,7 @@ cats:
         minmax: [[2, 20]]
   49:
     name: [海賊貓, 虎克貓船長, 喵克・史派羅]
-    desc: ["因為受了某個漫畫的影響\n夢想成為海賊貓的角色\n偶爾會打飛紅色敵人", "現在仍然覺得海賊＝帥\n不但沒本事還是個旱鴨子\n偶爾會打飛紅色敵人", "看了某部海盜電影而轉變志向的海盜迷\n正在找尋一起出海的夥伴\n偶爾會打飛紅色敵人"]
+    desc: ["因為受了某個漫畫的影響\n夢想成為海賊貓的角色\n偶爾會打飛紅色敵人", "現在仍然覺得海賊＝帥\n不但沒本事還是個旱鴨子\n偶爾會打飛紅色敵人", "看了某部海盜電影而轉變志向的海盜迷\n正在找尋一起出海的夥伴\n有時候會打飛紅色敵人"]
     stat: [{health: 305, knockbacks: 3, speed: 8, cost: 340, production_cooldown: 220, attack_cooldown: 18, range: 270, width: 320, damage_0: 33, attack_time_0: 10, against_red: 1, knockback_chance: 30, attack_duration: 37}, {health: 350, knockbacks: 3, speed: 8, cost: 340, production_cooldown: 220, attack_cooldown: 18, range: 270, width: 320, damage_0: 43, attack_time_0: 10, against_red: 1, knockback_chance: 30, attack_duration: 37}, {health: 900, knockbacks: 3, speed: 8, cost: 340, production_cooldown: 220, attack_cooldown: 18, range: 300, width: 320, damage_0: 43, attack_time_0: 10, against_red: 1, knockback_chance: 40, attack_duration: 37}]
     rarity: 2
     max_level: 130
@@ -911,7 +911,7 @@ cats:
         minmax: [[2, 20]]
   53:
     name: [薩滿貓, 通靈貓, 魔舞通靈貓]
-    desc: ["薩滿可以接觸超自然現象\n某個網絡辭典上是這麼寫的\n偶爾會讓飄浮敵人瞬間動作停止", "被超自然現象反操控的\n可憐的角色\n偶爾會讓飄浮敵人瞬間動作停止", "與超自然的存在瘋狂共舞的角色\n俗話說的「一舞成知音」據說是來自他\n偶爾會使飄浮敵人動作停止"]
+    desc: ["薩滿可以接觸超自然現象\n某個網路字典上是這麼寫的\n偶爾會讓飄浮敵人瞬間動作停止", "被超自然現象反操控的\n可憐的角色\n偶爾會讓飄浮敵人瞬間動作停止", "與超自然的存在瘋狂共舞的角色\n俗話說的「一舞成知音」據說是來自他\n偶爾會使飄浮敵人動作停止"]
     stat: [{health: 316, knockbacks: 3, speed: 10, cost: 340, production_cooldown: 220, attack_cooldown: 16, range: 250, width: 320, damage_0: 45, attack_time_0: 23, against_float: 1, freeze_chance: 20, freeze_duration: 60, attack_duration: 44}, {health: 370, knockbacks: 3, speed: 10, cost: 340, production_cooldown: 220, attack_cooldown: 16, range: 250, width: 320, damage_0: 55, attack_time_0: 23, against_float: 1, freeze_chance: 20, freeze_duration: 60, attack_duration: 44}, {health: 370, knockbacks: 3, speed: 10, cost: 340, production_cooldown: 220, attack_cooldown: 16, range: 300, width: 320, damage_0: 75, attack_time_0: 23, against_float: 1, freeze_chance: 20, freeze_duration: 90, attack_duration: 44}]
     rarity: 2
     max_level: 130
@@ -1009,7 +1009,7 @@ cats:
         ultra: 1
   59:
     name: [魔劍士貓, 雙劍魔劍士貓, 雙焰舞魔劍士貓]
-    desc: ["擅長同時使用魔法和劍的\n戰鬥型角色。\n使用火炎劍給予紅色敵人超大傷害。", "擅長同時使用魔法和劍\n戰鬥型的角色。\n使用火炎劍給予紅色敵人超大傷害。", "成長為魔法與劍專家的魔劍士\n在身兼店長的串烤店中表演很受歡迎\n使用火炎劍給予紅色敵人超大傷害。"]
+    desc: ["擅長同時使用魔法和劍的\n戰鬥型角色\n使用火炎劍給予紅色敵人超大傷害", "擅長同時使用魔法和劍的\n戰鬥型角色\n使用火炎劍給予紅色敵人超大傷害", "成長為魔法與劍專家的魔劍士\n在身兼店長的串烤店中表演很受歡迎\n使用火炎劍給予紅色敵人超大傷害"]
     stat: [{health: 550, knockbacks: 3, speed: 11, cost: 420, production_cooldown: 200, attack_cooldown: 5, range: 155, width: 320, damage_0: 100, attack_time_0: 8, against_red: 1, massive_damage: 1, attack_duration: 32}, {health: 650, knockbacks: 3, speed: 11, cost: 420, production_cooldown: 200, attack_cooldown: 5, range: 155, width: 320, damage_0: 110, attack_time_0: 8, against_red: 1, massive_damage: 1, attack_duration: 32}, {health: 1000, knockbacks: 3, speed: 11, cost: 420, production_cooldown: 200, attack_cooldown: 5, range: 155, width: 320, damage_0: 200, attack_time_0: 8, against_red: 1, massive_damage: 1, attack_duration: 32}]
     rarity: 2
     max_level: 130
@@ -1294,7 +1294,7 @@ cats:
     growth: [20, 20, 20, 20, 20]
   80:
     name: [成人貓, 病人貓, 囚犯貓]
-    desc: ["迎接了精彩成人儀式的貓咪\n喝酒要到十八歲之後！\n善於攻擊「紅色敵人」", "興奮過了頭的貓咪\n任何事都要適可而止！\n善於攻擊「紅色敵人」", "大瘋大閙而給逮捕了的貓咪\n喝酒不要被酒喝！學會了遠距攻擊\n且善於攻擊「紅色敵人」但無法攻擊近處敵人"]
+    desc: ["迎接了精彩成人儀式的貓咪\n喝酒要到十八歲之後！\n善於攻擊紅色敵人", "興奮過了頭的貓咪\n任何事都要適可而止！\n善於攻擊紅色敵人", "大瘋大閙而給逮捕了的貓咪\n喝酒不要被酒喝！學會了遠距攻擊\n且善於攻擊紅色敵人但無法攻擊近處敵人"]
     stat: [{health: 550, knockbacks: 2, speed: 5, cost: 690, production_cooldown: 220, attack_cooldown: 60, range: 120, width: 320, damage_0: 350, attack_time_0: 22, against_red: 1, strong: 1, attack_duration: 60}, {health: 550, knockbacks: 2, speed: 5, cost: 690, production_cooldown: 220, attack_cooldown: 60, range: 120, width: 320, damage_0: 350, attack_time_0: 22, against_red: 1, strong: 1, attack_duration: 60}, {health: 550, knockbacks: 2, speed: 5, cost: 690, production_cooldown: 550, attack_cooldown: 55, range: 475, width: 320, damage_0: 350, long_range_0: 450, long_range_offset_0: 200, attack_time_0: 32, against_red: 1, strong: 1, attack_duration: 70}]
     rarity: 2
     max_level: 50
@@ -1315,7 +1315,7 @@ cats:
     growth: [20, 20, 20, 20, 20]
   83:
     name: [忍者貓～藍～, 忍者貓～橘～]
-    desc: ["受漫畫影響修練成忍者的限定角色\n性能比戰鬥貓高\n善於攻擊「紅色敵人」", "受動畫影響修練成忍者的限定角色\n性能比戰鬥貓高\n善於攻擊「紅色敵人」"]
+    desc: ["受漫畫影響修練成忍者的限定角色\n性能比戰鬥貓高\n善於攻擊紅色敵人", "受動畫影響修練成忍者的限定角色\n性能比戰鬥貓高\n善於攻擊紅色敵人"]
     stat: [{health: 255, knockbacks: 3, speed: 13, cost: 200, production_cooldown: 105, attack_cooldown: 4, range: 154, width: 320, damage_0: 15, attack_time_0: 6, trigger_effects_0: 1, damage_1: 15, attack_time_1: 14, trigger_effects_1: 1, against_red: 1, strong: 1, attack_duration: 17}, {health: 255, knockbacks: 3, speed: 13, cost: 200, production_cooldown: 105, attack_cooldown: 4, range: 154, width: 320, damage_0: 15, attack_time_0: 6, trigger_effects_0: 1, damage_1: 15, attack_time_1: 14, trigger_effects_1: 1, against_red: 1, strong: 1, attack_duration: 17}]
     rarity: 1
     max_level: 60
@@ -1348,7 +1348,7 @@ cats:
         ultra: 1
   85:
     name: [聖龍梅基多拉, 聖龍王梅基多拉, 聖龍皇帝梅基多拉]
-    desc: ["為了淨化世界而誕生的傳說的龍族\n以壓倒性的破壞力攻擊敵人（範圍攻擊）\n有時候打飛飄浮敵人並使之移動變慢", "憤怒的力量失控了的傳說的龍族\n以壓倒性的破壞力攻擊敵人（範圍攻擊）\n有時候打飛飄浮敵人並使之移動變慢", "取得聖龍石而成爲了真皇帝的龍王\n爲了達成自己的使命而燒盡萬物（範圍攻擊）\n有時候打飛飄浮敵人並使之移動變慢"]
+    desc: ["為了淨化世界而誕生的傳說的龍族\n以壓倒性的破壞力攻擊敵人（範圍攻擊）\n有時候打飛飄浮敵人並使之移動變慢", "憤怒的力量失控了的傳說的龍族\n以壓倒性的破壞力攻擊敵人（範圍攻擊）\n有時候打飛飄浮敵人並使之移動變慢", "取得聖龍石而成為了真皇帝的龍王\n爲了達成自己的使命而燒盡萬物（範圍攻擊）\n有時候打飛飄浮敵人並使之移動變慢"]
     stat: [{health: 3800, knockbacks: 3, speed: 15, cost: 3800, production_cooldown: 2400, attack_cooldown: 45, range: 410, width: 320, area_effect: 1, damage_0: 1498, attack_time_0: 55, against_float: 1, knockback_chance: 50, slow_chance: 50, slow_duration: 150, attack_duration: 80}, {health: 3800, knockbacks: 3, speed: 15, cost: 3800, production_cooldown: 2400, attack_cooldown: 45, range: 410, width: 320, area_effect: 1, damage_0: 1498, attack_time_0: 55, against_float: 1, knockback_chance: 50, slow_chance: 50, slow_duration: 150, attack_duration: 80}, {health: 4800, knockbacks: 3, speed: 20, cost: 3800, production_cooldown: 2400, attack_cooldown: 45, range: 425, width: 320, area_effect: 1, damage_0: 1748, attack_time_0: 55, against_float: 1, knockback_chance: 50, slow_chance: 50, slow_duration: 150, attack_duration: 80}]
     rarity: 4
     max_level: 130
@@ -1484,7 +1484,7 @@ cats:
     growth: [20, 20, 10, 10, 10]
   94:
     name: [狂亂戰鬥貓, 狂亂勇者貓, 大狂亂暗黑貓]
-    desc: ["戰鬥型的角色\n善於攻擊「紅色敵人」\n因為狂亂化而攻擊力變強", "憧憬成為勇士的戰鬥型角色\n善於攻擊「紅色敵人」\n因為狂亂化而攻擊力變強", "拜入暗黑騎士界名人門下的戰鬥型角色\n善於攻擊「紅色敵人」\n因為大狂亂化，攻擊力和體力再次提升"]
+    desc: ["戰鬥型的角色\n善於攻擊紅色敵人\n因為狂亂化而攻擊力變強", "憧憬成為勇士的戰鬥型角色\n善於攻擊紅色敵人\n因為狂亂化而攻擊力變強", "拜入暗黑騎士界名人門下的戰鬥型角色\n善於攻擊紅色敵人\n因為大狂亂化，攻擊力和體力再次提升"]
     stat: [{health: 720, knockbacks: 3, speed: 12, cost: 200, production_cooldown: 150, attack_cooldown: 10, range: 150, width: 320, damage_0: 130, attack_time_0: 8, against_red: 1, strong: 1, attack_duration: 15}, {health: 720, knockbacks: 3, speed: 12, cost: 200, production_cooldown: 150, attack_cooldown: 10, range: 150, width: 320, damage_0: 130, attack_time_0: 8, against_red: 1, strong: 1, attack_duration: 15}, {health: 870, knockbacks: 3, speed: 12, cost: 200, production_cooldown: 150, attack_cooldown: 10, range: 150, width: 320, damage_0: 220, attack_time_0: 8, against_red: 1, strong: 1, attack_duration: 15}]
     rarity: 3
     max_level: 50
@@ -1512,7 +1512,7 @@ cats:
     growth: [20, 20, 10, 10, 10]
   98:
     name: [狂亂魚貓, 狂亂鯨貓, 大狂亂島貓]
-    desc: ["善於攻擊「紅色敵人」\n因為狂亂化而加快生產速度\n偶爾能使出會心一擊", "進化成肉食鯨的高級戰鬥角色\n善於攻擊「紅色敵人」\n偶爾能使出會心一擊", "傳説有鬼怪居住的貓咪專用溫泉勝地\n善於攻擊「紅色敵人」，偶爾能使出會心一擊\n因為大狂亂化而提升了體力及攻擊力"]
+    desc: ["善於攻擊紅色敵人\n因為狂亂化而加快生產速度\n偶爾能使出會心一擊", "進化成肉食鯨的高級戰鬥角色\n善於攻擊紅色敵人\n偶爾能使出會心一擊", "傳説有鬼怪居住的貓咪專用溫泉勝地\n善於攻擊紅色敵人，偶爾能使出會心一擊\n因為大狂亂化而提升了體力及攻擊力"]
     stat: [{health: 2520, knockbacks: 3, speed: 13, cost: 490, production_cooldown: 255, attack_cooldown: 22, range: 150, width: 320, damage_0: 648, attack_time_0: 10, against_red: 1, strong: 1, critical_chance: 2, attack_duration: 17}, {health: 2520, knockbacks: 3, speed: 13, cost: 490, production_cooldown: 255, attack_cooldown: 22, range: 150, width: 320, damage_0: 648, attack_time_0: 10, against_red: 1, strong: 1, critical_chance: 2, attack_duration: 17}, {health: 3060, knockbacks: 3, speed: 13, cost: 490, production_cooldown: 255, attack_cooldown: 22, range: 150, width: 320, damage_0: 788, attack_time_0: 10, against_red: 1, strong: 1, critical_chance: 2, attack_duration: 17}]
     rarity: 3
     max_level: 50
@@ -1753,7 +1753,7 @@ cats:
     growth: [20, 20, 20, 20, 20]
   123:
     name: [女王的假期, 普通的ＯＬ, 總機的ＯＬ]
-    desc: ["平常是個OL的中距離型角色\n今天利用休假狂歡中～\n善於攻擊「紅色敵人」", "只是一個朝九晚五的上班族\n但是下班後誰也不知道真實的她\n善於攻擊「紅色敵人」", "普通平凡的上班族小姐\n今天也與顧客約好下班後進行密會\n善於攻擊「紅色敵人」，有時候還可以打飛。"]
+    desc: ["平常是個OL的中距離型角色\n今天利用休假狂歡中～\n善於攻擊紅色敵人", "只是一個朝九晚五的上班族\n但是下班後誰也不知道真實的她\n善於攻擊紅色敵人", "普通平凡的上班族小姐\n今天也與顧客約好下班後進行密會\n善於攻擊紅色敵人，有時候能打飛他們"]
     stat: [{health: 699, knockbacks: 2, speed: 6, cost: 960, production_cooldown: 220, attack_cooldown: 60, range: 220, width: 320, damage_0: 580, attack_time_0: 78, trigger_effects_0: 1, against_red: 1, strong: 1, attack_duration: 110}, {health: 699, knockbacks: 2, speed: 6, cost: 960, production_cooldown: 220, attack_cooldown: 54, range: 220, width: 320, damage_0: 319, attack_time_0: 78, trigger_effects_0: 1, damage_1: 319, attack_time_1: 90, trigger_effects_1: 1, against_red: 1, strong: 1, attack_duration: 110}, {health: 699, knockbacks: 2, speed: 9, cost: 960, production_cooldown: 220, range: 250, width: 320, damage_0: 638, attack_time_0: 80, trigger_effects_0: 1, against_red: 1, strong: 1, knockback_chance: 40, attack_duration: 115}]
     rarity: 2
     max_level: 50
@@ -1829,7 +1829,7 @@ cats:
         ultra: 1
   127:
     name: [機關人偶貓, 人型師貓, 人型師與鬼娃貓]
-    desc: ["以敏捷俐落的移動方式接近敵人\n至於他靠什麼在移動・・・至今仍然是個謎\n有時候使鋼鐵敵人的動作變慢", "以敏捷俐落的移動方式接近敵人\n據說專長是腹語術\n有時候使鋼鐵敵人的動作變慢", "以敏捷俐落的移動方式接近敵人的\n人型師一行人，究竟在操作鬼娃還是被鬼娃操作..\n有時候使鋼鐵敵人的動作變慢"]
+    desc: ["以敏捷俐落的移動方式接近敵人\n至於他靠什麼在移動…至今仍然是個謎\n有時候使鋼鐵敵人的動作變慢", "以敏捷俐落的移動方式接近敵人\n據說專長是腹語術\n有時候使鋼鐵敵人的動作變慢", "以敏捷俐落的移動方式接近敵人的\n人型師一行人，究竟在操作鬼娃還是被鬼娃操作..\n有時候使鋼鐵敵人的動作變慢"]
     stat: [{health: 445, knockbacks: 4, speed: 24, cost: 330, production_cooldown: 288, attack_cooldown: 30, range: 200, width: 320, damage_0: 54, attack_time_0: 1, trigger_effects_0: 1, against_metal: 1, slow_chance: 20, slow_duration: 60, attack_duration: 35}, {health: 844, knockbacks: 4, speed: 24, cost: 330, production_cooldown: 288, attack_cooldown: 30, range: 200, width: 320, damage_0: 64, attack_time_0: 1, trigger_effects_0: 1, against_metal: 1, slow_chance: 20, slow_duration: 80, attack_duration: 35}, {health: 844, knockbacks: 4, speed: 24, cost: 330, production_cooldown: 288, attack_cooldown: 30, range: 225, width: 320, damage_0: 64, attack_time_0: 1, trigger_effects_0: 1, against_metal: 1, slow_chance: 30, slow_duration: 180, attack_duration: 35}]
     rarity: 2
     max_level: 50
@@ -1878,7 +1878,7 @@ cats:
     growth: [20, 20, 20, 20, 20]
   135:
     name: [浦島太郎, 龍宮獸・變色龍, 龍宮超獸・變色龍王]
-    desc: ["從聯邦政府手中成功解救出\n生化兵烏龜的精英貓咪\n對上天使與黑色敵人很耐打(範圍攻擊)", "原為生化兵烏龜，因飲用成長促進劑而\n變身為擁有超強戰鬥體力的生化兵器\n對上天使與黑色敵人很耐打(範圍攻擊)", "為擄獲酒吧\"粉紅佳人\"女主人芳心而將\n變色龍烤漆的作戰成功，順利拿到禮物！\n對上天使與黑色敵人很耐打(範圍攻擊)"]
+    desc: ["從聯邦政府手中成功解救出\n生化兵烏龜的精英貓咪\n對上天使與黑色敵人很耐打(範圍攻擊)", "原為生化兵烏龜，因飲用成長促進劑而\n變身為擁有超強戰鬥體力的生化兵器\n對上天使與黑色敵人很耐打(範圍攻擊)", "為擄獲酒吧「粉紅佳人」女主人芳心而將\n變色龍烤漆的作戰成功，順利拿到禮物！\n對上天使與黑色敵人很耐打(範圍攻擊)"]
     stat: [{health: 770, knockbacks: 3, speed: 5, cost: 780, production_cooldown: 260, attack_cooldown: 30, range: 330, width: 320, area_effect: 1, damage_0: 320, attack_time_0: 11, trigger_effects_0: 1, against_black: 1, against_angel: 1, resistant: 1, attack_duration: 52}, {health: 11600, knockbacks: 3, speed: 5, cost: 3250, production_cooldown: 2600, attack_cooldown: 70, range: 360, width: 320, area_effect: 1, damage_0: 1800, attack_time_0: 60, trigger_effects_0: 1, against_black: 1, against_angel: 1, resistant: 1, attack_duration: 100}, {health: 14500, knockbacks: 3, speed: 5, cost: 3250, production_cooldown: 2600, attack_cooldown: 70, range: 380, width: 320, area_effect: 1, damage_0: 2250, attack_time_0: 60, trigger_effects_0: 1, against_black: 1, against_angel: 1, resistant: 1, immune_weaken: 1, attack_duration: 100}]
     rarity: 4
     max_level: 130
@@ -2064,7 +2064,7 @@ cats:
     growth: [20, 20, 20, 20, 20, 20, 10, 10, 5, 5, 5, 5]
   146:
     name: [神槍手貓, 木馬牛仔哥, 騎牛機神槍手貓]
-    desc: ["助弱不扶強的傳說神槍手\n今天也幫忙警察抓出犯罪者\n有時候使黑色敵人動作變慢", "為了保護自身不介意向權力低頭的\n木馬牛仔貓。今天也小請了保安官們\n有時候使黑色敵人動作變慢。", "為了騎牛術大賽而積極練習的傳說神槍手\n搞了半天大賽那天撞到其他活動所以棄權\n有時候使黑色敵人動作變慢。"]
+    desc: ["助弱不扶強的傳說神槍手\n今天也幫忙警察抓出犯罪者\n有時候使黑色敵人動作變慢", "為了保護自身不介意向權力低頭的\n木馬牛仔貓。今天也小請了保安官們\n有時候使黑色敵人動作變慢", "為了騎牛術大賽而積極練習的傳說神槍手\n搞了半天大賽那天撞到其他活動所以棄權\n有時候使黑色敵人動作變慢"]
     stat: [{health: 310, knockbacks: 3, speed: 9, cost: 430, production_cooldown: 230, range: 290, width: 320, damage_0: 80, attack_time_0: 4, trigger_effects_0: 1, against_black: 1, slow_chance: 30, slow_duration: 60, attack_duration: 80}, {health: 360, knockbacks: 3, speed: 9, cost: 430, production_cooldown: 230, range: 290, width: 320, damage_0: 93, attack_time_0: 4, trigger_effects_0: 1, against_black: 1, slow_chance: 30, slow_duration: 60, attack_duration: 80}, {health: 460, knockbacks: 3, speed: 9, cost: 430, production_cooldown: 230, range: 320, width: 320, damage_0: 106, attack_time_0: 4, trigger_effects_0: 1, against_black: 1, slow_chance: 30, slow_duration: 120, attack_duration: 82}]
     rarity: 2
     max_level: 130
@@ -2172,7 +2172,7 @@ cats:
         minmax: [[2, 20]]
   151:
     name: [窗邊少女貓, 窗邊躁女貓, 窗邊舞妓貓]
-    desc: ["夢見未來男友而內心雀躍的少女\n愛書是赤井噴太郎的「體罰與理髮」\n有時候讓天使敵人瞬間動作停止（範圍攻擊）", "夢見帥氣王子而內心雀躍的少女\n喜歡的食物是雞肉串燒\n有時候讓天使敵人瞬間動作停止（範圍攻擊）", "幻想著素未謀面帥氣老公的天真舞妓\n但不知何時開始成為了老處女・・・\n有時候讓天使敵人動作停止（範圍攻擊）"]
+    desc: ["夢見未來男友而內心雀躍的少女\n愛書是赤井噴太郎的「體罰與理髮」\n有時候讓天使敵人瞬間動作停止（範圍攻擊）", "夢見帥氣王子而內心雀躍的少女\n喜歡的食物是雞肉串燒\n有時候讓天使敵人瞬間動作停止（範圍攻擊）", "幻想著素未謀面帥氣老公的天真舞妓\n但不知何時開始變成了資深老貓…\n有時候讓天使敵人動作停止（範圍攻擊）"]
     stat: [{health: 1250, knockbacks: 3, speed: 8, cost: 550, production_cooldown: 290, range: 220, width: 320, area_effect: 1, damage_0: 660, attack_time_0: 70, trigger_effects_0: 1, against_angel: 1, freeze_chance: 40, freeze_duration: 90, attack_duration: 84}, {health: 1250, knockbacks: 3, speed: 8, cost: 550, production_cooldown: 290, range: 220, width: 320, area_effect: 1, damage_0: 710, attack_time_0: 70, trigger_effects_0: 1, against_angel: 1, freeze_chance: 40, freeze_duration: 90, attack_duration: 84}, {health: 1250, knockbacks: 3, speed: 8, cost: 550, production_cooldown: 245, range: 250, width: 320, area_effect: 1, damage_0: 710, attack_time_0: 70, trigger_effects_0: 1, against_angel: 1, freeze_chance: 40, freeze_duration: 120, attack_duration: 84}]
     rarity: 3
     max_level: 120
@@ -2260,7 +2260,7 @@ cats:
         minmax: [[20, 200]]
   155:
     name: [呼拉圈貓, 三層呼拉圈貓, 五層呼拉圈貓]
-    desc: ["看著漸漸突起的小腹\n決定開始搖呼拉圈減肥的貓\n偶爾會使鋼鐵敵人動作停止", "起初是為維持身材而搖呼拉圈\n不過漸漸身型發展有了奇妙的變化・・・\n偶爾會使鋼鐵敵人動作停止", "挑戰前人所未達到的演出境界\n加購了兩層呼拉圈繼續搖下去・・・\n有時候會使鋼鐵敵人動作停止"]
+    desc: ["看著漸漸突起的小腹\n決定開始搖呼拉圈減肥的貓\n偶爾會使鋼鐵敵人動作停止", "起初是為維持身材而搖呼拉圈\n不過漸漸身型發展有了奇妙的變化…\n偶爾會使鋼鐵敵人動作停止", "挑戰前人所未達到的演出境界\n加購了兩層呼拉圈繼續搖下去…\n有時候會使鋼鐵敵人動作停止"]
     stat: [{health: 570, knockbacks: 3, speed: 9, cost: 440, production_cooldown: 290, attack_cooldown: 40, range: 190, width: 320, damage_0: 73, attack_time_0: 9, trigger_effects_0: 1, against_metal: 1, freeze_chance: 20, freeze_duration: 60, attack_duration: 34}, {health: 670, knockbacks: 3, speed: 9, cost: 440, production_cooldown: 290, attack_cooldown: 40, range: 190, width: 320, damage_0: 83, attack_time_0: 9, trigger_effects_0: 1, against_metal: 1, freeze_chance: 20, freeze_duration: 60, attack_duration: 34}, {health: 870, knockbacks: 3, speed: 9, cost: 440, production_cooldown: 290, attack_cooldown: 40, range: 215, width: 320, damage_0: 83, attack_time_0: 9, trigger_effects_0: 1, against_metal: 1, freeze_chance: 40, freeze_duration: 120, attack_duration: 34}]
     rarity: 2
     max_level: 50
@@ -2285,9 +2285,9 @@ cats:
         max_level: 10
         minmax: [[2, 20]]
   160:
-    name: [冥界卡莉法, 冥界卡莉法Ｘ, 冥界卡莉法ＸＸ]
-    desc: ["傳說於入學典禮時，把學校搞得\n瀕臨崩損的少女。戰力搭檔是「貓神劍」\n給予天使敵人超大傷害（範圍攻擊）", "第一學期結束後把校長打入冥界的\n傳說少女。目前正在尋找真正知音\n給予天使敵人超大傷害（範圍攻擊）", "畢業典禮後，讓跑來找自己告白的男孩們\n都從人間畢業的傳奇少女\n給予天使敵人超大傷害（範圍攻擊）"]
-    stat: [{health: 1520, knockbacks: 5, speed: 27, cost: 2750, production_cooldown: 1100, range: 325, width: 320, area_effect: 1, damage_0: 1100, attack_time_0: 40, against_angel: 1, massive_damage: 1, attack_duration: 150}, {health: 2540, knockbacks: 5, speed: 27, cost: 2750, production_cooldown: 1100, range: 325, width: 320, area_effect: 1, damage_0: 1800, attack_time_0: 40, against_angel: 1, massive_damage: 1, attack_duration: 150}, {health: 2540, knockbacks: 5, speed: 27, cost: 2750, production_cooldown: 1100, range: 355, width: 320, area_effect: 1, damage_0: 2500, attack_time_0: 40, against_angel: 1, massive_damage: 1, attack_duration: 150}]
+    name: [冥界卡莉法, 冥界卡莉法Ｘ, 冥界卡莉法ＸＸ, 究極卡莉法ＸＸ]
+    desc: ["於入學典禮時把學校搞得瀕臨崩損的\n傳奇少女。戰力搭檔是「貓神劍」\n給予天使敵人超大傷害（範圍攻擊）", "第一學期結束後把校長打入冥界的\n傳奇少女。目前正在尋找真正知音\n給予天使敵人超大傷害（範圍攻擊）", "畢業典禮後，讓跑來找自己告白的男孩們\n都從人間畢業的傳奇少女\n給予天使敵人超大傷害（範圍攻擊）", "畢業後依然若無其事地繼續到學校上課的傳奇少女\n會贈送冥界永久居留權給那些出面提醒她的教職員\n給予天使敵人超大傷害，有時候發射爆波（範圍攻擊）"]
+    stat: [{health: 1520, knockbacks: 5, speed: 27, cost: 2750, production_cooldown: 1100, range: 325, width: 320, area_effect: 1, damage_0: 1100, attack_time_0: 40, trigger_effects_0: 1, against_angel: 1, massive_damage: 1, attack_duration: 150}, {health: 2540, knockbacks: 5, speed: 27, cost: 2750, production_cooldown: 1100, range: 325, width: 320, area_effect: 1, damage_0: 1800, attack_time_0: 40, trigger_effects_0: 1, against_angel: 1, massive_damage: 1, attack_duration: 150}, {health: 2540, knockbacks: 5, speed: 27, cost: 2750, production_cooldown: 1100, range: 355, width: 320, area_effect: 1, damage_0: 2500, attack_time_0: 40, trigger_effects_0: 1, against_angel: 1, massive_damage: 1, attack_duration: 150}, {health: 3300, knockbacks: 5, speed: 27, cost: 2750, production_cooldown: 1100, range: 405, width: 320, area_effect: 1, damage_0: 2500, attack_time_0: 40, trigger_effects_0: 1, against_angel: 1, massive_damage: 1, explosion_chance: 20, explosion_range: 1620, immune_weaken: 1, immune_wave: 1, attack_duration: 150}]
     rarity: 4
     max_level: 130
     growth: [20, 20, 20, 20, 20, 20, 10, 10, 5, 5, 5, 5, 5]
@@ -2869,7 +2869,7 @@ cats:
         minmax: [[2, 20]]
   212:
     name: [小小戰鬥貓, 小小勇者貓, 小小暗黑貓]
-    desc: ["目標是可以成為\n戰鬥型的角色\n善於攻擊「紅色敵人」", "目標是可以成為\n他崇拜勇者的戰鬥型角色\n善於攻擊「紅色敵人」", "成長後轉為崇拜怪物獵人\n的戰鬥型小貓\n善於攻擊天使敵人"]
+    desc: ["目標是可以成為\n戰鬥型的角色\n善於攻擊紅色敵人", "目標是可以成為\n他崇拜勇者的戰鬥型角色\n善於攻擊紅色敵人", "成長後轉為崇拜怪物獵人\n的戰鬥型小貓\n善於攻擊天使敵人"]
     stat: [{health: 80, knockbacks: 3, speed: 10, cost: 200, production_cooldown: 105, attack_cooldown: 10, range: 140, width: 320, damage_0: 25, attack_time_0: 8, against_red: 1, strong: 1, attack_duration: 15}, {health: 80, knockbacks: 3, speed: 10, cost: 200, production_cooldown: 105, attack_cooldown: 10, range: 140, width: 320, damage_0: 25, attack_time_0: 8, against_red: 1, strong: 1, attack_duration: 15}, {health: 400, knockbacks: 3, speed: 10, cost: 200, production_cooldown: 150, attack_cooldown: 10, range: 150, width: 320, damage_0: 50, attack_time_0: 8, against_angel: 1, strong: 1, attack_duration: 15}]
     rarity: 1
     max_level: 110
@@ -2912,7 +2912,7 @@ cats:
     desc: ["重量150公克的貓咪造型漢堡\n有點餓的時候剛好能填飽肚子的分量\n選用100%國產貓咪", "生菜、起司和貓咪都加量的巨大漢堡\n是能補充體力的經典美式速食\n只要吃下一口就會讓熱量超標", "份量十足總熱量2萬卡路里的漢堡套餐\n包含碳酸果汁和油膩膩的薯條\n一餐就能攝取到一個禮拜的熱量(範圍攻擊)"]
     stat: [{health: 110, knockbacks: 3, speed: 9, cost: 50, production_cooldown: 75, attack_cooldown: 15, range: 140, width: 320, damage_0: 8, attack_time_0: 10, trigger_effects_0: 1, attack_duration: 30}, {health: 450, knockbacks: 3, speed: 6, cost: 500, production_cooldown: 240, attack_cooldown: 21, range: 300, width: 320, area_effect: 1, damage_0: 65, attack_time_0: 18, trigger_effects_0: 1, attack_duration: 30}, {health: 450, knockbacks: 3, speed: 6, cost: 500, production_cooldown: 240, attack_cooldown: 21, range: 360, width: 320, area_effect: 1, damage_0: 65, attack_time_0: 18, trigger_effects_0: 1, attack_duration: 57}]
     rarity: 1
-    max_level: 85
+    max_level: 90
     growth: [20, 20, 20, 20, 20, 20, 10, 10, 10]
   215:
     name: [百太郎, 百太郎CC]
@@ -2957,7 +2957,7 @@ cats:
     max_level: 120
     growth: [20, 20, 20, 20, 20, 20, 10, 10, 5, 5, 5, 5]
   221:
-    name: [艾倫‧歐尼爾, 艾倫‧歐尼爾CC]
+    name: [艾倫・歐尼爾, 艾倫・歐尼爾CC]
     desc: ["來自越南大戰METAL SLUG系列的狠角色！\n不分敵我，人人皆懼的莫丁軍「鬼軍曹」\n死前可以存活一次", "來自越南大戰METAL SLUG系列的狠角色！\n就算在雪山也一樣光著上身的無敵軍曹\n死前可以存活一次"]
     stat: [{health: 1000, knockbacks: 2, speed: 10, cost: 1050, production_cooldown: 385, attack_cooldown: 60, range: 400, width: 320, damage_0: 300, attack_time_0: 1, survive_chance: 100, attack_duration: 105}, {health: 1125, knockbacks: 2, speed: 10, cost: 1050, production_cooldown: 385, attack_cooldown: 60, range: 400, width: 320, damage_0: 342, attack_time_0: 1, survive_chance: 100, attack_duration: 105}]
     rarity: 3
@@ -3098,6 +3098,20 @@ cats:
     rarity: 4
     max_level: 130
     growth: [20, 20, 20, 20, 20, 20, 10, 10, 5, 5, 5, 5, 5]
+    talent:
+      freeze:
+        max_level: 10
+        minmax: [[100, 100], [24, 60]]
+      immune_warp: {}
+      break_barrier:
+        max_level: 10
+        minmax: [[19, 100]]
+      increase_health:
+        max_level: 10
+        minmax: [[2, 20]]
+      increase_damage:
+        max_level: 10
+        minmax: [[2, 20]]
   243:
     name: [聖誕樹帝・喜紅悟空貓, 聖誕樹帝・喜紅悟空貓γ]
     desc: ["聖誕節限定造型的熱血女孩\n遠距離的聖誕樹攻擊破壞力超強\n善於攻擊異星戰士和天使敵人（範圍攻擊）", "超討厭聖誕節的甜蜜氣氛的熱血女孩\n可是一到了槲寄生下面就會小鹿亂撞\n善於攻擊異星戰士和天使敵人（範圍攻擊）"]
@@ -3867,7 +3881,7 @@ cats:
         minmax: [[2, 20]]
   312:
     name: [小小魚貓, 小小鯨貓, 小小島貓]
-    desc: ["目標是可以成為\n戰鬥型的高級角色\n善於攻擊「紅色敵人」", "目標是可以成為\n進化成肉食鯨魚的高級戰鬥角色\n善於攻擊「紅色敵人」", "成長為貓咪們最棒的\n暑假回憶聖地的小貓\n善於攻擊紅色敵人，偶爾能使出會心一擊"]
+    desc: ["目標是可以成為\n戰鬥型的高級角色\n善於攻擊紅色敵人", "目標是可以成為\n進化成肉食鯨魚的高級戰鬥角色\n善於攻擊紅色敵人", "成長為貓咪們最棒的\n暑假回憶聖地的小貓\n善於攻擊紅色敵人，偶爾能使出會心一擊"]
     stat: [{health: 280, knockbacks: 3, speed: 8, cost: 800, production_cooldown: 195, attack_cooldown: 22, range: 140, width: 320, damage_0: 180, attack_time_0: 10, against_red: 1, strong: 1, attack_duration: 17}, {health: 280, knockbacks: 3, speed: 8, cost: 800, production_cooldown: 195, attack_cooldown: 22, range: 140, width: 320, damage_0: 180, attack_time_0: 10, against_red: 1, strong: 1, attack_duration: 17}, {health: 1120, knockbacks: 3, speed: 8, cost: 800, production_cooldown: 255, attack_cooldown: 22, range: 140, width: 320, damage_0: 360, attack_time_0: 10, against_red: 1, strong: 1, critical_chance: 5, attack_duration: 28}]
     rarity: 1
     max_level: 110
@@ -4488,6 +4502,17 @@ cats:
       increase_damage:
         max_level: 10
         minmax: [[2, 20]]
+      combo:
+        minmax: [[392, 0]]
+        ultra: 1
+      surge:
+        max_level: 10
+        minmax: [[5, 50], [1, 1], [1380, 1380], [1400, 1400]]
+        ultra: 1
+      increase_health_plus:
+        max_level: 5
+        minmax: [[10, 50]]
+        ultra: 1
   360:
     name: [火精靈梅拉, 火焰精靈梅拉邦, 火焰精靈王猛火梅拉邦, 火焰大精靈浴火梅拉邦]
     desc: ["來自宇宙盡頭的火精靈\n據説每個星球的第一把火都是其帶來的\n能給予異星戰士超大傷害", "執掌著能夠燒盡一切的火焰\n強大的爆發力使其能破壞護盾\n對上異星戰士很耐打，並能給予其超大傷害", "持有可將銀河燒成灰燼之火焰的猛火精靈\n其超越大霹靂的強大能力能破壞護盾\n對上異星戰士很耐打，並能給予其超大傷害", "執掌火焰力量的大精靈。會將復活的炙熱能量注入\n正在等待死亡的星球。能破壞護盾，對上異星戰士\n很耐打並能給予超大傷害，必定能使攻擊力下降"]
@@ -5113,7 +5138,7 @@ cats:
     growth: [20, 20, 20, 20, 20, 20, 10, 10, 5, 5, 5, 5, 5]
   432:
     name: [亡者偵探吳仲力, 魔界偵探吳仲力, 魔神偵探吳仲力, 聖魔偵探吳仲力]
-    desc: ["魔界偵探事務所「闇SCOOP」的王牌偵探\n在調查第666樁案件時因故成了這副醜陋的模樣\n有時候使異星戰士與飄浮敵人動作停止並發射波動", "以被封印的魔眼之力解開詛咒的幹練偵探\n但代價就是被捲入組織的陰謀裡・・・\n有時候使異星戰士與不死生物動作停止並發射波動", "與組織抗爭的始末，釋放了真正力量的名偵探\n在黑暗中尋找一線光明，走向最後的決戰\n善於攻擊不死生物，必定能使其動作停止並發射波動", "在戰鬥結束後解開了自己出生之謎的超人偵探\n沉睡於血液中的天翼之力終於覺醒並取得超賢者特效\n善於攻擊不死生物，必定能使其動作停止並發射波動"]
+    desc: ["魔界偵探事務所「闇SCOOP」的王牌偵探\n在調查第666樁案件時因故成了這副醜陋的模樣\n有時候使異星戰士與飄浮敵人動作停止並發射波動", "以被封印的魔眼之力解開詛咒的幹練偵探\n但代價就是被捲入組織的陰謀裡…\n有時候使異星戰士與不死生物動作停止並發射波動", "與組織抗爭的始末，釋放了真正力量的名偵探\n在黑暗中尋找一線光明，走向最後的決戰\n善於攻擊不死生物，必定能使其動作停止並發射波動", "在戰鬥結束後解開了自己出生之謎的超人偵探\n沉睡於血液中的天翼之力終於覺醒並取得超賢者特效\n善於攻擊不死生物，必定能使其動作停止並發射波動"]
     stat: [{health: 2800, knockbacks: 6, speed: 15, cost: 2940, production_cooldown: 1600, range: 360, width: 320, area_effect: 1, damage_0: 1800, attack_time_0: 120, trigger_effects_0: 1, against_float: 1, against_alien: 1, freeze_chance: 50, freeze_duration: 150, wave_chance: 100, wave_level: 3, attack_duration: 310}, {health: 2800, knockbacks: 6, speed: 15, cost: 2940, production_cooldown: 1600, range: 360, width: 320, area_effect: 1, damage_0: 1800, attack_time_0: 120, trigger_effects_0: 1, against_alien: 1, against_zombie: 1, freeze_chance: 50, freeze_duration: 150, zombie_killer: 1, wave_chance: 100, wave_level: 3, attack_duration: 310}, {health: 2800, knockbacks: 6, speed: 15, cost: 2940, production_cooldown: 1600, range: 360, width: 320, area_effect: 1, damage_0: 1800, attack_time_0: 100, trigger_effects_0: 1, against_zombie: 1, strong: 1, freeze_chance: 100, freeze_duration: 150, zombie_killer: 1, wave_chance: 100, wave_level: 3, attack_duration: 290}, {health: 3600, knockbacks: 6, speed: 19, cost: 2940, production_cooldown: 1600, range: 360, width: 320, area_effect: 1, damage_0: 1800, attack_time_0: 70, trigger_effects_0: 1, against_zombie: 1, strong: 1, freeze_chance: 100, freeze_duration: 150, zombie_killer: 1, sage_slayer: 1, wave_chance: 100, wave_level: 5, immune_wave: 1, attack_duration: 280}]
     rarity: 4
     max_level: 130
@@ -5323,7 +5348,7 @@ cats:
     growth: [20, 20, 20, 20, 20, 20]
   453:
     name: [古代貓, 現代貓, 未來貓]
-    desc: ["生存在遙遠古代的貓咪祖先\n健壯的四肢跟帶有尾鰭的尾巴是魅力所在\n對上鋼鐵敵人與古代種很耐打", "突然一看正在屋簷睡午覺的貓\n最喜歡布坐墊跟紙箱等等等・・・\n對上鋼鐵敵人與古代種很耐打", "來自未來國度的兩足步行型貓咪\n最喜歡的食物是貓罐頭與貓咖哩\n對上鋼鐵敵人與古代種超耐打"]
+    desc: ["生存在遙遠古代的貓咪祖先\n健壯的四肢跟帶有尾鰭的尾巴是魅力所在\n對上鋼鐵敵人與古代種很耐打", "突然一看正在屋簷睡午覺的貓\n最喜歡布坐墊跟紙箱等等等…\n對上鋼鐵敵人與古代種很耐打", "來自未來國度的兩足步行型貓咪\n最喜歡的食物是貓罐頭與貓咖哩\n對上鋼鐵敵人與古代種超耐打"]
     stat: [{health: 650, knockbacks: 1, speed: 10, cost: 70, production_cooldown: 210, attack_cooldown: 15, range: 140, width: 320, damage_0: 8, attack_time_0: 8, trigger_effects_0: 1, against_relic: 1, against_metal: 1, resistant: 1, immune_curse: 1, attack_duration: 17}, {health: 650, knockbacks: 1, speed: 10, cost: 70, production_cooldown: 210, attack_cooldown: 15, range: 140, width: 320, damage_0: 8, attack_time_0: 8, trigger_effects_0: 1, against_relic: 1, against_metal: 1, resistant: 1, immune_curse: 1, attack_duration: 17}, {health: 650, knockbacks: 1, speed: 10, cost: 70, production_cooldown: 210, attack_cooldown: 13, range: 140, width: 320, damage_0: 8, attack_time_0: 11, trigger_effects_0: 1, against_relic: 1, against_metal: 1, insane_resistant: 1, immune_curse: 1, attack_duration: 20}]
     rarity: 2
     max_level: 50
@@ -7157,6 +7182,18 @@ cats:
     rarity: 4
     max_level: 130
     growth: [20, 20, 20, 20, 20, 20, 10, 10, 5, 5, 5, 5, 5]
+    talent:
+      immune_wave: {}
+      survive:
+        max_level: 10
+        minmax: [[10, 100]]
+      immune_weaken: {}
+      increase_health:
+        max_level: 10
+        minmax: [[2, 20]]
+      increase_damage:
+        max_level: 10
+        minmax: [[2, 20]]
   662:
     name: [祝福神克羅諾絲, 新娘克羅諾絲]
     desc: ["換上新娘服裝的支配時間之女神\n和神器「祝福之鐘」一起守護永恆的愛\n有時候給予有屬性敵人妨害效果，發射小波動", "遇見真命天子而成為新娘的時間之女神\n誓約神器「祝福之鐘」將代表著兩人的時間\n有時候給予有屬性敵人妨害效果，發射小波動"]
@@ -7919,7 +7956,7 @@ cats:
     max_level: 130
     growth: [20, 20, 20, 20, 20, 20, 10, 10, 5, 5, 5, 5, 5]
   771:
-    name: [771-1]
+    name: ['771_1']
     desc: [精靈：能打飛敵人並使其攻擊力下降]
     stat: [{health: 100, knockbacks: 1, range: 800, width: 320, area_effect: 1, damage_0: 2700, attack_time_0: 41, trigger_effects_0: 1, against_red: 1, against_float: 1, against_black: 1, against_angel: 1, against_alien: 1, against_zombie: 1, against_aku: 1, against_relic: 1, against_white: 1, against_metal: 1, knockback_chance: 100, weaken_chance: 100, weaken_duration: 150, weaken_multiplier: 50, kamikaze: 2, attack_duration: 85}]
     rarity: 4
@@ -7954,7 +7991,7 @@ cats:
     max_level: 130
     growth: [20, 20, 20, 20, 20, 20, 10, 10, 5, 5, 5, 5, 5]
   776:
-    name: [776-1]
+    name: ['776_1']
     desc: [精靈：有鋼鐵殺手能力]
     stat: [{health: 100, knockbacks: 1, range: 800, width: 320, area_effect: 1, damage_0: 2700, attack_time_0: 41, trigger_effects_0: 1, metal_killer: 40, kamikaze: 2, attack_duration: 85}]
     rarity: 4
@@ -8003,7 +8040,7 @@ cats:
     max_level: 130
     growth: [20, 20, 20, 20, 20, 20, 10, 10, 5, 5, 5, 5, 5]
   783:
-    name: [783-1]
+    name: ['783_1']
     desc: [精靈：能使敵人攻擊力下降]
     stat: [{health: 100, knockbacks: 1, range: 1300, width: 320, area_effect: 1, damage_0: 2700, attack_time_0: 41, trigger_effects_0: 1, against_red: 1, against_float: 1, against_black: 1, against_angel: 1, against_alien: 1, against_zombie: 1, against_aku: 1, against_relic: 1, against_white: 1, against_metal: 1, weaken_chance: 100, weaken_duration: 200, weaken_multiplier: 50, kamikaze: 2, attack_duration: 85}]
     rarity: 4
@@ -8115,7 +8152,7 @@ cats:
     max_level: 130
     growth: [20, 20, 20, 20, 20, 20, 10, 10, 5, 5, 5, 5, 5]
   801:
-    name: [801-1]
+    name: ['801_1']
     desc: [精靈：有終結不死和靈魂攻擊的能力]
     stat: [{health: 100, knockbacks: 1, range: 800, width: 320, area_effect: 1, damage_0: 2700, attack_time_0: 41, trigger_effects_0: 1, zombie_killer: 1, soul_strike: 1, kamikaze: 2, attack_duration: 85}]
     rarity: 4
@@ -8129,7 +8166,7 @@ cats:
     max_level: 50
     growth: [20, 20, 20, 20, 20]
   803:
-    name: [802-1]
+    name: ['803_1']
     desc: [精靈：能打飛敵人]
     stat: [{health: 100, knockbacks: 1, range: 800, width: 320, area_effect: 1, damage_0: 2700, attack_time_0: 41, trigger_effects_0: 1, against_red: 1, against_float: 1, against_black: 1, against_angel: 1, against_alien: 1, against_zombie: 1, against_aku: 1, against_relic: 1, against_white: 1, against_metal: 1, knockback_chance: 100, kamikaze: 2, attack_duration: 85}]
     rarity: 1
@@ -8199,7 +8236,7 @@ cats:
     max_level: 130
     growth: [20, 20, 20, 20, 20, 20, 10, 10, 5, 5, 5, 5, 5]
   813:
-    name: [812-1]
+    name: ['813_1']
     desc: [精靈：能使敵人動作停止]
     stat: [{health: 100, knockbacks: 1, range: 800, width: 320, area_effect: 1, damage_0: 2700, attack_time_0: 41, trigger_effects_0: 1, against_red: 1, against_float: 1, against_black: 1, against_angel: 1, against_alien: 1, against_zombie: 1, against_aku: 1, against_relic: 1, against_white: 1, against_metal: 1, freeze_chance: 100, freeze_duration: 100, kamikaze: 2, attack_duration: 85}]
     rarity: 4
@@ -8227,7 +8264,7 @@ cats:
     max_level: 59
     growth: [20, 20, 20, 20, 20, 20]
   817:
-    name: [817-1]
+    name: ['817_1']
     desc: [精靈：能使敵人攻擊力下降且動作變慢]
     stat: [{health: 100, knockbacks: 1, range: 800, width: 320, area_effect: 1, damage_0: 2700, attack_time_0: 41, trigger_effects_0: 1, against_red: 1, against_float: 1, against_black: 1, against_angel: 1, against_alien: 1, against_zombie: 1, against_aku: 1, against_relic: 1, against_white: 1, against_metal: 1, slow_chance: 100, slow_duration: 130, weaken_chance: 100, weaken_duration: 150, weaken_multiplier: 50, kamikaze: 2, attack_duration: 85}]
     rarity: 5
@@ -8241,7 +8278,7 @@ cats:
     max_level: 130
     growth: [20, 20, 20, 20, 20, 20, 10, 10, 5, 5, 5, 5, 5]
   819:
-    name: [819-1]
+    name: ['819_1']
     desc: [精靈：能使敵人攻擊力下降]
     stat: [{health: 100, knockbacks: 1, range: 800, width: 320, area_effect: 1, damage_0: 2700, attack_time_0: 41, trigger_effects_0: 1, against_red: 1, against_float: 1, against_black: 1, against_angel: 1, against_alien: 1, against_zombie: 1, against_aku: 1, against_relic: 1, against_white: 1, against_metal: 1, weaken_chance: 100, weaken_duration: 200, weaken_multiplier: 50, kamikaze: 2, attack_duration: 85}]
     rarity: 4
@@ -8283,7 +8320,7 @@ cats:
     max_level: 130
     growth: [20, 20, 20, 20, 20, 20, 10, 10, 5, 5, 5, 5, 5]
   826:
-    name: [826-1]
+    name: ['826_1']
     desc: [精靈：能使敵人攻擊力下降]
     stat: [{health: 100, knockbacks: 1, range: 800, width: 320, area_effect: 1, damage_0: 2700, attack_time_0: 41, trigger_effects_0: 1, against_red: 1, against_float: 1, against_black: 1, against_angel: 1, against_alien: 1, against_zombie: 1, against_aku: 1, against_relic: 1, against_white: 1, against_metal: 1, weaken_chance: 100, weaken_duration: 200, weaken_multiplier: 50, kamikaze: 2, attack_duration: 85}]
     rarity: 4
@@ -8329,8 +8366,8 @@ cats:
     desc: ["擔任貓咪戰隊隊長的熱血貓咪\n熾熱燃燒的內心讓他在寒冬也不需要暖氣\n可以給予惡魔超大傷害（範圍攻擊）", "以寄宿的貓咪之魂變身為貓咪戰隊\n以「喵刃」將來勢洶洶的敵人一刀兩斷\n可以給予惡魔超大傷害（範圍攻擊）"]
     stat: [{health: 850, knockbacks: 2, speed: 19, cost: 600, production_cooldown: 480, range: 295, width: 320, area_effect: 1, damage_0: 70, attack_time_0: 12, trigger_effects_0: 1, against_aku: 1, massive_damage: 1, attack_duration: 23}, {health: 950, knockbacks: 2, speed: 19, cost: 600, production_cooldown: 480, range: 295, width: 320, area_effect: 1, damage_0: 83, attack_time_0: 12, trigger_effects_0: 1, against_aku: 1, massive_damage: 1, attack_duration: 23}]
     rarity: 1
-    max_level: 70
-    growth: [20, 20, 20, 20, 20, 20, 10]
+    max_level: 75
+    growth: [20, 20, 20, 20, 20, 20, 10, 10]
   833:
     name: [禮帽貓, 藍戰士貓]
     desc: ["在戰隊中擅長擬定策略的冷酷系貓咪\n總是在思考什麼樣的作戰能讓自己看起來最帥\n可以給予紅色敵人超大傷害（範圍攻擊）", "以寄宿的猛虎之魂變身為貓咪戰隊\n「藍焰爆能槍」的子彈將貫穿黑暗\n可以給予紅色敵人超大傷害（範圍攻擊）"]
@@ -8374,14 +8411,14 @@ cats:
     max_level: 130
     growth: [20, 20, 20, 20, 20, 20, 10, 10, 5, 5, 5, 5, 5]
   839:
-    name: [839-1]
+    name: ['839_1']
     desc: [精靈：能打飛敵人並發射小烈波]
     stat: [{health: 100, knockbacks: 1, range: 600, width: 320, area_effect: 1, damage_0: 900, attack_time_0: 41, trigger_effects_0: 1, against_red: 1, against_float: 1, against_black: 1, against_angel: 1, against_alien: 1, against_zombie: 1, against_aku: 1, against_relic: 1, against_white: 1, against_metal: 1, knockback_chance: 100, surge_level: 3, surge_mini: 100, surge_range: 1200, surge_range_offset: 1200, kamikaze: 2, attack_duration: 85}]
     rarity: 4
     max_level: 60
     growth: [20, 20, 20, 20, 20, 20]
   840:
-    name: [840-1]
+    name: ['840_1']
     desc: [精靈：能打飛敵人並發射小烈波]
     stat: [{health: 100, knockbacks: 1, range: 800, width: 320, area_effect: 1, damage_0: 2700, attack_time_0: 41, trigger_effects_0: 1, against_red: 1, against_float: 1, against_black: 1, against_angel: 1, against_alien: 1, against_zombie: 1, against_aku: 1, against_relic: 1, against_white: 1, against_metal: 1, knockback_chance: 100, surge_level: 5, surge_mini: 100, surge_range: 1600, surge_range_offset: 1200, kamikaze: 2, attack_duration: 85}]
     rarity: 4
@@ -8431,7 +8468,7 @@ cats:
     growth: [20, 20, 20, 20, 20, 20, 10, 10, 5, 5, 5, 5, 5]
   847:
     name: [煉獄杏壽郎, 煉獄杏壽郎CC]
-    desc: ["從動畫《鬼滅之刃》來參戰！鬼殺隊的炎柱\n性格開朗豪邁，有話直說的劍士(全方位)\n善於攻擊黑敵與異星戰士，體力減少攻擊力就會上升", "從動畫《鬼滅之刃》來參戰！炎之呼吸‧貳之型\n「上升炎天」會如同猛火般在瞬間向上斬向敵人(全方位)\n善於攻擊黑敵與異星戰士，體力減少攻擊力就會上升"]
+    desc: ["從動畫《鬼滅之刃》來參戰！鬼殺隊的炎柱\n性格開朗豪邁，有話直說的劍士(全方位)\n善於攻擊黑敵與異星戰士，體力減少攻擊力就會上升", "從動畫《鬼滅之刃》來參戰！炎之呼吸・貳之型\n「上升炎天」會如同猛火般在瞬間向上斬向敵人(全方位)\n善於攻擊黑敵與異星戰士，體力減少攻擊力就會上升"]
     stat: [{health: 5500, knockbacks: 3, speed: 36, cost: 2600, production_cooldown: 2300, attack_cooldown: 40, range: 380, width: 320, area_effect: 1, damage_0: 800, long_range_0: 430, long_range_offset_0: -730, attack_time_0: 10, trigger_effects_0: 1, against_black: 1, against_alien: 1, strong: 1, strengthen_threshold: 33, strengthen_modifier: 150, break_barrier_chance: 100, immune_weaken: 1, attack_duration: 61}, {health: 6300, knockbacks: 3, speed: 36, cost: 2600, production_cooldown: 2300, attack_cooldown: 40, range: 380, width: 320, area_effect: 1, damage_0: 950, long_range_0: 430, long_range_offset_0: -730, attack_time_0: 10, trigger_effects_0: 1, against_black: 1, against_alien: 1, strong: 1, strengthen_threshold: 33, strengthen_modifier: 150, break_barrier_chance: 100, immune_weaken: 1, attack_duration: 61}]
     rarity: 4
     max_level: 130
@@ -8496,6 +8533,20 @@ cats:
     name: ['856_1']
     desc: [精靈：能打飛敵人]
     stat: [{health: 100, knockbacks: 1, range: 800, width: 320, area_effect: 1, damage_0: 2700, attack_time_0: 41, trigger_effects_0: 1, against_red: 1, against_float: 1, against_black: 1, against_angel: 1, against_alien: 1, against_zombie: 1, against_aku: 1, against_relic: 1, against_white: 1, against_metal: 1, knockback_chance: 100, kamikaze: 2, attack_duration: 85}]
+    rarity: 1
+    max_level: 50
+    growth: [20, 20, 20, 20, 20]
+  858:
+    name: [咖啡師貓, 銀戰士貓]
+    desc: ["貓咪戰隊成員最愛光顧的「貓咪咖啡廳」的店長\n私底下其實是負責擬定作戰計畫的貓咪戰隊副司令官\n善於攻擊天使敵人，有時候施放渾身一擊", "以寄宿的狸貓之魂變身為貓咪戰隊\n以「白金鑽頭」開闢通往勝利之路\n善於攻擊天使敵人，有時候施放渾身一擊"]
+    stat: [{health: 1120, knockbacks: 2, speed: 20, cost: 750, production_cooldown: 470, range: 290, width: 320, damage_0: 52, attack_time_0: 1, trigger_effects_0: 1, against_angel: 1, strong: 1, savage_blow_chance: 10, savage_blow_modifier: 200, attack_duration: 10}, {health: 1400, knockbacks: 2, speed: 20, cost: 750, production_cooldown: 470, range: 290, width: 320, damage_0: 65, attack_time_0: 1, trigger_effects_0: 1, against_angel: 1, strong: 1, savage_blow_chance: 10, savage_blow_modifier: 200, attack_duration: 10}]
+    rarity: 1
+    max_level: 50
+    growth: [20, 20, 20, 20, 20]
+  859:
+    name: [司令官貓, 金戰士貓]
+    desc: ["率領貓咪戰隊、才貌雙全的司令官\n以遠端方式參加作戰會議。有時候打飛\n天使敵人和惡魔，必定能發射波動（範圍攻擊）", "以寄宿的狐狸之魂變身為貓咪戰隊\n以注入「黃金權杖」的祈禱驅除邪惡之力，有時候\n打飛天使敵人和惡魔，必定能發射波動（範圍攻擊）"]
+    stat: [{health: 560, knockbacks: 3, speed: 10, cost: 500, production_cooldown: 510, attack_cooldown: 30, range: 310, width: 320, area_effect: 1, damage_0: 120, attack_time_0: 45, trigger_effects_0: 1, against_angel: 1, against_aku: 1, knockback_chance: 40, dodge_chance: 30, dodge_duration: 60, wave_chance: 100, wave_level: 2, attack_duration: 85}, {health: 700, knockbacks: 3, speed: 10, cost: 500, production_cooldown: 510, attack_cooldown: 30, range: 310, width: 320, area_effect: 1, damage_0: 150, attack_time_0: 45, trigger_effects_0: 1, against_angel: 1, against_aku: 1, knockback_chance: 40, dodge_chance: 30, dodge_duration: 60, wave_chance: 100, wave_level: 2, attack_duration: 85}]
     rarity: 1
     max_level: 50
     growth: [20, 20, 20, 20, 20]
@@ -8612,14 +8663,14 @@ cats:
     max_level: 130
     growth: [20, 20, 20, 20, 20, 20, 10, 10, 5, 5, 5, 5, 5]
   876:
-    name: ['735_1']
+    name: ['876_1']
     desc: [精靈：能讓敵人的動作變慢]
     stat: [{health: 100, knockbacks: 1, range: 800, width: 320, area_effect: 1, damage_0: 2700, attack_time_0: 41, trigger_effects_0: 1, against_red: 1, against_float: 1, against_black: 1, against_angel: 1, against_alien: 1, against_zombie: 1, against_aku: 1, against_relic: 1, against_white: 1, against_metal: 1, slow_chance: 100, slow_duration: 250, kamikaze: 2, attack_duration: 85}]
     rarity: 4
     max_level: 60
     growth: [20, 20, 20, 20, 20, 20]
   877:
-    name: [756-1]
+    name: ['877_1']
     desc: [精靈：能打飛敵人並使其動作瞬間變慢]
     stat: [{health: 100, knockbacks: 1, range: 800, width: 320, area_effect: 1, damage_0: 2700, attack_time_0: 41, trigger_effects_0: 1, against_red: 1, against_float: 1, against_black: 1, against_angel: 1, against_alien: 1, against_zombie: 1, against_aku: 1, against_relic: 1, against_white: 1, against_metal: 1, knockback_chance: 100, slow_chance: 100, slow_duration: 60, kamikaze: 2, attack_duration: 85}]
     rarity: 4
@@ -8632,6 +8683,20 @@ cats:
     rarity: 4
     max_level: 130
     growth: [20, 20, 20, 20, 20, 20, 10, 10, 5, 5, 5, 5, 5]
+  887:
+    name: [永恆的冒險者艾塔妮絲, 真理的探究者艾塔妮絲]
+    desc: ["為了探尋世間法則而踏上旅途的精靈\n對即將展開冒險的廣闊世界感到雀躍不已\n有召喚能力，能打飛飄浮敵人和惡魔並使其動作停止", "一路冒險至世界盡頭進而領悟真理的精靈\n將世界的樣貌銘刻於記憶中，不斷見證時代的更迭\n有召喚能力，能打飛飄浮敵人和惡魔並使其動作停止"]
+    stat: [{health: 2500, knockbacks: 3, speed: 12, cost: 3000, production_cooldown: 1500, attack_cooldown: 100, range: 400, width: 320, area_effect: 1, damage_0: 1000, long_range_0: 1, long_range_offset_0: 400, attack_time_0: 50, damage_1: 3000, long_range_1: 100, long_range_offset_1: 900, attack_time_1: 312, trigger_effects_1: 1, against_float: 1, against_aku: 1, knockback_chance: 100, freeze_chance: 100, freeze_duration: 240, dodge_chance: 50, dodge_duration: 30, break_shield_chance: 100, sage_slayer: 1, conjure: 888, immune_knockback: 1, immune_curse: 1, immune_surge: 1, immune_toxic: 1, attack_duration: 380}, {health: 3000, knockbacks: 3, speed: 12, cost: 3000, production_cooldown: 1500, attack_cooldown: 100, range: 400, width: 320, area_effect: 1, damage_0: 1500, long_range_0: 1, long_range_offset_0: 400, attack_time_0: 50, damage_1: 4500, long_range_1: 100, long_range_offset_1: 900, attack_time_1: 312, trigger_effects_1: 1, against_float: 1, against_aku: 1, knockback_chance: 100, freeze_chance: 100, freeze_duration: 240, dodge_chance: 50, dodge_duration: 30, break_shield_chance: 100, sage_slayer: 1, conjure: 888, immune_knockback: 1, immune_curse: 1, immune_surge: 1, immune_toxic: 1, attack_duration: 380}]
+    rarity: 4
+    max_level: 130
+    growth: [20, 20, 20, 20, 20, 20, 10, 10, 5, 5, 5, 5, 5]
+  888:
+    name: ['888_1']
+    desc: [精靈：使敵人動作變慢並破壞惡魔盾]
+    stat: [{health: 100, knockbacks: 1, range: 800, width: 320, area_effect: 1, damage_0: 2700, attack_time_0: 41, trigger_effects_0: 1, against_red: 1, against_float: 1, against_black: 1, against_angel: 1, against_alien: 1, against_zombie: 1, against_aku: 1, against_relic: 1, against_white: 1, against_metal: 1, slow_chance: 100, slow_duration: 130, break_shield_chance: 100, kamikaze: 2, attack_duration: 85}]
+    rarity: 4
+    max_level: 60
+    growth: [20, 20, 20, 20, 20, 20]
 gacha:
   0:
     cats: [154, 153, 152, 151, 150, 149, 148, 147, 146, 62, 59, 57, 56, 53, 52, 51, 50, 49, 48, 47, 42, 41, 40, 39, 38, 37, 36, 35, 34, 33, 32, 31]
@@ -14403,6 +14468,31 @@ gacha:
     series_id: 46
     name: 傳說轉蛋
     event: 2026-11-27_1088
+  1089:
+    cats: [755, 171, 77, 570, 520, 85, 770, 699, 643, 675, 825, 887, 436, 521, 524, 523, 496, 378, 377, 326, 308, 309, 200, 199, 198, 154, 153, 152, 151, 150, 149, 148, 147, 146, 62, 59, 57, 56, 53, 52, 51, 50, 49, 48, 47, 42, 41, 40, 39, 38, 37, 36, 34, 33, 32, 31]
+    series_id: 35
+    event: 2025-07-15_975
+    similarity: 75
+  1090:
+    cats: [619, 713, 160, 361, 764, 862, 139, 197, 258, 418, 359, 544, 485, 521, 524, 523, 496, 378, 377, 326, 308, 309, 200, 199, 198, 154, 153, 152, 151, 150, 149, 148, 147, 146, 62, 59, 57, 56, 53, 52, 51, 50, 49, 48, 47, 42, 41, 40, 39, 38, 37, 36, 34, 33, 32, 31]
+    series_id: 39
+    event: 2021-01-04_548
+    similarity: 68
+  1091:
+    cats: [545, 482, 452, 462, 831, 337, 618, 761, 630, 637, 663, 524, 523, 496, 378, 377, 326, 308, 309, 200, 199, 198, 154, 153, 152, 151, 150, 149, 148, 147, 146, 62, 59, 57, 56, 53, 52, 51, 50, 49, 48, 47, 42, 41, 40, 39, 38, 37, 36, 34, 33, 32, 31]
+    series_id: 66
+    event: 2026-02-10_1028
+    similarity: 80
+  1092:
+    cats: [464, 451, 450, 456, 138, 159, 812, 716, 655, 689, 695, 524, 523, 496, 378, 377, 326, 308, 309, 200, 199, 198, 154, 153, 152, 151, 150, 149, 148, 147, 146, 62, 59, 57, 56, 53, 52, 51, 50, 49, 48, 47, 42, 41, 40, 39, 38, 37, 36, 34, 33, 32, 31]
+    series_id: 67
+    event: 2026-07-06_1054
+    similarity: 80
+  1093:
+    cats: [479, 449, 494, 107, 432, 851, 497, 646, 668, 685, 524, 523, 496, 378, 377, 326, 308, 309, 200, 199, 198, 154, 153, 152, 151, 150, 149, 148, 147, 146, 62, 59, 57, 56, 53, 52, 51, 50, 49, 48, 47, 42, 41, 40, 39, 38, 37, 36, 34, 33, 32, 31]
+    series_id: 68
+    event: 2026-02-25_1030
+    similarity: 76
 banners:
   0:
     event: 2026-12-14_986
