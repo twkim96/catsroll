@@ -10,7 +10,7 @@ module BattleCatsRolls
     class Auth < NyankoAuth
       private
 
-      def perform_request uri, request
+      def request_json uri, request
         response = Net::HTTP.start(uri.hostname, uri.port, use_ssl: true,
           open_timeout: 10, read_timeout: 20) { |http| http.request(request) }
         unless response.is_a?(Net::HTTPSuccess)
