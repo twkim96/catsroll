@@ -16,7 +16,9 @@ concurrency:
 
 jobs:
   update:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
+    env:
+      BUNDLE_WITHOUT: 'server:cache:test'
     steps:
       - uses: actions/checkout@v4
         with:
@@ -25,7 +27,7 @@ jobs:
 
       - uses: ruby/setup-ruby@v1
         with:
-          ruby-version: '3.2'
+          bundler-cache: true
 
       - name: Update KR/JP event data
         id: update
@@ -36,7 +38,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           before=$(git rev-parse HEAD)
-          ruby bin/update-live-events.rb kr jp --commit --push origin
+          bundle exec ruby bin/update-live-events.rb kr jp --commit --push origin
           after=$(git rev-parse HEAD)
           if [ "$before" = "$after" ]; then
             echo "changed=false" >> "$GITHUB_OUTPUT"
