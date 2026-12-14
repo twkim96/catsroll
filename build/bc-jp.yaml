@@ -4238,6 +4238,14 @@ cats:
       increase_damage:
         max_level: 10
         minmax: [[2, 20]]
+      against_angel:
+        ultra: 1
+      immune_toxic:
+        ultra: 1
+      increase_health_plus:
+        max_level: 5
+        minmax: [[10, 50]]
+        ultra: 1
   318:
     name: [CPAC, PPAP]
     desc: ["Cat-Pineapple-Apple-Cat、略してCPAC\nYouTube動画キャンペーンで貰える兄弟ネコ\n赤い敵にめっぽう強い", "Pen-Pineapple-Apple-Pen、略してPPAP\nとある人気動画に便乗したネコユーチューバー\n赤い敵にめっぽう強い"]
@@ -5655,9 +5663,9 @@ cats:
     max_level: 59
     growth: [20, 20, 20, 20, 20, 20]
   452:
-    name: [うしわか丸, 巨大神兵ベンケイ]
-    desc: ["父の仇を討つべく異世界より現れた風来にゃんこ\n龍のリコーダーで謎の軍団HEIKEを追い詰める\n天使に打たれ強く、極ダメージを与える(範囲攻撃)\nウシワカマル", "異世界より生まれし無敵ロボを服従させたにゃんこ\nその金剛の大鎚は軍団HEIKEを一撃で滅亡させる\n天使に打たれ強く、極ダメージを与える(範囲攻撃)\nキョダイシンペイベンケイ"]
-    stat: [{health: 990, knockbacks: 2, speed: 12, cost: 550, production_cooldown: 220, attack_cooldown: 43, range: 250, width: 320, area_effect: 1, damage_0: 570, attack_time_0: 23, trigger_effects_0: 1, against_angel: 1, insane_damage: 1, resistant: 1, attack_duration: 48}, {health: 7500, knockbacks: 3, speed: 7, cost: 4000, production_cooldown: 2500, attack_cooldown: 93, range: 450, width: 320, area_effect: 1, damage_0: 3100, attack_time_0: 65, trigger_effects_0: 1, against_angel: 1, insane_damage: 1, resistant: 1, attack_duration: 135}]
+    name: [うしわか丸, 巨大神兵ベンケイ, 巨大神機ビッグバンベンケイ]
+    desc: ["父の仇を討つべく異世界より現れた風来にゃんこ\n龍のリコーダーで謎の軍団HEIKEを追い詰める\n天使に打たれ強く、極ダメージを与える(範囲攻撃)\nウシワカマル", "異世界より生まれし無敵ロボを服従させたにゃんこ\nその金剛の大鎚は軍団HEIKEを一撃で滅亡させる\n天使に打たれ強く、極ダメージを与える(範囲攻撃)\nキョダイシンペイベンケイ", "異世界そのものを取り込んだ無敵ロボの決戦形態\n歴史をも書き換えるその力で軍団HEIKEを存在ごと抹消する\n超生命体特効を持ち、天使に打たれ強く、極ダメージを与える\nキョダイシンキビッグバンベンケイ"]
+    stat: [{health: 990, knockbacks: 2, speed: 12, cost: 550, production_cooldown: 220, attack_cooldown: 43, range: 250, width: 320, area_effect: 1, damage_0: 570, attack_time_0: 23, trigger_effects_0: 1, against_angel: 1, insane_damage: 1, resistant: 1, attack_duration: 48}, {health: 7500, knockbacks: 3, speed: 7, cost: 4000, production_cooldown: 2500, attack_cooldown: 93, range: 450, width: 320, area_effect: 1, damage_0: 3100, attack_time_0: 65, trigger_effects_0: 1, against_angel: 1, insane_damage: 1, resistant: 1, attack_duration: 135}, {health: 9000, knockbacks: 3, speed: 7, cost: 4000, production_cooldown: 2500, attack_cooldown: 93, range: 450, width: 320, area_effect: 1, damage_0: 3410, attack_time_0: 65, trigger_effects_0: 1, against_angel: 1, insane_damage: 1, resistant: 1, colossus_slayer: 1, immune_knockback: 1, immune_slow: 1, attack_duration: 135}]
     rarity: 5
     max_level: 59
     growth: [20, 20, 20, 20, 20, 20]
@@ -7830,6 +7838,18 @@ cats:
     rarity: 4
     max_level: 130
     growth: [20, 20, 20, 20, 20, 20, 10, 10, 5, 5, 5, 5, 5]
+    talent:
+      weaken:
+        max_level: 10
+        minmax: [[7, 25]]
+      immune_curse: {}
+      immune_wave: {}
+      increase_health:
+        max_level: 10
+        minmax: [[2, 20]]
+      increase_damage:
+        max_level: 10
+        minmax: [[2, 20]]
   684:
     name: [伯爵・真田幸村, 吸血鬼・真田幸村, 吸血鬼公爵・真田幸村]
     desc: ["異国の祭りに興じる漆黒の戦国武将\n闇夜に潜み俊敏な動きで獲物を仕留める\n浮いてる敵に超ダメージを与え、まれに生き残る\nハクシャクサナダユキムラ", "ハロウィンの奇跡で吸血鬼の力を入手した戦国武将\n鋭い爪でハロウィンの夜を切り裂き街の平和を守る\n浮いてる敵に超ダメージを与え、まれに生き残る\nキュウケツキサナダユキムラ", "星無き夜を律する高貴な吸血鬼となった武将\n邪を成敗するたび、その身に帯びる紅の深さが増す\n浮いてる敵に超ダメージを与え、必ず生き残る\nキュウケツキコウシャクサナダユキムラ"]
@@ -8164,8 +8184,8 @@ cats:
     desc: ["タマゴのような形をした謎の物体\n長い歳月を経て土がこびりつき風化している\n「N204」と小さく刻まれているように見えるが…\nフルビタタマゴ", "赤いボディを現したタマゴのような物体\n内部に微かな生命反応があるようだ\n赤い敵と属性を持たない敵にめっぽう強い\nアカイタマゴ", "激しくシシを舞うおめでたいキャラクター\n縁起の良い噛みつき攻撃は\n赤と属性を持たない敵にめっぽう強く、超獣特効を持つ"]
     stat: [{health: 100, knockbacks: 1, speed: 5, cost: 120, production_cooldown: 100, attack_cooldown: 220, range: 100, width: 320, damage_0: 2, attack_time_0: 32, trigger_effects_0: 1}, {health: 100, knockbacks: 1, speed: 5, cost: 120, production_cooldown: 100, attack_cooldown: 220, range: 100, width: 320, damage_0: 2, attack_time_0: 32, trigger_effects_0: 1, against_red: 1, against_white: 1, strong: 1, weaken_chance: 1, weaken_duration: 120, weaken_multiplier: 50}, {health: 500, knockbacks: 3, speed: 10, cost: 450, production_cooldown: 240, attack_cooldown: 31, range: 300, width: 320, damage_0: 240, attack_time_0: 28, trigger_effects_0: 1, against_red: 1, against_white: 1, strong: 1, weaken_chance: 50, weaken_duration: 120, weaken_multiplier: 50, behemoth_slayer: 1, behemoth_dodge_chance: 5, behemoth_dodge_duration: 30, immune_knockback: 1, attack_duration: 60}]
     rarity: 1
-    max_level: 70
-    growth: [20, 20, 20, 20, 20, 20, 10]
+    max_level: 75
+    growth: [20, 20, 20, 20, 20, 20, 10, 10]
   732:
     name: [暁のイザナギ, 暁光のイザナギ]
     desc: ["超次元より舞い降りた始まりの存在\n強い願いを実体化して戦いの場に召喚する能力を持ち\n属性を持つ敵に極ダメージを与える(遠方攻撃)\nアカツキノイザナギ", "いにしえより泡沫の世を天より静観する存在\n強い願いを実体化して戦いの場に召喚する能力を持ち\n属性を持つ敵に極ダメージを与える(遠方攻撃)\nギョウコウノイザナギ"]
@@ -9264,6 +9284,34 @@ cats:
     stat: [{health: 100, knockbacks: 1, range: 800, width: 320, area_effect: 1, damage_0: 2700, attack_time_0: 41, trigger_effects_0: 1, against_red: 1, against_float: 1, against_black: 1, against_angel: 1, against_alien: 1, against_zombie: 1, against_aku: 1, against_relic: 1, against_white: 1, against_metal: 1, slow_chance: 100, slow_duration: 130, break_shield_chance: 100, kamikaze: 2, attack_duration: 85}]
     rarity: 4
     max_level: 60
+    growth: [20, 20, 20, 20, 20, 20]
+  889:
+    name: [幼獣アル, 神獣アルミス]
+    desc: ["課せられし数奇な天命をまだ知る由もない獣の子ども\n赤い敵と黒い敵と天使と古代種に超ダメージを与え\nたまに動きを遅くし、体力低下で妨害効果が上昇する\nヨウジュウアル", "闇夜に迷わされし者を天より注ぐ月光で導く幻のネコ\n赤い敵と黒い敵と天使と古代種に超ダメージを与え\nたまに動きを遅くし、体力低下で妨害効果が上昇する\nシンジュウアルミス"]
+    stat: [{health: 910, knockbacks: 4, speed: 15, cost: 560, production_cooldown: 280, range: 250, width: 320, area_effect: 1, damage_0: 265, long_range_0: 100, long_range_offset_0: 300, attack_time_0: 30, trigger_effects_0: 1, against_red: 1, against_black: 1, against_angel: 1, against_relic: 1, massive_damage: 1, slow_chance: 25, slow_duration: 50, immune_curse: 1, immune_surge: 1, immune_drain: 1, attack_duration: 88}, {health: 6000, knockbacks: 4, speed: 20, cost: 3300, production_cooldown: 1800, range: 350, width: 320, area_effect: 1, damage_0: 900, long_range_0: 150, long_range_offset_0: 350, attack_time_0: 30, trigger_effects_0: 1, against_red: 1, against_black: 1, against_angel: 1, against_relic: 1, massive_damage: 1, slow_chance: 50, slow_duration: 50, immune_slow: 1, immune_curse: 1, immune_surge: 1, immune_drain: 1, attack_duration: 80}]
+    rarity: 4
+    max_level: 130
+    growth: [20, 20, 20, 20, 20, 20, 10, 10, 5, 5, 5, 5, 5]
+  890:
+    name: [恋慕の狐娘ヒメユリ, 恋煩いの狐姫ヒメユリ]
+    desc: ["初恋の人を追いかけて現世に現れた狐娘\nなかなか想いを伝えられず、ひっそりと校内をさまよう\nたまにゾンビの動きを遅くし、攻撃力を下げる(範囲攻撃)\nレンボノキツネムスメヒメユリ", "本来の姿を現して告白の時を待つ九尾の狐姫\n言葉にできない想いをバレンタインのチョコに託す\nたまにゾンビの動きを遅くし、攻撃力を下げる(範囲攻撃)\nコイワズライノキツネヒメヒメユリ"]
+    stat: [{health: 2775, knockbacks: 5, speed: 11, cost: 3160, production_cooldown: 1850, attack_cooldown: 77, range: 455, width: 320, area_effect: 1, damage_0: 900, attack_time_0: 60, trigger_effects_0: 1, damage_1: 900, attack_time_1: 78, trigger_effects_1: 1, damage_2: 900, attack_time_2: 96, trigger_effects_2: 1, against_zombie: 1, slow_chance: 50, slow_duration: 180, weaken_chance: 50, weaken_duration: 180, weaken_multiplier: 50, zombie_killer: 1, attack_duration: 130}, {health: 3700, knockbacks: 5, speed: 11, cost: 3160, production_cooldown: 1850, attack_cooldown: 77, range: 455, width: 320, area_effect: 1, damage_0: 1200, attack_time_0: 60, trigger_effects_0: 1, damage_1: 1200, attack_time_1: 78, trigger_effects_1: 1, damage_2: 1200, attack_time_2: 96, trigger_effects_2: 1, against_zombie: 1, slow_chance: 50, slow_duration: 180, weaken_chance: 50, weaken_duration: 180, weaken_multiplier: 50, zombie_killer: 1, attack_duration: 130}]
+    rarity: 4
+    max_level: 130
+    growth: [20, 20, 20, 20, 20, 20, 10, 10, 5, 5, 5, 5, 5]
+  891:
+    name: [チョコボックスネコ, チョコボックス金ネコ]
+    desc: ["ネコの生態や特徴がデザインされたパッケージ風の\nボックス入りフィギュアを模したキャラクター\n浮いてる敵と天使の攻撃力を下げ、爆波を放つ", "パッケージ風の豪華ボックスに入ったキャラクター\n飾っても良し、身に付けても良し\n浮いてる敵と天使の攻撃力を下げ、爆波を放つ\nチョコボックスキンネコ"]
+    stat: [{health: 1000, knockbacks: 1, speed: 10, cost: 380, production_cooldown: 700, range: 100, width: 320, damage_0: 250, attack_time_0: 8, trigger_effects_0: 1, against_float: 1, against_angel: 1, weaken_chance: 100, weaken_duration: 150, weaken_multiplier: 50, explosion_chance: 100, explosion_range: 400, attack_duration: 200}, {health: 1000, knockbacks: 1, speed: 10, cost: 380, production_cooldown: 700, range: 100, width: 320, damage_0: 250, attack_time_0: 8, trigger_effects_0: 1, against_float: 1, against_angel: 1, weaken_chance: 100, weaken_duration: 150, weaken_multiplier: 50, explosion_chance: 100, explosion_range: 400, attack_duration: 200}]
+    rarity: 1
+    max_level: 50
+    growth: [20, 20, 20, 20, 20]
+  892:
+    name: [ネコ大根, ネコ大根餅]
+    desc: ["縁起のいい飾り付き大根に仕立て上げられたネコ\n中に邪気が入らないようネコ基地の玄関に置かれる\nたまにメタルな敵をふっとばし、攻撃を無効化する\nネコダイコン", "すりおろした大根に片栗粉や上新粉を混ぜたネコ\n食べると年々運気が上昇するというウワサ\nたまにメタルな敵をふっとばし、攻撃を無効化する\nネコダイコンモチ"]
+    stat: [{health: 400, knockbacks: 1, speed: 8, cost: 140, production_cooldown: 170, attack_cooldown: 30, range: 110, width: 320, area_effect: 1, damage_0: 2, attack_time_0: 8, trigger_effects_0: 1, against_metal: 1, knockback_chance: 10, dodge_chance: 10, dodge_duration: 60, attack_duration: 15}, {health: 500, knockbacks: 1, speed: 8, cost: 140, production_cooldown: 170, attack_cooldown: 30, range: 110, width: 320, area_effect: 1, damage_0: 2, attack_time_0: 8, trigger_effects_0: 1, against_metal: 1, knockback_chance: 10, dodge_chance: 10, dodge_duration: 60, attack_duration: 15}]
+    rarity: 1
+    max_level: 55
     growth: [20, 20, 20, 20, 20, 20]
 gacha:
   0:
@@ -15035,6 +15083,36 @@ gacha:
     series_id: 68
     name: エクセレント4セレクション
     event: 2026-11-24_1093
+  1094:
+    cats: [889, 878, 870, 862, 851, 838, 831, 818, 812, 800, 782, 780, 775, 770, 764, 761, 755, 734, 732, 724, 720, 716, 713, 699, 693, 691, 675, 669, 661, 656, 650, 648, 643, 642, 635, 634, 633, 632, 626, 621, 620, 619, 618, 595, 586, 570, 547, 535, 534, 530, 526, 524, 523, 496, 520, 506, 503, 497, 440, 437, 432, 428, 418, 402, 397, 381, 378, 377, 362, 361, 360, 356, 352, 339, 326, 323, 319, 317, 307, 306, 305, 308, 309, 273, 272, 270, 35, 43, 44, 45, 58, 60, 72, 73, 74, 76, 77, 84, 85, 86, 87, 88, 106, 107, 108, 125, 126, 135, 136, 137, 138, 139, 144, 159, 160, 169, 170, 171, 172, 178, 195, 196, 197, 204, 213, 227, 262, 241, 258, 259, 260, 200, 199, 198, 154, 153, 152, 151, 150, 149, 148, 147, 146, 62, 59, 57, 56, 53, 52, 51, 50, 49, 48, 47, 42, 41, 40, 39, 38, 37, 36, 34, 33, 32, 31]
+    series_id: 19
+    event: 2026-09-05_1069
+    similarity: 99
+  1095:
+    cats: [887, 870, 851, 862, 878, 889, 860, 838, 831, 818, 812, 811, 800, 788, 782, 780, 775, 770, 764, 761, 759, 755, 521, 485, 436, 739, 734, 732, 724, 720, 716, 713, 706, 699, 693, 691, 675, 669, 661, 658, 656, 650, 648, 643, 642, 635, 634, 633, 632, 626, 621, 620, 619, 618, 610, 595, 586, 570, 547, 544, 535, 534, 530, 526, 520, 506, 503, 497, 442, 440, 437, 432, 428, 418, 402, 397, 381, 379, 362, 361, 360, 356, 352, 339, 334, 323, 319, 317, 307, 306, 305, 273, 272, 270, 262, 260, 259, 258, 241, 227, 213, 204, 197, 196, 195, 178, 172, 171, 170, 169, 160, 159, 144, 139, 138, 137, 136, 135, 126, 125, 108, 107, 106, 88, 87, 86, 85, 84, 77, 76, 74, 73, 72, 60, 58, 45, 44, 43, 35, 524, 523, 496, 378, 377, 326, 308, 309, 200, 199, 198, 154, 153, 152, 151, 150, 149, 148, 147, 146, 62, 59, 57, 56, 53, 52, 51, 50, 49, 48, 47, 42, 41, 40, 39, 38, 37, 36]
+    series_id: 42
+    event: 2026-01-01_1034
+    similarity: 94
+  1096:
+    cats: [889, 878, 870, 862, 860, 851, 838, 831, 818, 812, 800, 788, 782, 780, 775, 770, 764, 761, 755, 739, 734, 732, 724, 720, 716, 713, 706, 699, 693, 691, 687, 675, 669, 661, 658, 656, 650, 648, 643, 642, 635, 634, 633, 632, 626, 621, 620, 619, 618, 613, 610, 595, 587, 586, 494, 482, 479, 464, 462, 456, 452, 451, 450, 449, 570, 560, 547, 544, 535, 534, 530, 526, 520, 506, 503, 497, 442, 440, 437, 432, 428, 418, 402, 398, 397, 381, 379, 362, 361, 360, 356, 352, 339, 334, 323, 319, 317, 307, 306, 305, 287, 284, 270, 35, 169, 170, 171, 172, 241, 43, 44, 45, 58, 60, 144, 72, 73, 74, 125, 126, 159, 76, 77, 106, 107, 108, 160, 84, 85, 86, 87, 88, 178, 135, 136, 137, 138, 139, 204, 195, 196, 197, 213, 227, 262, 258, 259, 260, 272, 273]
+    series_id: 46
+    event: 2026-08-08_1072
+    similarity: 99
+  1097:
+    cats: [889, 878, 870, 862, 860, 851, 838, 831, 818, 812, 800, 788, 782, 780, 775, 770, 764, 761, 755, 734, 724, 720, 716, 713, 706, 699, 693, 691, 687, 675, 669, 661, 658, 656, 650, 648, 643, 642, 635, 634, 633, 632, 626, 621, 620, 619, 618, 613, 610, 595, 586, 570, 560, 547, 544, 535, 534, 530, 526, 520, 506, 503, 497, 442, 440, 437, 432, 428, 418, 402, 398, 397, 381, 379, 362, 361, 360, 356, 352, 339, 334, 323, 319, 317, 307, 306, 305, 287, 284, 270, 35, 169, 170, 171, 172, 241, 43, 44, 45, 58, 60, 144, 72, 73, 74, 125, 126, 159, 76, 77, 106, 107, 108, 160, 84, 85, 86, 87, 88, 178, 135, 136, 137, 138, 139, 204, 195, 196, 197, 213, 227, 262, 258, 259, 260, 272, 273]
+    series_id: 21
+    event: 2026-08-08_1071
+    similarity: 99
+  1098:
+    cats: [450, 456, 452, 497, 626, 160, 402, 870, 661, 878, 197, 440, 418, 726, 315, 315, 315, 315, 315, 524, 523, 496, 378, 377, 326, 308, 309, 200, 199, 198, 154, 153, 152, 151, 150, 149, 148, 147, 146, 62, 59, 57, 56, 53, 52, 51, 50, 49, 48, 47, 42, 41, 40, 39, 38, 37, 36, 34, 33, 32, 31]
+    series_id: 16
+    event: 2023-01-04_781
+    similarity: 70
+  1099:
+    cats: [890, 108, 139, 352, 588, 589, 645, 590, 590, 590, 590, 646, 668, 695, 524, 523, 496, 378, 377, 326, 308, 309, 200, 199, 198, 154, 153, 152, 151, 150, 149, 148, 147, 146, 62, 59, 57, 56, 53, 52, 51, 50, 49, 48, 47, 42, 41, 40, 39, 38, 37, 36, 34, 33, 32, 31]
+    series_id: 48
+    event: 2022-02-07_698
+    similarity: 86
 banners:
   0:
     event: 2026-12-01_986

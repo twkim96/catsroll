@@ -37,7 +37,7 @@ module BattleCatsRolls
     def self.jp
       @jp ||= [
         'jp',
-        '16.0.0',
+        '16.1.0',
         'jp.co.ponos.battlecats'
       ]
     end
