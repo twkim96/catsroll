@@ -1,0 +1,9 @@
+{
+  "description": "Chrome outdated",
+  "action": "managed_challenge",
+  "enabled": true,
+  "position": {
+    "index": 5
+  },
+  "expression": "(\n  http.user_agent contains \"Chrome/\"\n  and (\n    http.user_agent contains \"Chrome/2\"\n    or http.user_agent contains \"Chrome/3\"\n    or http.user_agent contains \"Chrome/4\"\n    or http.user_agent contains \"Chrome/5\"\n    or http.user_agent contains \"Chrome/6\"\n    or http.user_agent contains \"Chrome/7\"\n    or http.user_agent contains \"Chrome/8\"\n    or http.user_agent contains \"Chrome/9\"\n    or http.user_agent contains \"Chrome/10\"\n    or http.user_agent contains \"Chrome/11\"\n    or http.user_agent contains \"Chrome/12\"\n    or http.user_agent contains \"Chrome/13\"\n    or http.user_agent contains \"Chrome/14\"\n  )\n) and not cf.client.bot"
+}

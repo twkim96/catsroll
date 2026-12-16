@@ -603,7 +603,7 @@ cats:
         minmax: [[1, 10]]
   39:
     name: [Gato Rueda, Gato Solar, Gato Relajado]
-    desc: ["Una moraleja sobre la locura de la moda monstruosa que\ntransformó su cuerpo en una rueda llameante.\nAtaques de área superfuertes contra álienes.", "Ya no se llevan los monstruos, pero sí el espacio, así que\ntransformó su cuerpo en un sistema solar.\nAtaques de área superfuertes contra álienes.", "Trascendió sus hábitos de seguir las modas y\nabrazó una estética gélida tan guay como atemporal.\nAtaques de área superfuertes contra álienes."]
+    desc: ["Una moraleja sobre la locura de la moda monstruosa que\ntransformó su cuerpo en una rueda llameante.\nAtaques de área superfuertes contra álienes.", "Ya no se llevan los monstruos, pero sí el espacio, así que\ntransformó su cuerpo en un sistema solar.\nAtaques de área superfuertes contra álienes.", "Trascendió sus hábitos de seguir las modas\ny adoptó una estética gélida tan guay como atemporal.\nAtaques de área superfuertes contra álienes."]
     stat: [{health: 600, knockbacks: 2, speed: 9, cost: 700, production_cooldown: 300, attack_cooldown: 20, range: 170, width: 320, area_effect: 1, damage_0: 220, attack_time_0: 29, against_alien: 1, massive_damage: 1, attack_duration: 40}, {health: 800, knockbacks: 2, speed: 9, cost: 700, production_cooldown: 300, attack_cooldown: 20, range: 170, width: 320, area_effect: 1, damage_0: 320, attack_time_0: 29, against_alien: 1, massive_damage: 1, attack_duration: 40}, {health: 800, knockbacks: 2, speed: 9, cost: 700, production_cooldown: 200, attack_cooldown: 20, range: 200, width: 320, area_effect: 1, damage_0: 420, attack_time_0: 29, against_alien: 1, massive_damage: 1, attack_duration: 40}]
     rarity: 2
     max_level: 130
@@ -649,7 +649,7 @@ cats:
         minmax: [[2, 20]]
   41:
     name: [Gato Bañera, Gato Bañera Sexi, Gato Bañera Lujoso]
-    desc: ["Un héroe que ataca a distancia, siempre limpio e\nimpoluto incluso entre la mugre del campo de batalla.\nSuperfuerte contra enemigos rojos.", "Este héroe de ataque a distancia se mantiene como una patena\ndepilándose cada folículo de pelaje indeseado.\nSuperfuerte contra enemigos rojos.", "Atacante a distancia que se baña en una bañera dorada\nhecha a medida pagada con dinero blanqueado.\nSuperfuerte contra enemigos rojos."]
+    desc: ["Un héroe que ataca a distancia, siempre limpio e\nimpoluto incluso entre la mugre del campo de batalla.\nSuperfuerte contra enemigos rojos.", "Este héroe de ataque a distancia se mantiene como una patena\ndepilándose cada folículo de pelaje indeseado.\nSuperfuerte contra enemigos rojos.", "Atacante a distancia que se baña en una bañera dorada\nhecha a medida y pagada con dinero blanqueado.\nSuperfuerte contra enemigos rojos."]
     stat: [{health: 400, knockbacks: 3, speed: 9, cost: 500, production_cooldown: 600, attack_cooldown: 80, range: 400, width: 320, damage_0: 400, attack_time_0: 35, against_red: 1, massive_damage: 1, attack_duration: 91}, {health: 700, knockbacks: 3, speed: 9, cost: 500, production_cooldown: 600, attack_cooldown: 80, range: 400, width: 320, damage_0: 600, attack_time_0: 35, against_red: 1, massive_damage: 1, attack_duration: 69}, {health: 1200, knockbacks: 3, speed: 9, cost: 500, production_cooldown: 600, attack_cooldown: 55, range: 400, width: 320, damage_0: 600, attack_time_0: 35, against_red: 1, massive_damage: 1, attack_duration: 69}]
     rarity: 3
     max_level: 120
@@ -693,7 +693,7 @@ cats:
         minmax: [[2, 20]]
   43:
     name: [Gata Gélida, Gata Reina Gélida, Gata de Cristal Gélida]
-    desc: ["Un gato embelesado por una chica mágica que\ndescendió de los reinos congelados.\nSus ataques de área pueden paralizar a enemigos rojos.", "A cambio de recibir la vida eterna, este gato vive congelado\npara siempre en un bloque de hielo.\nSus ataques de área pueden paralizar a enemigos rojos.", "Esta muchacha congelada ahora es una reina de hielo, y su\ngato sirviente, en forma de brillante cristal, cuida de ella.\nSus ataques de área paralizan a enemigos rojos."]
+    desc: ["Un gato embelesado por una chica mágica que\ndescendió de los reinos congelados.\nSus ataques de área pueden paralizar a enemigos rojos.", "A cambio de recibir la vida eterna, este gato vive congelado\npara siempre en un bloque de hielo.\nSus ataques de área pueden paralizar a enemigos rojos.", "Esta muchacha congelada ahora es una reina de hielo,\ny su gato sirviente, un brillante cristal, cuida de ella.\nSus ataques de área paralizan a enemigos rojos."]
     stat: [{health: 1400, knockbacks: 3, speed: 8, cost: 2200, production_cooldown: 1000, attack_cooldown: 65, range: 325, width: 320, area_effect: 1, damage_0: 900, attack_time_0: 54, against_red: 1, freeze_chance: 50, freeze_duration: 120, attack_duration: 70}, {health: 2000, knockbacks: 3, speed: 8, cost: 2200, production_cooldown: 1000, attack_cooldown: 65, range: 325, width: 320, area_effect: 1, damage_0: 1300, attack_time_0: 54, against_red: 1, freeze_chance: 50, freeze_duration: 120, attack_duration: 70}, {health: 2000, knockbacks: 3, speed: 8, cost: 2200, production_cooldown: 1000, attack_cooldown: 65, range: 425, width: 320, area_effect: 1, damage_0: 1800, attack_time_0: 54, against_red: 1, freeze_chance: 100, freeze_duration: 120, attack_duration: 70}]
     rarity: 4
     max_level: 130
@@ -755,7 +755,7 @@ cats:
         ultra: 1
   45:
     name: [Gato Infrademonio, Gato Suprademonio, Gato Balrog Superior]
-    desc: ["Felino infernal empujado a vender su alma\na poderes demoníacos por su implacable sed de poder.\nPropina un devastador golpe contra un objetivo.", "Felino infernal cuya sed de poder no queda saciada\nni por la posesión por parte de las fuerzas malvadas.\nPropina un devastador golpe contra un objetivo.", "Eones vagando por el abismo lo han llevado a\nla locura a causa de sus ambiciones infernales.\nLanza implacables y brutales golpes contra un objetivo."]
+    desc: ["Felino infernal empujado a vender su alma\na poderes demoníacos por su implacable sed de poder.\nPropina un devastador golpe contra un objetivo.", "Felino infernal cuya sed de poder no queda saciada\nni por la posesión por parte de las fuerzas malvadas.\nPropina un devastador golpe contra un objetivo.", "Eones vagando por el abismo lo han llevado\na la locura a causa de sus ambiciones infernales.\nLanza implacables golpes contra un objetivo."]
     stat: [{health: 2200, knockbacks: 3, speed: 12, cost: 2000, production_cooldown: 555, attack_cooldown: 20, range: 180, width: 320, damage_0: 1650, attack_time_0: 28, immune_weaken: 1, attack_duration: 67}, {health: 2900, knockbacks: 3, speed: 12, cost: 2000, production_cooldown: 555, attack_cooldown: 20, range: 180, width: 320, damage_0: 2250, attack_time_0: 28, immune_weaken: 1, attack_duration: 67}, {health: 3900, knockbacks: 3, speed: 12, cost: 2000, production_cooldown: 555, attack_cooldown: 20, range: 180, width: 320, damage_0: 3750, attack_time_0: 28, immune_weaken: 1, attack_duration: 67}]
     rarity: 4
     max_level: 130
@@ -808,7 +808,7 @@ cats:
         minmax: [[10, 100]]
   48:
     name: [Gato Vikingo, Gato Thor, Maximum Luchador]
-    desc: ["Feroz guerrero que sueña con vivir en un juego de rol.\nEficaz contra enemigos rojos.", "Encargó una armadura a medida para\ncumplir sus sueños de vivir en un reino de fantasía.\nEficaz contra enemigos rojos.", "Asegura que su equipamiento legendario fue una recompensa\nde la realeza, pero aún tiene la etiqueta del envío detrás.\nEficaz contra enemigos rojos. (Ataque de área)."]
+    desc: ["Un feroz guerrero que sueña con vivir en un juego de rol.\nEficaz contra enemigos rojos.", "Encargó una armadura a medida para cumplir\nsus sueños de vivir en un reino de fantasía.\nEficaz contra enemigos rojos.", "Asegura que su equipamiento legendario fue una recompensa\nde la realeza, pero aún tiene la etiqueta del envío detrás.\nEficaz contra enemigos rojos. (Ataque de área)"]
     stat: [{health: 665, knockbacks: 3, speed: 11, cost: 350, production_cooldown: 190, attack_cooldown: 5, range: 140, width: 320, damage_0: 80, attack_time_0: 16, against_red: 1, strong: 1, attack_duration: 24}, {health: 765, knockbacks: 3, speed: 11, cost: 350, production_cooldown: 190, attack_cooldown: 5, range: 140, width: 320, damage_0: 90, attack_time_0: 16, against_red: 1, strong: 1, attack_duration: 24}, {health: 1530, knockbacks: 3, speed: 11, cost: 350, production_cooldown: 190, attack_cooldown: 5, range: 140, width: 320, area_effect: 1, damage_0: 90, attack_time_0: 16, against_red: 1, strong: 1, attack_duration: 24}]
     rarity: 2
     max_level: 130
@@ -911,7 +911,7 @@ cats:
         minmax: [[2, 20]]
   53:
     name: [Gato Chamán, Gato Nigromante, Gato Nigrodanzante]
-    desc: ["¡Puede comunicarse con criaturas sobrenaturales!\nAl menos eso dice su página de la wiki.\nPuede paralizar a enemigos voladores.", "En su arrogancia, intentó controlar a los espíritus,\npero acabó poseído por uno.\nPuede paralizar a enemigos voladores.", "Los poderes oscuros inspiran su fascinante danza.\nAcuñó la frase, «todos son amigos mientras bailan».\nPuede paralizar más tiempo a enemigos voladores."]
+    desc: ["¡Puede comunicarse con el más allá!\nAl menos, eso dice su página de la wiki.\nPuede paralizar a enemigos voladores.", "En su arrogancia, intentó controlar a los espíritus,\npero acabó poseído por uno.\nPuede paralizar a enemigos voladores.", "Los poderes oscuros inspiran su fascinante danza.\nAcuñó la frase, «todos son amigos mientras bailan».\nPuede paralizar más tiempo a enemigos voladores."]
     stat: [{health: 316, knockbacks: 3, speed: 10, cost: 340, production_cooldown: 220, attack_cooldown: 16, range: 250, width: 320, damage_0: 45, attack_time_0: 23, against_float: 1, freeze_chance: 20, freeze_duration: 60, attack_duration: 44}, {health: 370, knockbacks: 3, speed: 10, cost: 340, production_cooldown: 220, attack_cooldown: 16, range: 250, width: 320, damage_0: 55, attack_time_0: 23, against_float: 1, freeze_chance: 20, freeze_duration: 60, attack_duration: 44}, {health: 370, knockbacks: 3, speed: 10, cost: 340, production_cooldown: 220, attack_cooldown: 16, range: 300, width: 320, damage_0: 75, attack_time_0: 23, against_float: 1, freeze_chance: 20, freeze_duration: 90, attack_duration: 44}]
     rarity: 2
     max_level: 130
@@ -1009,7 +1009,7 @@ cats:
         ultra: 1
   59:
     name: [Gato Espadachín, Gato Maestro de la Espada, Gato Duelista]
-    desc: ["Un guerrero veterano que imbuye magia en\ncada tajo de su hoja letal. La espada ardiente\nes superfuerte contra enemigos rojos.", "Empuña sus dos armas arcanas, combinando\nmagia con aptitudes marciales de élite. Cada espada ardiente\nes superfuerte contra enemigos rojos.", "Sus hojas son una extensión de su alma y\ncontrolan las fuerzas de la naturaleza con cada tajo.\nLas llamas son superfuertes contra enemigos rojos."]
+    desc: ["Un guerrero veterano que imbuye magia\nen cada tajo de su hoja letal. La espada ardiente\nes superfuerte contra enemigos rojos.", "Empuña sus dos armas arcanas y combina magia\ncon aptitudes marciales de élite. Cada espada ardiente\nes superfuerte contra enemigos rojos.", "Sus hojas son una extensión de su alma\ny controlan las fuerzas de la naturaleza con cada tajo.\nLas llamas son superfuertes contra enemigos rojos."]
     stat: [{health: 550, knockbacks: 3, speed: 11, cost: 420, production_cooldown: 200, attack_cooldown: 5, range: 155, width: 320, damage_0: 100, attack_time_0: 8, against_red: 1, massive_damage: 1, attack_duration: 32}, {health: 650, knockbacks: 3, speed: 11, cost: 420, production_cooldown: 200, attack_cooldown: 5, range: 155, width: 320, damage_0: 110, attack_time_0: 8, against_red: 1, massive_damage: 1, attack_duration: 32}, {health: 1000, knockbacks: 3, speed: 11, cost: 420, production_cooldown: 200, attack_cooldown: 5, range: 155, width: 320, damage_0: 200, attack_time_0: 8, against_red: 1, massive_damage: 1, attack_duration: 32}]
     rarity: 2
     max_level: 130
@@ -2278,9 +2278,9 @@ cats:
         max_level: 10
         minmax: [[2, 20]]
   160:
-    name: [Kalisa, Kalisa χ, Kalisa Divina χ]
-    desc: ["Casi se carga la escuela el primer día de clase\ncon la magia oscura de su espada.\nSuperfuerte contra ángeles. (Ataque de área).", "Mandó al director al inframundo durante la ceremonia\nde graduación. Hay cosas que nunca cambian...\nSuperfuerte contra ángeles. (Ataque de área).", "Todos los jovencitos que le declaran su amor acaban\ngraduados y con contrato indefinido en el otro barrio.\nSuperfuerte contra ángeles. (Ataque de área)."]
-    stat: [{health: 1520, knockbacks: 5, speed: 27, cost: 2750, production_cooldown: 1100, range: 325, width: 320, area_effect: 1, damage_0: 1100, attack_time_0: 40, against_angel: 1, massive_damage: 1, attack_duration: 150}, {health: 2540, knockbacks: 5, speed: 27, cost: 2750, production_cooldown: 1100, range: 325, width: 320, area_effect: 1, damage_0: 1800, attack_time_0: 40, against_angel: 1, massive_damage: 1, attack_duration: 150}, {health: 2540, knockbacks: 5, speed: 27, cost: 2750, production_cooldown: 1100, range: 355, width: 320, area_effect: 1, damage_0: 2500, attack_time_0: 40, against_angel: 1, massive_damage: 1, attack_duration: 150}]
+    name: [Kalisa, Kalisa χ, Kalisa Divina χ, Kalisa χ Definitiva]
+    desc: ["Casi se carga la escuela el primer día de clase\ncon la magia oscura de su espada.\nSuperfuerte contra ángeles. (Ataque de área).", "Mandó al director al inframundo durante la ceremonia\nde graduación. Hay cosas que nunca cambian...\nSuperfuerte contra ángeles. (Ataque de área).", "Todos los jovencitos que le declaran su amor acaban\ngraduados y con contrato indefinido en el otro barrio.\nSuperfuerte contra ángeles. (Ataque de área).", "Exalumna de mala reputación que gandulea por las aulas.\nLos profesores metomentodo tienen pase gratis al infierno.\nGran daño de área a ángeles, puede causar explosiones."]
+    stat: [{health: 1520, knockbacks: 5, speed: 27, cost: 2750, production_cooldown: 1100, range: 325, width: 320, area_effect: 1, damage_0: 1100, attack_time_0: 40, trigger_effects_0: 1, against_angel: 1, massive_damage: 1, attack_duration: 150}, {health: 2540, knockbacks: 5, speed: 27, cost: 2750, production_cooldown: 1100, range: 325, width: 320, area_effect: 1, damage_0: 1800, attack_time_0: 40, trigger_effects_0: 1, against_angel: 1, massive_damage: 1, attack_duration: 150}, {health: 2540, knockbacks: 5, speed: 27, cost: 2750, production_cooldown: 1100, range: 355, width: 320, area_effect: 1, damage_0: 2500, attack_time_0: 40, trigger_effects_0: 1, against_angel: 1, massive_damage: 1, attack_duration: 150}, {health: 3300, knockbacks: 5, speed: 27, cost: 2750, production_cooldown: 1100, range: 405, width: 320, area_effect: 1, damage_0: 2500, attack_time_0: 40, trigger_effects_0: 1, against_angel: 1, massive_damage: 1, explosion_chance: 20, explosion_range: 1620, immune_weaken: 1, immune_wave: 1, attack_duration: 150}]
     rarity: 4
     max_level: 130
     growth: [20, 20, 20, 20, 20, 20, 10, 10, 5, 5, 5, 5, 5]
@@ -2905,7 +2905,7 @@ cats:
     desc: ["Doscientos gramos de agresión de la mejor calidad.\nPerfecto para una comida rápida o luchas de guerrillas.\nEs 100% ternera. ¿No pensarías que...?", "Hasta arriba de lechuga, queso y espíritu luchador.\nPídetelo si te mueres de hambre de lucha.\nCome con moderación y recuerda hacer ejercicio.", "¡Celebra 3 años de The Battle Cats!\nEntrégales a tus enemigos 1000 calorías de dolor.\nTú eliges el acompañamiento: patatas, patatas o patatas."]
     stat: [{health: 110, knockbacks: 3, speed: 9, cost: 50, production_cooldown: 75, attack_cooldown: 15, range: 140, width: 320, damage_0: 8, attack_time_0: 10, trigger_effects_0: 1, attack_duration: 30}, {health: 450, knockbacks: 3, speed: 6, cost: 500, production_cooldown: 240, attack_cooldown: 21, range: 300, width: 320, area_effect: 1, damage_0: 65, attack_time_0: 18, trigger_effects_0: 1, attack_duration: 30}, {health: 450, knockbacks: 3, speed: 6, cost: 500, production_cooldown: 240, attack_cooldown: 21, range: 360, width: 320, area_effect: 1, damage_0: 65, attack_time_0: 18, trigger_effects_0: 1, attack_duration: 57}]
     rarity: 1
-    max_level: 85
+    max_level: 90
     growth: [20, 20, 20, 20, 20, 20, 10, 10, 10]
   215:
     name: [HYAKUTARO, HYAKUTARO CC]
@@ -3091,6 +3091,20 @@ cats:
     rarity: 4
     max_level: 130
     growth: [20, 20, 20, 20, 20, 20, 10, 10, 5, 5, 5, 5, 5]
+    talent:
+      freeze:
+        max_level: 10
+        minmax: [[100, 100], [24, 60]]
+      immune_warp: {}
+      break_barrier:
+        max_level: 10
+        minmax: [[19, 100]]
+      increase_health:
+        max_level: 10
+        minmax: [[2, 20]]
+      increase_damage:
+        max_level: 10
+        minmax: [[2, 20]]
   243:
     name: [Kuu Noel, Kuu Noel γ]
     desc: ["Una jovencita pasional que se ha disfrazado para la\nNavidad. Ataca a distancia con su árbol e inflige gran daño.\nEficaz contra álienes y ángeles. (Ataque de área).", "Disfrazarse para la Navidad la ha hecho más dulce.\nPero el muérdago la sigue poniendo nerviosilla...\nEficaz contra álienes y ángeles. (Ataque de área)."]
@@ -4376,6 +4390,17 @@ cats:
       increase_damage:
         max_level: 10
         minmax: [[2, 20]]
+      combo:
+        minmax: [[392, 0]]
+        ultra: 1
+      surge:
+        max_level: 10
+        minmax: [[5, 50], [1, 1], [1380, 1380], [1400, 1400]]
+        ultra: 1
+      increase_health_plus:
+        max_level: 5
+        minmax: [[10, 50]]
+        ultra: 1
   360:
     name: [Bora, Bazibon, Bazibastra, Bazifénix]
     desc: ["¡Fuego cósmico con vida! Este espíritu\nde dragón controla las llamas que atacan\na los álienes infligiéndoles más daño.", "Con el poder del sol abrasador,\nsu fulgor rompe barreras.\nMuy resistente y eficaz contra álienes.", "En ese pequeño cuerpo reside la rabia de una gigante roja\nlista para lanzar una supernova sobre las barreras enemigas.\nMuy resistente y eficaz contra álienes.", "Espíritu supremo del fuego que viaja por la galaxia\ninfundiendo vida a las estrellas moribundas. Resistente\na álienes, superfuerza, rompebarreras y siempre desgasta."]
@@ -5428,7 +5453,7 @@ cats:
     growth: [20, 20, 20, 20, 20]
   485:
     name: [Minivalquiria Oscura, Valquiria Jinete Oscura]
-    desc: ["Hermana pequeña de la Valquiria, marcada por la oscuridad.\nEs agente del Valhalla y destruye todo mal desde el abismo.\ninmune a oleadas y ataca con oleadas!", "Hermana pequeña de la Valquiria. Es una cazatesoros de\nmucho cuidado. Cabalga con su cuadrilla para someter al mal.\ninmune a oleadas y ataca con oleadas!"]
+    desc: ["Hermana pequeña de la Valquiria, marcada por la oscuridad.\nEs agente del Valhalla y destruye todo mal desde el abismo.\n¡Inmune a oleadas y ataca con oleadas!", "Hermana pequeña de la Valquiria. Es una cazatesoros de\nmucho cuidado. Cabalga con su cuadrilla para someter al mal.\n¡Inmune a oleadas y ataca con oleadas!"]
     stat: [{health: 2100, knockbacks: 2, speed: 32, cost: 2800, production_cooldown: 900, attack_cooldown: 47, range: 345, width: 320, area_effect: 1, damage_0: 1450, attack_time_0: 36, trigger_effects_0: 1, wave_chance: 100, wave_level: 3, immune_wave: 1, attack_duration: 83}, {health: 2100, knockbacks: 2, speed: 32, cost: 2800, production_cooldown: 900, attack_cooldown: 47, range: 345, width: 320, area_effect: 1, damage_0: 1450, attack_time_0: 36, trigger_effects_0: 1, wave_chance: 100, wave_level: 3, immune_wave: 1, attack_duration: 84}]
     rarity: 4
     max_level: 130
@@ -6996,6 +7021,18 @@ cats:
     rarity: 4
     max_level: 130
     growth: [20, 20, 20, 20, 20, 20, 10, 10, 5, 5, 5, 5, 5]
+    talent:
+      immune_wave: {}
+      survive:
+        max_level: 10
+        minmax: [[10, 100]]
+      immune_weaken: {}
+      increase_health:
+        max_level: 10
+        minmax: [[2, 20]]
+      increase_damage:
+        max_level: 10
+        minmax: [[2, 20]]
   662:
     name: [Chronos Novia, Chronos de Boda]
     desc: ["Una diosa que gobierna el tiempo con su vestido de novia.\nProtege el amor eterno con su Cacharro del Destino. Inflige\npenalizaciones a enemigos con rasgos y lanza minioleadas.", "Una diosa del tiempo que ahora está prometida.\nSu Cacharro del Destino determina su lazo de amor. Inflige\npenalizaciones a enemigos con rasgos y lanza minioleadas."]
@@ -7758,7 +7795,7 @@ cats:
     max_level: 130
     growth: [20, 20, 20, 20, 20, 20, 10, 10, 5, 5, 5, 5, 5]
   771:
-    name: [771-1]
+    name: ['771_1']
     desc: ['Espíritu: desgasta y repele.']
     stat: [{health: 100, knockbacks: 1, range: 800, width: 320, area_effect: 1, damage_0: 2700, attack_time_0: 41, trigger_effects_0: 1, against_red: 1, against_float: 1, against_black: 1, against_angel: 1, against_alien: 1, against_zombie: 1, against_aku: 1, against_relic: 1, against_white: 1, against_metal: 1, knockback_chance: 100, weaken_chance: 100, weaken_duration: 150, weaken_multiplier: 50, kamikaze: 2, attack_duration: 85}]
     rarity: 4
@@ -7793,7 +7830,7 @@ cats:
     max_level: 130
     growth: [20, 20, 20, 20, 20, 20, 10, 10, 5, 5, 5, 5, 5]
   776:
-    name: [776-1]
+    name: ['776_1']
     desc: ['Espíritu: Tiene habilidad matametálicos.']
     stat: [{health: 100, knockbacks: 1, range: 800, width: 320, area_effect: 1, damage_0: 2700, attack_time_0: 41, trigger_effects_0: 1, metal_killer: 40, kamikaze: 2, attack_duration: 85}]
     rarity: 4
@@ -7842,7 +7879,7 @@ cats:
     max_level: 130
     growth: [20, 20, 20, 20, 20, 20, 10, 10, 5, 5, 5, 5, 5]
   783:
-    name: [783-1]
+    name: ['783_1']
     desc: ['Espíritu: desgasta enemigos.']
     stat: [{health: 100, knockbacks: 1, range: 1300, width: 320, area_effect: 1, damage_0: 2700, attack_time_0: 41, trigger_effects_0: 1, against_red: 1, against_float: 1, against_black: 1, against_angel: 1, against_alien: 1, against_zombie: 1, against_aku: 1, against_relic: 1, against_white: 1, against_metal: 1, weaken_chance: 100, weaken_duration: 200, weaken_multiplier: 50, kamikaze: 2, attack_duration: 85}]
     rarity: 4
@@ -7954,7 +7991,7 @@ cats:
     max_level: 130
     growth: [20, 20, 20, 20, 20, 20, 10, 10, 5, 5, 5, 5, 5]
   801:
-    name: [801-1]
+    name: ['801_1']
     desc: ['Espíritu: tiene habilidades matazombis/directo al alma.']
     stat: [{health: 100, knockbacks: 1, range: 800, width: 320, area_effect: 1, damage_0: 2700, attack_time_0: 41, trigger_effects_0: 1, zombie_killer: 1, soul_strike: 1, kamikaze: 2, attack_duration: 85}]
     rarity: 4
@@ -7968,7 +8005,7 @@ cats:
     max_level: 50
     growth: [20, 20, 20, 20, 20]
   803:
-    name: [802-1]
+    name: ['803_1']
     desc: ['Espíritu: repele a enemigos.']
     stat: [{health: 100, knockbacks: 1, range: 800, width: 320, area_effect: 1, damage_0: 2700, attack_time_0: 41, trigger_effects_0: 1, against_red: 1, against_float: 1, against_black: 1, against_angel: 1, against_alien: 1, against_zombie: 1, against_aku: 1, against_relic: 1, against_white: 1, against_metal: 1, knockback_chance: 100, kamikaze: 2, attack_duration: 85}]
     rarity: 1
@@ -8038,7 +8075,7 @@ cats:
     max_level: 130
     growth: [20, 20, 20, 20, 20, 20, 10, 10, 5, 5, 5, 5, 5]
   813:
-    name: [812-1]
+    name: ['813_1']
     desc: ['Espíritu: paraliza a los enemigos.']
     stat: [{health: 100, knockbacks: 1, range: 800, width: 320, area_effect: 1, damage_0: 2700, attack_time_0: 41, trigger_effects_0: 1, against_red: 1, against_float: 1, against_black: 1, against_angel: 1, against_alien: 1, against_zombie: 1, against_aku: 1, against_relic: 1, against_white: 1, against_metal: 1, freeze_chance: 100, freeze_duration: 100, kamikaze: 2, attack_duration: 85}]
     rarity: 4
@@ -8066,7 +8103,7 @@ cats:
     max_level: 59
     growth: [20, 20, 20, 20, 20, 20]
   817:
-    name: [817-1]
+    name: ['817_1']
     desc: ['Spirit: Weakens and Slows enemies.']
     stat: [{health: 100, knockbacks: 1, range: 800, width: 320, area_effect: 1, damage_0: 2700, attack_time_0: 41, trigger_effects_0: 1, against_red: 1, against_float: 1, against_black: 1, against_angel: 1, against_alien: 1, against_zombie: 1, against_aku: 1, against_relic: 1, against_white: 1, against_metal: 1, slow_chance: 100, slow_duration: 130, weaken_chance: 100, weaken_duration: 150, weaken_multiplier: 50, kamikaze: 2, attack_duration: 85}]
     rarity: 5
@@ -8080,7 +8117,7 @@ cats:
     max_level: 130
     growth: [20, 20, 20, 20, 20, 20, 10, 10, 5, 5, 5, 5, 5]
   819:
-    name: [819-1]
+    name: ['819_1']
     desc: ['Espíritu: desgasta enemigos.']
     stat: [{health: 100, knockbacks: 1, range: 800, width: 320, area_effect: 1, damage_0: 2700, attack_time_0: 41, trigger_effects_0: 1, against_red: 1, against_float: 1, against_black: 1, against_angel: 1, against_alien: 1, against_zombie: 1, against_aku: 1, against_relic: 1, against_white: 1, against_metal: 1, weaken_chance: 100, weaken_duration: 200, weaken_multiplier: 50, kamikaze: 2, attack_duration: 85}]
     rarity: 4
@@ -8122,7 +8159,7 @@ cats:
     max_level: 130
     growth: [20, 20, 20, 20, 20, 20, 10, 10, 5, 5, 5, 5, 5]
   826:
-    name: [826-1]
+    name: ['826_1']
     desc: ['Espíritu: desgasta enemigos.']
     stat: [{health: 100, knockbacks: 1, range: 800, width: 320, area_effect: 1, damage_0: 2700, attack_time_0: 41, trigger_effects_0: 1, against_red: 1, against_float: 1, against_black: 1, against_angel: 1, against_alien: 1, against_zombie: 1, against_aku: 1, against_relic: 1, against_white: 1, against_metal: 1, weaken_chance: 100, weaken_duration: 200, weaken_multiplier: 50, kamikaze: 2, attack_duration: 85}]
     rarity: 4
@@ -8168,8 +8205,8 @@ cats:
     desc: ["Apasionado líder de los Guardián Nyanko.\nSu ardiente pasión les hace ahorrar en la factura de la luz.\nSus ataques de área son superfuertes contra akus.", "¡Despierta, alma felina! ¡Transfórmate!\nSu poderosa miauespada es capaz de despedazar el mal.\nSus ataques de área son superfuertes contra akus."]
     stat: [{health: 850, knockbacks: 2, speed: 19, cost: 600, production_cooldown: 480, range: 295, width: 320, area_effect: 1, damage_0: 70, attack_time_0: 12, trigger_effects_0: 1, against_aku: 1, massive_damage: 1, attack_duration: 23}, {health: 950, knockbacks: 2, speed: 19, cost: 600, production_cooldown: 480, range: 295, width: 320, area_effect: 1, damage_0: 83, attack_time_0: 12, trigger_effects_0: 1, against_aku: 1, massive_damage: 1, attack_duration: 23}]
     rarity: 1
-    max_level: 70
-    growth: [20, 20, 20, 20, 20, 20, 10]
+    max_level: 75
+    growth: [20, 20, 20, 20, 20, 20, 10, 10]
   833:
     name: [Gato con Fedora, Guardián Nyanko Azul]
     desc: ["Es el cerebro de los Guardián Nyanko.\nLo planea todo para que la victoria sea lo más épica posible.\nSus ataques de área son superfuertes contra rojos.", "¡Despierta, alma de tigre! ¡Transfórmate!\nLas balas del cañón azul perforan la oscuridad.\nSus ataques de área son superfuertes contra rojos."]
@@ -8213,14 +8250,14 @@ cats:
     max_level: 130
     growth: [20, 20, 20, 20, 20, 20, 10, 10, 5, 5, 5, 5, 5]
   839:
-    name: [839-1]
+    name: ['839_1']
     desc: ['Espíritu: repele y provoca mini-réplicas.']
     stat: [{health: 100, knockbacks: 1, range: 600, width: 320, area_effect: 1, damage_0: 900, attack_time_0: 41, trigger_effects_0: 1, against_red: 1, against_float: 1, against_black: 1, against_angel: 1, against_alien: 1, against_zombie: 1, against_aku: 1, against_relic: 1, against_white: 1, against_metal: 1, knockback_chance: 100, surge_level: 3, surge_mini: 100, surge_range: 1200, surge_range_offset: 1200, kamikaze: 2, attack_duration: 85}]
     rarity: 4
     max_level: 60
     growth: [20, 20, 20, 20, 20, 20]
   840:
-    name: [840-1]
+    name: ['840_1']
     desc: ['Espíritu: repele y provoca mini-réplicas.']
     stat: [{health: 100, knockbacks: 1, range: 800, width: 320, area_effect: 1, damage_0: 2700, attack_time_0: 41, trigger_effects_0: 1, against_red: 1, against_float: 1, against_black: 1, against_angel: 1, against_alien: 1, against_zombie: 1, against_aku: 1, against_relic: 1, against_white: 1, against_metal: 1, knockback_chance: 100, surge_level: 5, surge_mini: 100, surge_range: 1600, surge_range_offset: 1200, kamikaze: 2, attack_duration: 85}]
     rarity: 4
@@ -8338,6 +8375,20 @@ cats:
     rarity: 1
     max_level: 50
     growth: [20, 20, 20, 20, 20]
+  858:
+    name: [Gato barista, Guardián Nyanko plateado]
+    desc: ["Dueño de la cafetería favorita de los Guardianes\nque dobla turno como estratega del equipo.\nFuerte contra ángeles y puede asestar golpetazos.", "¡Despierta, alma de tanuki! ¡Transfórmate!\n¡Instaura su supremacía con la barrena plateada!\nFuerte contra ángeles y puede asestar golpetazos."]
+    stat: [{health: 1120, knockbacks: 2, speed: 20, cost: 750, production_cooldown: 470, range: 290, width: 320, damage_0: 52, attack_time_0: 1, trigger_effects_0: 1, against_angel: 1, strong: 1, savage_blow_chance: 10, savage_blow_modifier: 200, attack_duration: 10}, {health: 1400, knockbacks: 2, speed: 20, cost: 750, production_cooldown: 470, range: 290, width: 320, damage_0: 65, attack_time_0: 1, trigger_effects_0: 1, against_angel: 1, strong: 1, savage_blow_chance: 10, savage_blow_modifier: 200, attack_duration: 10}]
+    rarity: 1
+    max_level: 50
+    growth: [20, 20, 20, 20, 20]
+  859:
+    name: [Gato líder del escuadrón, Guardián Nyanko dorado]
+    desc: ["Director ejecutivo de los Guardianes que derrocha estilo\ny que manda a distancia. Los ataques de área pueden repeler,\ny siempre ataca con oleadas a akus y ángeles.", "¡Despierta, alma zorruna! ¡Transfórmate!\nExpulsa el mal con la magia sagrada de la Varita dorada.\nAtq. de área puede repeler. Oleadas a akus y ángeles."]
+    stat: [{health: 560, knockbacks: 3, speed: 10, cost: 500, production_cooldown: 510, attack_cooldown: 30, range: 310, width: 320, area_effect: 1, damage_0: 120, attack_time_0: 45, trigger_effects_0: 1, against_angel: 1, against_aku: 1, knockback_chance: 40, dodge_chance: 30, dodge_duration: 60, wave_chance: 100, wave_level: 2, attack_duration: 85}, {health: 700, knockbacks: 3, speed: 10, cost: 500, production_cooldown: 510, attack_cooldown: 30, range: 310, width: 320, area_effect: 1, damage_0: 150, attack_time_0: 45, trigger_effects_0: 1, against_angel: 1, against_aku: 1, knockback_chance: 40, dodge_chance: 30, dodge_duration: 60, wave_chance: 100, wave_level: 2, attack_duration: 85}]
+    rarity: 1
+    max_level: 50
+    growth: [20, 20, 20, 20, 20]
   860:
     name: [Lunos Luna Solitaria, Lunos el Eclipsado]
     desc: ["Carga la desesperación del pueblo y lucha incansablemente\nsumido en un trance vacío. Invocador, duro/repulsión contra\nvoladores/álienes/zombis/sin rasgos. (Omniataque)", "Aunque su cuerpo está maltrecho, su noble orgullo\nnunca flaquea. Invocador, duro/repulsión contra\nvoladores/álienes/zombis/sin rasgos. (Omniataque)"]
@@ -8451,14 +8502,14 @@ cats:
     max_level: 130
     growth: [20, 20, 20, 20, 20, 20, 10, 10, 5, 5, 5, 5, 5]
   876:
-    name: ['735_1']
+    name: ['876_1']
     desc: ['Espíritu: ralentiza a los enemigos.']
     stat: [{health: 100, knockbacks: 1, range: 800, width: 320, area_effect: 1, damage_0: 2700, attack_time_0: 41, trigger_effects_0: 1, against_red: 1, against_float: 1, against_black: 1, against_angel: 1, against_alien: 1, against_zombie: 1, against_aku: 1, against_relic: 1, against_white: 1, against_metal: 1, slow_chance: 100, slow_duration: 250, kamikaze: 2, attack_duration: 85}]
     rarity: 4
     max_level: 60
     growth: [20, 20, 20, 20, 20, 20]
   877:
-    name: [756-1]
+    name: ['877_1']
     desc: ['Espíritu: Repele y ralentiza a los enemigos.']
     stat: [{health: 100, knockbacks: 1, range: 800, width: 320, area_effect: 1, damage_0: 2700, attack_time_0: 41, trigger_effects_0: 1, against_red: 1, against_float: 1, against_black: 1, against_angel: 1, against_alien: 1, against_zombie: 1, against_aku: 1, against_relic: 1, against_white: 1, against_metal: 1, knockback_chance: 100, slow_chance: 100, slow_duration: 60, kamikaze: 2, attack_duration: 85}]
     rarity: 4
@@ -8471,6 +8522,20 @@ cats:
     rarity: 4
     max_level: 130
     growth: [20, 20, 20, 20, 20, 20, 10, 10, 5, 5, 5, 5, 5]
+  887:
+    name: [Eternis la Viajera, Eternis la Buscadora de la Verdad]
+    desc: ["El corazón nómada de esta elfa brinca de alegría al explorar\nnuevos horizontes y desentrañar misterios cósmicos.\nInvocadora, siempre repele/paraliza a voladores/akus.", "Llegó a las fronteras de la realidad para hallar la verdad.\nSu alma está grabada con la sabiduría de siglos y siglos.\nInvocadora, siempre repele/paraliza a voladores/akus."]
+    stat: [{health: 2500, knockbacks: 3, speed: 12, cost: 3000, production_cooldown: 1500, attack_cooldown: 100, range: 400, width: 320, area_effect: 1, damage_0: 1000, long_range_0: 1, long_range_offset_0: 400, attack_time_0: 50, damage_1: 3000, long_range_1: 100, long_range_offset_1: 900, attack_time_1: 312, trigger_effects_1: 1, against_float: 1, against_aku: 1, knockback_chance: 100, freeze_chance: 100, freeze_duration: 240, dodge_chance: 50, dodge_duration: 30, break_shield_chance: 100, sage_slayer: 1, conjure: 888, immune_knockback: 1, immune_curse: 1, immune_surge: 1, immune_toxic: 1, attack_duration: 380}, {health: 3000, knockbacks: 3, speed: 12, cost: 3000, production_cooldown: 1500, attack_cooldown: 100, range: 400, width: 320, area_effect: 1, damage_0: 1500, long_range_0: 1, long_range_offset_0: 400, attack_time_0: 50, damage_1: 4500, long_range_1: 100, long_range_offset_1: 900, attack_time_1: 312, trigger_effects_1: 1, against_float: 1, against_aku: 1, knockback_chance: 100, freeze_chance: 100, freeze_duration: 240, dodge_chance: 50, dodge_duration: 30, break_shield_chance: 100, sage_slayer: 1, conjure: 888, immune_knockback: 1, immune_curse: 1, immune_surge: 1, immune_toxic: 1, attack_duration: 380}]
+    rarity: 4
+    max_level: 130
+    growth: [20, 20, 20, 20, 20, 20, 10, 10, 5, 5, 5, 5, 5]
+  888:
+    name: ['888_1']
+    desc: ['Espíritu: ralentiza a los enemigos y atraviesa escudos.']
+    stat: [{health: 100, knockbacks: 1, range: 800, width: 320, area_effect: 1, damage_0: 2700, attack_time_0: 41, trigger_effects_0: 1, against_red: 1, against_float: 1, against_black: 1, against_angel: 1, against_alien: 1, against_zombie: 1, against_aku: 1, against_relic: 1, against_white: 1, against_metal: 1, slow_chance: 100, slow_duration: 130, break_shield_chance: 100, kamikaze: 2, attack_duration: 85}]
+    rarity: 4
+    max_level: 60
+    growth: [20, 20, 20, 20, 20, 20]
 gacha:
   0:
     cats: [154, 153, 152, 151, 150, 149, 148, 147, 146, 62, 59, 57, 56, 53, 52, 51, 50, 49, 48, 47, 42, 41, 40, 39, 38, 37, 36, 35, 34, 33, 32, 31]
@@ -14267,6 +14332,31 @@ gacha:
     series_id: 46
     name: Bolas legendarias
     event: 2026-11-27_1088
+  1089:
+    cats: [755, 171, 77, 570, 520, 85, 770, 699, 643, 675, 825, 887, 436, 521, 524, 523, 496, 378, 377, 326, 308, 309, 200, 199, 198, 154, 153, 152, 151, 150, 149, 148, 147, 146, 62, 59, 57, 56, 53, 52, 51, 50, 49, 48, 47, 42, 41, 40, 39, 38, 37, 36, 34, 33, 32, 31]
+    series_id: 35
+    event: 2025-10-20_975
+    similarity: 75
+  1090:
+    cats: [619, 713, 160, 361, 764, 862, 139, 197, 258, 418, 359, 544, 485, 521, 524, 523, 496, 378, 377, 326, 308, 309, 200, 199, 198, 154, 153, 152, 151, 150, 149, 148, 147, 146, 62, 59, 57, 56, 53, 52, 51, 50, 49, 48, 47, 42, 41, 40, 39, 38, 37, 36, 34, 33, 32, 31]
+    series_id: 39
+    event: 2021-01-04_548
+    similarity: 68
+  1091:
+    cats: [545, 482, 452, 462, 831, 337, 618, 761, 630, 637, 663, 524, 523, 496, 378, 377, 326, 308, 309, 200, 199, 198, 154, 153, 152, 151, 150, 149, 148, 147, 146, 62, 59, 57, 56, 53, 52, 51, 50, 49, 48, 47, 42, 41, 40, 39, 38, 37, 36, 34, 33, 32, 31]
+    series_id: 66
+    event: 2026-02-10_1028
+    similarity: 80
+  1092:
+    cats: [464, 451, 450, 456, 138, 159, 812, 716, 655, 689, 695, 524, 523, 496, 378, 377, 326, 308, 309, 200, 199, 198, 154, 153, 152, 151, 150, 149, 148, 147, 146, 62, 59, 57, 56, 53, 52, 51, 50, 49, 48, 47, 42, 41, 40, 39, 38, 37, 36, 34, 33, 32, 31]
+    series_id: 67
+    event: 2026-07-06_1054
+    similarity: 80
+  1093:
+    cats: [479, 449, 494, 107, 432, 851, 497, 646, 668, 685, 524, 523, 496, 378, 377, 326, 308, 309, 200, 199, 198, 154, 153, 152, 151, 150, 149, 148, 147, 146, 62, 59, 57, 56, 53, 52, 51, 50, 49, 48, 47, 42, 41, 40, 39, 38, 37, 36, 34, 33, 32, 31]
+    series_id: 68
+    event: 2026-02-25_1030
+    similarity: 76
 banners:
   0:
     event: 2026-12-14_986
