@@ -43,6 +43,8 @@ module BattleCatsRolls
         838, # "Squire Luno",
         860, # "Lone Moon Lunos",
         874, # "Metal Maiden Koneko",
+        887, # "Eternis the Voyager",
+        889, # "幼獣アル",
       ]).freeze
     end
 
