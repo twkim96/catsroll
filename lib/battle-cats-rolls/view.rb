@@ -832,7 +832,7 @@ module BattleCatsRolls
     def show_banner id, data
       info = route.ball.events[data['event']]
       name = route.ball.gacha.dig(info['id'], 'name') || info['name']
-      h "(#{id}) #{info['start_on']}: #{name}"
+      h "#{id}: #{name} (#{info['start_on']})"
     end
 
     def show_gacha_slots cats
