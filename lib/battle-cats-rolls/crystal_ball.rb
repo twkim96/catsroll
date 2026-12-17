@@ -294,6 +294,29 @@ module BattleCatsRolls
       File.write(preserved_gacha_path, dump_yaml(preserved_gacha))
     end
 
+    def guess_gacha_names!
+      series_to_gacha = Hash.new{ |h, k| h[k] = [] }
+
+      gacha.reverse_each do |gacha_id, gacha_data|
+        missing = series_to_gacha[gacha_data['series_id']]
+
+        if name = gacha_data['name']
+          if missing.any?
+            missing.each do |data|
+              data['name'] = name
+              # Re-order to be consistent with other non-gussed names
+              %w[event similarity].each do |key|
+                data[key] = data.delete(key) if data.key?(key)
+              end
+            end
+            missing.clear
+          end
+        else
+          missing << gacha_data
+        end
+      end
+    end
+
     def dump dir
       require 'fileutils'
       require 'yaml'
