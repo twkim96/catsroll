@@ -7,7 +7,7 @@ describe BattleCatsRolls::Web do
 
   text_select_event = '(Select an event here)'
   text_select_banner_filter_unknown = '(9999) Unknown'
-  text_select_banner_filter_mola = '(14) '
+  text_select_banner_filter_mola = '14: '
   text_selected_group = '<optgroup label="Selected:">'
   text_label_gacha_pool = 'Gacha pool:'
   text_label_event_details = 'Event details:'

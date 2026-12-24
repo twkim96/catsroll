@@ -37,7 +37,7 @@ module BattleCatsRolls
     def self.jp
       @jp ||= [
         'jp',
-        '16.1.0',
+        '16.1.1',
         'jp.co.ponos.battlecats'
       ]
     end
@@ -214,6 +214,7 @@ module BattleCatsRolls
         puts 'Writing data...'
 
         ball.preserve_gacha_names(preserved_gacha, preserved_gacha_path)
+        ball.guess_gacha_names!
 
         TrimName.new(ball).trim!
 
