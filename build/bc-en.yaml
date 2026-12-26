@@ -14349,8 +14349,7 @@ gacha:
     cats: [619, 713, 160, 361, 764, 862, 139, 197, 258, 418, 359, 544, 485, 521, 524, 523, 496, 378, 377, 326, 308, 309, 200, 199, 198, 154, 153, 152, 151, 150, 149, 148, 147, 146, 62, 59, 57, 56, 53, 52, 51, 50, 49, 48, 47, 42, 41, 40, 39, 38, 37, 36, 34, 33, 32, 31]
     series_id: 39
     name: NEO Best of the Best
-    event: 2021-01-04_548
-    similarity: 68
+    event: 2027-01-08_1090
   1091:
     cats: [545, 482, 452, 462, 831, 337, 618, 761, 630, 637, 663, 524, 523, 496, 378, 377, 326, 308, 309, 200, 199, 198, 154, 153, 152, 151, 150, 149, 148, 147, 146, 62, 59, 57, 56, 53, 52, 51, 50, 49, 48, 47, 42, 41, 40, 39, 38, 37, 36, 34, 33, 32, 31]
     series_id: 66
@@ -14360,31 +14359,29 @@ gacha:
     cats: [464, 451, 450, 456, 138, 159, 812, 716, 655, 689, 695, 524, 523, 496, 378, 377, 326, 308, 309, 200, 199, 198, 154, 153, 152, 151, 150, 149, 148, 147, 146, 62, 59, 57, 56, 53, 52, 51, 50, 49, 48, 47, 42, 41, 40, 39, 38, 37, 36, 34, 33, 32, 31]
     series_id: 67
     name: Miracle 4 Selection
-    event: 2026-07-06_1054
-    similarity: 80
+    event: 2027-01-08_1092
   1093:
     cats: [479, 449, 494, 107, 432, 851, 497, 646, 668, 685, 524, 523, 496, 378, 377, 326, 308, 309, 200, 199, 198, 154, 153, 152, 151, 150, 149, 148, 147, 146, 62, 59, 57, 56, 53, 52, 51, 50, 49, 48, 47, 42, 41, 40, 39, 38, 37, 36, 34, 33, 32, 31]
     series_id: 68
     name: Excellent 4 Selection
-    event: 2026-02-25_1030
-    similarity: 76
+    event: 2027-01-11_1093
 banners:
   0:
-    event: 2026-12-14_986
+    event: 2027-01-18_986
   1:
-    event: 2026-12-14_1067
+    event: 2027-01-15_1067
   2:
-    event: 2026-11-30_1043
+    event: 2027-01-22_1043
   3:
-    event: 2026-12-21_1021
+    event: 2027-01-22_1021
   4:
-    event: 2026-12-07_1059
+    event: 2027-01-08_1059
   5:
     event: 2026-12-09_696
   6:
-    event: 2026-12-07_1083
+    event: 2027-01-04_1083
   7:
-    event: 2026-12-04_947
+    event: 2027-01-25_947
   8:
     event: 2026-11-09_926
   9:
@@ -14402,9 +14399,9 @@ banners:
   17:
     event: 2023-11-22_482
   18:
-    event: 2026-12-11_991
+    event: 2027-01-11_991
   19:
-    event: 2026-12-04_1085
+    event: 2027-01-01_1085
   20:
     event: 2023-09-01_831
   21:
@@ -14414,15 +14411,15 @@ banners:
   23:
     event: 2025-03-05_960
   24:
-    event: 2026-12-18_979
+    event: 2027-01-20_979
   25:
     event: 2020-11-13_546
   26:
     event: 2026-05-06_880
   27:
-    event: 2026-12-23_1086
+    event: 2027-01-15_1086
   28:
-    event: 2026-12-07_1015
+    event: 2027-01-25_1015
   30:
     event: 2024-10-08_853
   31:
@@ -14430,17 +14427,17 @@ banners:
   32:
     event: 2026-12-09_915
   33:
-    event: 2026-12-04_1004
+    event: 2027-01-22_1004
   34:
     event: 2026-09-28_1081
   35:
-    event: 2026-12-23_1089
+    event: 2026-12-28_1089
   37:
     event: 2026-02-21_1019
   38:
     event: 2020-10-23_537
   39:
-    event: 2026-06-26_1053
+    event: 2027-01-11_1090
   40:
     event: 2021-01-29_550
   41:
@@ -14456,7 +14453,7 @@ banners:
   46:
     event: 2026-11-27_1088
   47:
-    event: 2026-10-09_1078
+    event: 2027-01-25_1078
   48:
     event: 2026-03-13_795
   49:
@@ -14480,7 +14477,7 @@ banners:
   58:
     event: 2024-12-13_924
   59:
-    event: 2026-07-20_939
+    event: 2027-01-15_939
   60:
     event: 2024-11-12_927
   61:
@@ -14494,11 +14491,11 @@ banners:
   65:
     event: 2026-09-11_1076
   66:
-    event: 2026-12-25_1091
+    event: 2026-12-28_1091
   67:
-    event: 2026-07-06_1054
+    event: 2027-01-08_1092
   68:
-    event: 2026-07-20_1030
+    event: 2027-01-11_1093
   69:
     event: 2025-03-14_961
   70:
@@ -36483,6 +36480,252 @@ events:
     version: '160000'
     name: '13.5 Year Celebration: Ultra Selection!'
     id: 1091
+    rare: 6970
+    supa: 2500
+    uber: 500
+    legend: 30
+  2026-12-28_1043:
+    start_on: 2026-12-28
+    end_on: 2027-01-01
+    version: '160000'
+    name: Fuma Kotaro added! Masters of battle join the Cat cause!
+    id: 1043
+    rare: 6970
+    supa: 2500
+    uber: 500
+    legend: 30
+  2026-12-28_1089:
+    start_on: 2026-12-28
+    end_on: 2027-01-01
+    version: '160000'
+    name: New unit Eternis the Voyager added! New Heroes appear to celebrate 13.5 Years!
+    id: 1089
+    rare: 7000
+    supa: 2500
+    uber: 500
+  2026-12-28_1091:
+    start_on: 2026-12-28
+    end_on: 2027-01-01
+    version: '160000'
+    name: '13.5 Year Celebration: Ultra Selection!'
+    id: 1091
+    rare: 6970
+    supa: 2500
+    uber: 500
+    legend: 30
+  2027-01-01_1004:
+    start_on: 2027-01-01
+    end_on: 2027-01-04
+    version: '160000'
+    name: Conjurer hero Komori joins the fight!
+    id: 1004
+    rare: 6970
+    supa: 2500
+    uber: 500
+    legend: 30
+  2027-01-01_1085:
+    start_on: 2027-01-01
+    end_on: 2027-01-08
+    version: '160000'
+    name: Squire Luno added! Special Capsules featuring powerful limited units!
+    id: 1085
+    rare: 6470
+    supa: 2600
+    uber: 900
+    legend: 30
+  2027-01-01_947:
+    start_on: 2027-01-01
+    end_on: 2027-01-04
+    version: '160000'
+    name: Command mighty Conjurer Mech Patrol Axel!
+    id: 947
+    rare: 6970
+    supa: 2500
+    uber: 500
+    legend: 30
+  2027-01-04_1015:
+    start_on: 2027-01-04
+    end_on: 2027-01-08
+    version: '160000'
+    name: Sorceress Sidmi added! Spooky beauties from beyond!
+    id: 1015
+    rare: 6970
+    supa: 2500
+    uber: 500
+    legend: 30
+  2027-01-04_1083:
+    start_on: 2027-01-04
+    end_on: 2027-01-08
+    version: '160000'
+    name: Hare of Inaba added! Mythical fantasy Cat heroes!
+    id: 1083
+    rare: 6970
+    supa: 2500
+    uber: 500
+    legend: 30
+  2027-01-08_1059:
+    start_on: 2027-01-08
+    end_on: 2027-01-11
+    version: '160000'
+    name: Vornado added! Dragon kings of overwhelming power!
+    id: 1059
+    rare: 6970
+    supa: 2500
+    uber: 500
+    legend: 30
+  2027-01-08_1090:
+    start_on: 2027-01-08
+    end_on: 2027-01-15
+    version: '160000'
+    name: Kasli the Bane added! New Heroes appear to celebrate 13.5 Years!
+    id: 1090
+    rare: 7000
+    supa: 2500
+    uber: 500
+  2027-01-08_1092:
+    start_on: 2027-01-08
+    end_on: 2027-01-11
+    version: '160000'
+    name: '13.5 Year Celebration: Miracle Selection!'
+    id: 1092
+    rare: 6970
+    supa: 2500
+    uber: 500
+    legend: 30
+  2027-01-11_1090:
+    start_on: 2027-01-11
+    end_on: 2027-01-15
+    version: '160000'
+    name: Kasli the Bane added! New Heroes appear to celebrate 13.5 Years!
+    id: 1090
+    rare: 7000
+    supa: 2500
+    uber: 500
+  2027-01-11_1093:
+    start_on: 2027-01-11
+    end_on: 2027-01-15
+    version: '160000'
+    name: '13.5 Year Celebration: Ultra Selection!'
+    id: 1093
+    rare: 6970
+    supa: 2500
+    uber: 500
+    legend: 30
+  2027-01-11_991:
+    start_on: 2027-01-11
+    end_on: 2027-01-15
+    version: '160000'
+    name: The Almighties, supreme beings of Catkind!
+    id: 991
+    rare: 6970
+    supa: 2500
+    uber: 500
+    legend: 30
+  2027-01-15_1067:
+    start_on: 2027-01-15
+    end_on: 2027-01-18
+    version: '160000'
+    name: Akane Tounji added! An awesome variety pack of crazy Cats!
+    id: 1067
+    rare: 6970
+    supa: 2500
+    uber: 500
+    legend: 30
+  2027-01-15_1086:
+    start_on: 2027-01-15
+    end_on: 2027-01-22
+    version: '160000'
+    name: Lone Moon Lunos added! Special Capsules featuring powerful limited units!
+    id: 1086
+    rare: 6470
+    supa: 2600
+    uber: 900
+    legend: 30
+  2027-01-15_939:
+    start_on: 2027-01-15
+    end_on: 2027-01-22
+    version: '160000'
+    name: Units from Busters sets join forces!
+    id: 939
+    rare: 6800
+    supa: 2500
+    uber: 700
+  2027-01-18_986:
+    start_on: 2027-01-18
+    end_on: 2027-01-20
+    version: '160000'
+    name: Mamoluga added! Unstoppable Eldritch Cats(?)!
+    id: 986
+    rare: 6970
+    supa: 2500
+    uber: 500
+    legend: 30
+  2027-01-20_979:
+    start_on: 2027-01-20
+    end_on: 2027-01-22
+    version: '160000'
+    name: Mighty Morta-Loncha added! Ultimate anti-Zombie firepower!
+    id: 979
+    rare: 6970
+    supa: 2500
+    uber: 500
+    legend: 30
+  2027-01-22_1004:
+    start_on: 2027-01-22
+    end_on: 2027-01-25
+    version: '160000'
+    name: Conjurer hero Komori joins the fight!
+    id: 1004
+    rare: 6970
+    supa: 2500
+    uber: 500
+    legend: 30
+  2027-01-22_1021:
+    start_on: 2027-01-22
+    end_on: 2027-01-25
+    version: '160000'
+    name: Raclesa added! Cosmic cuties, here to crush your enemies!
+    id: 1021
+    rare: 6970
+    supa: 2500
+    uber: 500
+    legend: 30
+  2027-01-22_1043:
+    start_on: 2027-01-22
+    end_on: 2027-01-25
+    version: '160000'
+    name: Fuma Kotaro added! Masters of battle join the Cat cause!
+    id: 1043
+    rare: 6970
+    supa: 2500
+    uber: 500
+    legend: 30
+  2027-01-25_1015:
+    start_on: 2027-01-25
+    end_on: 2027-01-29
+    version: '160000'
+    name: Sorceress Sidmi added! Spooky beauties from beyond!
+    id: 1015
+    rare: 6970
+    supa: 2500
+    uber: 500
+    legend: 30
+  2027-01-25_1078:
+    start_on: 2027-01-25
+    end_on: 2027-01-29
+    version: '160000'
+    name: Joining forces from Seasonal sets, with higher drop rates!
+    id: 1078
+    rare: 6770
+    supa: 2500
+    uber: 700
+    legend: 30
+  2027-01-25_947:
+    start_on: 2027-01-25
+    end_on: 2027-01-29
+    version: '160000'
+    name: Command mighty Conjurer Mech Patrol Axel!
+    id: 947
     rare: 6970
     supa: 2500
     uber: 500
