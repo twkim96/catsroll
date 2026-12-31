@@ -37,6 +37,71 @@ describe BattleCatsRolls::OfficialEvents do
     Muack.reset
   end
 
+  def simulate_downloads *responses
+    Dir.mktmpdir do |repo|
+      client = BattleCatsRolls::OfficialEvents.new(repo: repo,
+        env: {'INQUIRY_CODE' => 'code', 'PASSWORD' => 'password'})
+      delays, paths = [], []
+      client.define_singleton_method(:sleep) { |seconds| delays << seconds }
+      version = BattleCatsRolls::Runner.new(*BattleCatsRolls::Runner.kr).version_id
+      stub(BattleCatsRolls::OfficialEvents::Auth).new('code', 'password') do
+        auth = Object.new
+        mock(auth).generate_jwt(version) { "test-token-#{paths.size}" }
+        auth
+      end
+      http = Object.new
+      http.define_singleton_method(:request) do |request|
+        paths << request.path
+        responses.shift or raise 'unexpected download'
+      end
+      stub(Net::HTTP).start('nyanko-events.ponosgames.com', 443,
+        use_ssl: true, open_timeout: 10, read_timeout: 20) { |*_, &block| block.call(http) }
+      previous_stderr, $stderr = $stderr, StringIO.new
+      result = begin
+        client.read('kr')
+      rescue BattleCatsRolls::OfficialEvents::Error => e
+        e.message
+      end
+      expect($stderr.string.include?('test-token')).eq false
+      yield result, delays, paths, $stderr.string
+      Muack.verify
+    ensure
+      $stderr = previous_stderr if previous_stderr
+      Muack.reset
+    end
+  end
+
+  would 'refresh the regional JWT after a TSV 401 and stop on success' do
+    ok = Net::HTTPOK.new('1.1', '200', 'OK')
+    ok.instance_variable_set(:@read, true)
+    ok.body = "[start]\n[end]\n"
+    simulate_downloads(Net::HTTPUnauthorized.new('1.1', '401', 'Unauthorized'), ok) do |result, delays, paths, log|
+      expect(result).eq ok.body
+      expect(delays).eq [5]
+      expect(paths).eq ['/battlecatskr_production/gatya.tsv?jwt=test-token-0',
+                        '/battlecatskr_production/gatya.tsv?jwt=test-token-1']
+      expect(log.include?('retry 1/3 succeeded')).eq true
+    end
+  end
+
+  would 'fail after three retries on persistent TSV 401' do
+    denied = Net::HTTPUnauthorized.new('1.1', '401', 'Unauthorized')
+    simulate_downloads(denied, denied, denied, denied) do |result, delays, paths, log|
+      expect(result).eq 'PONOS KR TSV download failed (HTTP 401)'
+      expect(delays).eq [5, 15, 30]
+      expect(paths.uniq.size).eq 4
+      expect(log.include?('succeeded')).eq false
+    end
+  end
+
+  would 'stop immediately on other TSV errors' do
+    simulate_downloads(Net::HTTPForbidden.new('1.1', '403', 'Forbidden')) do |result, delays, paths|
+      expect(result).eq 'PONOS KR TSV download failed (HTTP 403)'
+      expect(delays).eq []
+      expect(paths.size).eq 1
+    end
+  end
+
   would 'fail clearly without credentials instead of reporting current data' do
     Dir.mktmpdir do |repo|
       client = BattleCatsRolls::OfficialEvents.new(repo: repo, env: {})

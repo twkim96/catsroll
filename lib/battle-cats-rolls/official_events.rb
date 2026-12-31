@@ -6,6 +6,7 @@ module BattleCatsRolls
   # Only authenticates an existing account; never creates accounts during updates.
   class OfficialEvents
     class Error < RuntimeError; end
+    RETRY_DELAYS = [5, 15, 30].freeze
 
     class Auth < NyankoAuth
       private
@@ -40,16 +41,18 @@ module BattleCatsRolls
       end
 
       runner = Runner.new(*Runner.locale(lang))
-      jwt = Auth.new(@inquiry_code, @password).generate_jwt(runner.version_id)
-      unless jwt.is_a?(String) && !jwt.empty?
-        raise Error, 'PONOS authentication returned no JWT'
-      end
+      response = download(lang, runner.version_id)
+      RETRY_DELAYS.each_with_index do |delay, index|
+        break unless response.code == '401'
 
-      uri = URI(NyankoAuth.event_url(lang, jwt: jwt))
-      request = Net::HTTP::Get.new(uri)
-      request.delete('Accept-Encoding')
-      response = Net::HTTP.start(uri.hostname, uri.port, use_ssl: true,
-        open_timeout: 10, read_timeout: 20) { |http| http.request(request) }
+        retry_label = "#{index + 1}/#{RETRY_DELAYS.size}"
+        warn "[warn] PONOS #{lang.upcase} TSV HTTP 401; retry #{retry_label} in #{delay}s"
+        sleep delay
+        response = download(lang, runner.version_id)
+        if response.is_a?(Net::HTTPSuccess)
+          warn "[info] PONOS #{lang.upcase} TSV retry #{retry_label} succeeded"
+        end
+      end
       unless response.is_a?(Net::HTTPSuccess)
         raise Error, "PONOS #{lang.upcase} TSV download failed (HTTP #{response.code})"
       end
@@ -59,6 +62,21 @@ module BattleCatsRolls
     rescue StandardError => e
       # HTTP exceptions can include the request URL and its JWT query parameter.
       raise Error, "PONOS request failed (#{e.class}); credentials and response omitted"
+    end
+
+    private
+
+    def download lang, version_id
+      jwt = Auth.new(@inquiry_code, @password).generate_jwt(version_id)
+      unless jwt.is_a?(String) && !jwt.empty?
+        raise Error, 'PONOS authentication returned no JWT'
+      end
+
+      uri = URI(NyankoAuth.event_url(lang, jwt: jwt))
+      request = Net::HTTP::Get.new(uri)
+      request.delete('Accept-Encoding')
+      Net::HTTP.start(uri.hostname, uri.port, use_ssl: true,
+        open_timeout: 10, read_timeout: 20) { |http| http.request(request) }
     end
   end
 end

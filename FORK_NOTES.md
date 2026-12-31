@@ -84,6 +84,9 @@ Purpose:
 - Pull live event TSV data directly instead of waiting for upstream GitLab event commits.
 - The default source is the PONOS official event server. Each region obtains
   a fresh JWT using its configured `Runner` app version, then downloads `gatya.tsv`.
+  On HTTP 401 from that download, update and check retry only that region
+  after 5, 15 and 30 seconds with a new JWT each time. Token issuance failures
+  and other download errors stop the run immediately.
 - `INQUIRY_CODE` and `PASSWORD` are read from process environment variables,
   with the repository's private `.env` as a local fallback. Update/check never
   creates an account. Missing credentials or rejected authentication fail visibly;
